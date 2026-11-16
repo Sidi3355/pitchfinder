@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-09T12:55:00.280Z",
+ "fetchedAt": "2026-11-16T12:47:15.215Z",
  "offline": false,
  "operators": [
   {
@@ -98,7 +98,7 @@
      "covered": true,
      "lit": true,
      "phone": "01224 894 893",
-     "fetchedAt": "2026-11-09T12:51:13.385Z"
+     "fetchedAt": "2026-11-16T12:43:37.030Z"
     },
     {
      "id": "go-beckenham",
@@ -191,7 +191,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 663 1600",
-     "fetchedAt": "2026-11-09T12:51:19.591Z"
+     "fetchedAt": "2026-11-16T12:43:41.132Z"
     },
     {
      "id": "go-bexleyheath",
@@ -284,7 +284,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 301 2000",
-     "fetchedAt": "2026-11-09T12:51:24.948Z"
+     "fetchedAt": "2026-11-16T12:43:45.214Z"
     },
     {
      "id": "go-birminghamperrybarr",
@@ -377,7 +377,7 @@
      "covered": true,
      "lit": true,
      "phone": "0121 356 3333",
-     "fetchedAt": "2026-11-09T12:51:28.897Z"
+     "fetchedAt": "2026-11-16T12:43:49.221Z"
     },
     {
      "id": "go-birminghamstarcity",
@@ -470,7 +470,7 @@
      "covered": true,
      "lit": true,
      "phone": "0121 326 6644",
-     "fetchedAt": "2026-11-09T12:51:32.758Z"
+     "fetchedAt": "2026-11-16T12:43:54.281Z"
     },
     {
      "id": "go-blackcountrybilston",
@@ -557,7 +557,7 @@
      "covered": true,
      "lit": true,
      "phone": "01902 637 700",
-     "fetchedAt": "2026-11-09T12:51:37.410Z"
+     "fetchedAt": "2026-11-16T12:43:58.722Z"
     },
     {
      "id": "go-bradford",
@@ -651,7 +651,7 @@
      "covered": true,
      "lit": true,
      "phone": "01274 610 061",
-     "fetchedAt": "2026-11-09T12:51:41.574Z"
+     "fetchedAt": "2026-11-16T12:44:02.831Z"
     },
     {
      "id": "go-bristolnorth",
@@ -744,7 +744,7 @@
      "covered": true,
      "lit": true,
      "phone": "0117 908 8811",
-     "fetchedAt": "2026-11-09T12:51:50.893Z"
+     "fetchedAt": "2026-11-16T12:44:07.015Z"
     },
     {
      "id": "go-bristolsouth",
@@ -843,7 +843,7 @@
      "covered": true,
      "lit": true,
      "phone": "0117 977 4455",
-     "fetchedAt": "2026-11-09T12:51:54.790Z"
+     "fetchedAt": "2026-11-16T12:44:11.156Z"
     },
     {
      "id": "go-chester",
@@ -941,7 +941,7 @@
      "covered": true,
      "lit": true,
      "phone": "01244 260 350",
-     "fetchedAt": "2026-11-09T12:52:01.148Z"
+     "fetchedAt": "2026-11-16T12:44:16.175Z"
     },
     {
      "id": "go-chingford",
@@ -1034,7 +1034,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 503 2220",
-     "fetchedAt": "2026-11-09T12:52:05.671Z"
+     "fetchedAt": "2026-11-16T12:44:20.288Z"
     },
     {
      "id": "go-coventry",
@@ -1120,7 +1120,7 @@
      "covered": true,
      "lit": true,
      "phone": "02476 666 405",
-     "fetchedAt": "2026-11-09T12:52:10.629Z"
+     "fetchedAt": "2026-11-16T12:44:24.794Z"
     },
     {
      "id": "go-dagenham",
@@ -1213,7 +1213,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 595 7000",
-     "fetchedAt": "2026-11-09T12:52:15.416Z"
+     "fetchedAt": "2026-11-16T12:44:28.943Z"
     },
     {
      "id": "go-dartford",
@@ -1306,7 +1306,7 @@
      "covered": true,
      "lit": true,
      "phone": "01322 311 411",
-     "fetchedAt": "2026-11-09T12:52:19.463Z"
+     "fetchedAt": "2026-11-16T12:44:33.245Z"
     },
     {
      "id": "go-doncaster",
@@ -1399,7 +1399,7 @@
      "covered": true,
      "lit": true,
      "phone": "01302 965 220",
-     "fetchedAt": "2026-11-09T12:52:23.355Z"
+     "fetchedAt": "2026-11-16T12:44:37.316Z"
     },
     {
      "id": "go-dudleyrowleyregis",
@@ -1474,7 +1474,6 @@
      "surface": null,
      "formats": [
       5,
-      7,
       8
      ],
      "pitchCount": null,
@@ -1486,7 +1485,7 @@
      "covered": true,
      "lit": true,
      "phone": "0121 561 3000",
-     "fetchedAt": "2026-11-09T12:52:28.502Z"
+     "fetchedAt": "2026-11-16T12:44:42.329Z"
     },
     {
      "id": "go-eltham",
@@ -1571,7 +1570,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 912 0600",
-     "fetchedAt": "2026-11-09T12:52:33.108Z"
+     "fetchedAt": "2026-11-16T12:44:46.417Z"
     },
     {
      "id": "go-gillettecorner",
@@ -1664,7 +1663,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 912 0890",
-     "fetchedAt": "2026-11-09T12:52:37.223Z"
+     "fetchedAt": "2026-11-16T12:44:50.498Z"
     },
     {
      "id": "go-glasgowsouth",
@@ -1742,7 +1741,7 @@
      "covered": true,
      "lit": true,
      "phone": "0141 636 5334",
-     "fetchedAt": "2026-11-09T12:52:42.198Z"
+     "fetchedAt": "2026-11-16T12:44:55.149Z"
     },
     {
      "id": "go-glasgowwest",
@@ -1834,7 +1833,7 @@
      "covered": true,
      "lit": true,
      "phone": "0141 944 2020",
-     "fetchedAt": "2026-11-09T12:52:46.537Z"
+     "fetchedAt": "2026-11-16T12:44:59.541Z"
     },
     {
      "id": "go-hayes",
@@ -1939,7 +1938,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 606 0999",
-     "fetchedAt": "2026-11-09T12:52:50.696Z"
+     "fetchedAt": "2026-11-16T12:45:03.779Z"
     },
     {
      "id": "go-heathrow",
@@ -2031,7 +2030,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 569 1199",
-     "fetchedAt": "2026-11-09T12:52:55.502Z"
+     "fetchedAt": "2026-11-16T12:45:08.483Z"
     },
     {
      "id": "go-ipswich",
@@ -2124,7 +2123,7 @@
      "covered": true,
      "lit": true,
      "phone": "01473 300 060",
-     "fetchedAt": "2026-11-09T12:53:00.781Z"
+     "fetchedAt": "2026-11-16T12:45:12.395Z"
     },
     {
      "id": "go-leeds",
@@ -2218,7 +2217,7 @@
      "covered": true,
      "lit": true,
      "phone": "0113 263 3030",
-     "fetchedAt": "2026-11-09T12:53:04.647Z"
+     "fetchedAt": "2026-11-16T12:45:16.280Z"
     },
     {
      "id": "go-leicester",
@@ -2317,7 +2316,7 @@
      "covered": true,
      "lit": true,
      "phone": "0116 249 0555",
-     "fetchedAt": "2026-11-09T12:53:10.672Z"
+     "fetchedAt": "2026-11-16T12:45:21.618Z"
     },
     {
      "id": "go-liverpoolnorth",
@@ -2410,7 +2409,7 @@
      "covered": true,
      "lit": true,
      "phone": "0151 214 0711",
-     "fetchedAt": "2026-11-09T12:53:14.885Z"
+     "fetchedAt": "2026-11-16T12:45:25.736Z"
     },
     {
      "id": "go-liverpoolsouth",
@@ -2502,7 +2501,7 @@
      "covered": true,
      "lit": true,
      "phone": "0151 214 1090",
-     "fetchedAt": "2026-11-09T12:53:26.144Z"
+     "fetchedAt": "2026-11-16T12:45:31.799Z"
     },
     {
      "id": "go-manchester",
@@ -2594,7 +2593,7 @@
      "covered": true,
      "lit": true,
      "phone": "0161 441 4560",
-     "fetchedAt": "2026-11-09T12:53:30.123Z"
+     "fetchedAt": "2026-11-16T12:45:36.837Z"
     },
     {
      "id": "go-newcastle",
@@ -2681,7 +2680,7 @@
      "covered": true,
      "lit": true,
      "phone": "0191 217 3040",
-     "fetchedAt": "2026-11-09T12:53:34.206Z"
+     "fetchedAt": "2026-11-16T12:45:42.860Z"
     },
     {
      "id": "go-northampton",
@@ -2773,7 +2772,7 @@
      "covered": true,
      "lit": true,
      "phone": "01604 876 777",
-     "fetchedAt": "2026-11-09T12:53:45.719Z"
+     "fetchedAt": "2026-11-16T12:45:47.872Z"
     },
     {
      "id": "go-norwich",
@@ -2860,7 +2859,7 @@
      "covered": true,
      "lit": true,
      "phone": "01603 790 060",
-     "fetchedAt": "2026-11-09T12:53:50.924Z"
+     "fetchedAt": "2026-11-16T12:45:53.427Z"
     },
     {
      "id": "go-portsmouth",
@@ -2952,7 +2951,7 @@
      "covered": true,
      "lit": true,
      "phone": "02392 191 101",
-     "fetchedAt": "2026-11-09T12:53:54.783Z"
+     "fetchedAt": "2026-11-16T12:45:58.548Z"
     },
     {
      "id": "go-reading",
@@ -3044,7 +3043,7 @@
      "covered": true,
      "lit": true,
      "phone": "01183 721 077",
-     "fetchedAt": "2026-11-09T12:54:00.070Z"
+     "fetchedAt": "2026-11-16T12:46:04.107Z"
     },
     {
      "id": "go-ruislip",
@@ -3124,7 +3123,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 842 1010",
-     "fetchedAt": "2026-11-09T12:54:06.169Z"
+     "fetchedAt": "2026-11-16T12:46:08.193Z"
     },
     {
      "id": "go-sheffield",
@@ -3217,7 +3216,7 @@
      "covered": true,
      "lit": true,
      "phone": "0114 272 6700",
-     "fetchedAt": "2026-11-09T12:54:10.120Z"
+     "fetchedAt": "2026-11-16T12:46:12.357Z"
     },
     {
      "id": "go-southampton",
@@ -3298,7 +3297,7 @@
      "covered": true,
      "lit": true,
      "phone": "02380 510 666",
-     "fetchedAt": "2026-11-09T12:54:15.669Z"
+     "fetchedAt": "2026-11-16T12:46:16.208Z"
     },
     {
      "id": "go-southend",
@@ -3393,7 +3392,7 @@
      "covered": null,
      "lit": true,
      "phone": "01702 414 077",
-     "fetchedAt": "2026-11-09T12:54:22.956Z"
+     "fetchedAt": "2026-11-16T12:46:39.069Z"
     },
     {
      "id": "go-sunderland",
@@ -3473,7 +3472,7 @@
      "covered": true,
      "lit": true,
      "phone": "0191 337 0360",
-     "fetchedAt": "2026-11-09T12:54:28.402Z"
+     "fetchedAt": "2026-11-16T12:46:43.820Z"
     },
     {
      "id": "go-sutton",
@@ -3566,7 +3565,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 644 1333",
-     "fetchedAt": "2026-11-09T12:54:33.624Z"
+     "fetchedAt": "2026-11-16T12:46:48.771Z"
     },
     {
      "id": "go-teesside",
@@ -3659,7 +3658,7 @@
      "covered": true,
      "lit": true,
      "phone": "01642 228 200",
-     "fetchedAt": "2026-11-09T12:54:38.599Z"
+     "fetchedAt": "2026-11-16T12:46:53.492Z"
     },
     {
      "id": "go-tolworth",
@@ -3753,7 +3752,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 337 2425",
-     "fetchedAt": "2026-11-09T12:54:43.729Z"
+     "fetchedAt": "2026-11-16T12:46:58.224Z"
     },
     {
      "id": "go-wembley",
@@ -3833,7 +3832,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 997 4040",
-     "fetchedAt": "2026-11-09T12:54:47.798Z"
+     "fetchedAt": "2026-11-16T12:47:02.124Z"
     },
     {
      "id": "go-wimbledon",
@@ -3925,7 +3924,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 949 1122",
-     "fetchedAt": "2026-11-09T12:54:52.006Z"
+     "fetchedAt": "2026-11-16T12:47:06.951Z"
     }
    ]
   },
