@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-16T13:15:56.447Z",
+ "fetchedAt": "2026-11-30T15:54:52.405Z",
  "offline": false,
  "pitchbooking": {
   "site": "https://pitchbooking.com",
@@ -28,17 +28,17 @@
      }
     ],
     "dates": [
-     "2026-11-17",
-     "2026-11-18",
-     "2026-11-19",
-     "2026-11-20",
-     "2026-11-21",
-     "2026-11-22",
-     "2026-11-23"
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-05",
+     "2026-12-06",
+     "2026-12-07"
     ],
     "slotsSeen": 0,
     "bands": [],
-    "fetchedAt": "2026-11-16T12:47:22.796Z"
+    "fetchedAt": "2026-11-30T15:28:36.189Z"
    },
    {
     "id": "go-bexleyheath",
@@ -69,17 +69,17 @@
      }
     ],
     "dates": [
-     "2026-11-17",
-     "2026-11-18",
-     "2026-11-19",
-     "2026-11-20",
-     "2026-11-21",
-     "2026-11-22",
-     "2026-11-23"
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-05",
+     "2026-12-06",
+     "2026-12-07"
     ],
     "slotsSeen": 0,
     "bands": [],
-    "fetchedAt": "2026-11-16T12:49:01.316Z"
+    "fetchedAt": "2026-11-30T15:30:13.552Z"
    },
    {
     "id": "go-chingford",
@@ -105,17 +105,17 @@
      }
     ],
     "dates": [
-     "2026-11-17",
-     "2026-11-18",
-     "2026-11-19",
-     "2026-11-20",
-     "2026-11-21",
-     "2026-11-22",
-     "2026-11-23"
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-05",
+     "2026-12-06",
+     "2026-12-07"
     ],
     "slotsSeen": 0,
     "bands": [],
-    "fetchedAt": "2026-11-16T12:51:24.027Z"
+    "fetchedAt": "2026-11-30T15:32:32.035Z"
    },
    {
     "id": "go-dagenham",
@@ -146,17 +146,17 @@
      }
     ],
     "dates": [
-     "2026-11-17",
-     "2026-11-18",
-     "2026-11-19",
-     "2026-11-20",
-     "2026-11-21",
-     "2026-11-22",
-     "2026-11-23"
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-05",
+     "2026-12-06",
+     "2026-12-07"
     ],
     "slotsSeen": 0,
     "bands": [],
-    "fetchedAt": "2026-11-16T12:52:59.675Z"
+    "fetchedAt": "2026-11-30T15:34:06.997Z"
    },
    {
     "id": "go-eltham",
@@ -182,17 +182,17 @@
      }
     ],
     "dates": [
-     "2026-11-17",
-     "2026-11-18",
-     "2026-11-19",
-     "2026-11-20",
-     "2026-11-21",
-     "2026-11-22",
-     "2026-11-23"
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-05",
+     "2026-12-06",
+     "2026-12-07"
     ],
     "slotsSeen": 0,
     "bands": [],
-    "fetchedAt": "2026-11-16T12:55:20.703Z"
+    "fetchedAt": "2026-11-30T15:36:25.829Z"
    },
    {
     "id": "go-gillettecorner",
@@ -218,17 +218,17 @@
      }
     ],
     "dates": [
-     "2026-11-17",
-     "2026-11-18",
-     "2026-11-19",
-     "2026-11-20",
-     "2026-11-21",
-     "2026-11-22",
-     "2026-11-23"
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-05",
+     "2026-12-06",
+     "2026-12-07"
     ],
     "slotsSeen": 0,
     "bands": [],
-    "fetchedAt": "2026-11-16T12:57:41.751Z"
+    "fetchedAt": "2026-11-30T15:38:08.812Z"
    },
    {
     "id": "go-hayes",
@@ -259,17 +259,17 @@
      }
     ],
     "dates": [
-     "2026-11-17",
-     "2026-11-18",
-     "2026-11-19",
-     "2026-11-20",
-     "2026-11-21",
-     "2026-11-22",
-     "2026-11-23"
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-05",
+     "2026-12-06",
+     "2026-12-07"
     ],
     "slotsSeen": 0,
     "bands": [],
-    "fetchedAt": "2026-11-16T12:59:11.273Z"
+    "fetchedAt": "2026-11-30T15:39:37.174Z"
    },
    {
     "id": "go-heathrow",
@@ -295,17 +295,17 @@
      }
     ],
     "dates": [
-     "2026-11-17",
-     "2026-11-18",
-     "2026-11-19",
-     "2026-11-20",
-     "2026-11-21",
-     "2026-11-22",
-     "2026-11-23"
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-05",
+     "2026-12-06",
+     "2026-12-07"
     ],
     "slotsSeen": 0,
     "bands": [],
-    "fetchedAt": "2026-11-16T13:01:54.193Z"
+    "fetchedAt": "2026-11-30T15:42:31.834Z"
    },
    {
     "id": "go-ruislip",
@@ -336,17 +336,17 @@
      }
     ],
     "dates": [
-     "2026-11-17",
-     "2026-11-18",
-     "2026-11-19",
-     "2026-11-20",
-     "2026-11-21",
-     "2026-11-22",
-     "2026-11-23"
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-05",
+     "2026-12-06",
+     "2026-12-07"
     ],
     "slotsSeen": 0,
     "bands": [],
-    "fetchedAt": "2026-11-16T13:03:27.622Z"
+    "fetchedAt": "2026-11-30T15:43:59.454Z"
    },
    {
     "id": "go-sutton",
@@ -372,17 +372,17 @@
      }
     ],
     "dates": [
-     "2026-11-17",
-     "2026-11-18",
-     "2026-11-19",
-     "2026-11-20",
-     "2026-11-21",
-     "2026-11-22",
-     "2026-11-23"
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-05",
+     "2026-12-06",
+     "2026-12-07"
     ],
     "slotsSeen": 0,
     "bands": [],
-    "fetchedAt": "2026-11-16T13:05:41.817Z"
+    "fetchedAt": "2026-11-30T15:46:07.960Z"
    },
    {
     "id": "go-wembley",
@@ -413,17 +413,17 @@
      }
     ],
     "dates": [
-     "2026-11-17",
-     "2026-11-18",
-     "2026-11-19",
-     "2026-11-20",
-     "2026-11-21",
-     "2026-11-22",
-     "2026-11-23"
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-05",
+     "2026-12-06",
+     "2026-12-07"
     ],
     "slotsSeen": 0,
     "bands": [],
-    "fetchedAt": "2026-11-16T13:07:46.182Z"
+    "fetchedAt": "2026-11-30T15:47:35.754Z"
    },
    {
     "id": "go-wimbledon",
@@ -449,17 +449,17 @@
      }
     ],
     "dates": [
-     "2026-11-17",
-     "2026-11-18",
-     "2026-11-19",
-     "2026-11-20",
-     "2026-11-21",
-     "2026-11-22",
-     "2026-11-23"
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-05",
+     "2026-12-06",
+     "2026-12-07"
     ],
     "slotsSeen": 0,
     "bands": [],
-    "fetchedAt": "2026-11-16T13:10:06.879Z"
+    "fetchedAt": "2026-11-30T15:49:50.734Z"
    }
   ]
  },
@@ -2179,7 +2179,7 @@
     "bands": [],
     "priceSummary": "Please see calendar for availability and prices.",
     "skipped": null,
-    "fetchedAt": "2026-11-16T13:14:11.275Z"
+    "fetchedAt": "2026-11-30T15:54:05.913Z"
    },
    {
     "slug": "berkeley-fields",
@@ -4358,7 +4358,7 @@
     "bands": [],
     "priceSummary": "Please check calendar for availability and prices",
     "skipped": null,
-    "fetchedAt": "2026-11-16T13:13:46.178Z"
+    "fetchedAt": "2026-11-30T15:52:55.343Z"
    },
    {
     "slug": "caterham-school-sports-centre",
@@ -4507,7 +4507,7 @@
     "bands": [],
     "priceSummary": "Please see calendar for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-26T10:38:51.700Z"
+    "fetchedAt": "2026-11-30T15:52:41.056Z"
    },
    {
     "slug": "centenary-park-",
@@ -6175,18 +6175,18 @@
       "label": "5 a side | 3G Astroturf",
       "format": 5,
       "surface": "3g",
-      "weekStart": "2026-10-28",
+      "weekStart": "2026-12-02",
       "dayAssignment": "sequence",
-      "slotsSeen": 169,
-      "pricedSlots": 167
+      "slotsSeen": 0,
+      "pricedSlots": 0
      },
      {
       "url": "https://www.playfinder.com/london/venue/dagenham-goals/football-7-a-side-37526",
       "label": "7 a side | 3G Astroturf",
       "format": 7,
       "surface": "3g",
-      "weekStart": null,
-      "dayAssignment": null,
+      "weekStart": "2026-12-02",
+      "dayAssignment": "sequence",
       "slotsSeen": 0,
       "pricedSlots": 0
      },
@@ -6195,130 +6195,16 @@
       "label": "8 a side | 3G Astroturf",
       "format": 8,
       "surface": "3g",
-      "weekStart": "2026-10-28",
+      "weekStart": "2026-12-02",
       "dayAssignment": "sequence",
-      "slotsSeen": 80,
-      "pricedSlots": 73
+      "slotsSeen": 0,
+      "pricedSlots": 0
      }
     ],
-    "bands": [
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 77,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "10:00",
-        "17:30"
-       ]
-      ],
-      "slotsSeen": 77
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 85,
-      "minutes": 60,
-      "days": [
-       "sat",
-       "sun"
-      ],
-      "windows": [
-       [
-        "09:00",
-        "22:00"
-       ]
-      ],
-      "slotsSeen": 52
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 85,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "18:00",
-        "22:00"
-       ]
-      ],
-      "slotsSeen": 38
-     },
-     {
-      "format": 8,
-      "surface": "3g",
-      "amount": 125,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "10:30",
-        "18:30"
-       ]
-      ],
-      "slotsSeen": 41
-     },
-     {
-      "format": 8,
-      "surface": "3g",
-      "amount": 129.5,
-      "minutes": 60,
-      "days": [
-       "sat",
-       "sun"
-      ],
-      "windows": [
-       [
-        "09:30",
-        "21:30"
-       ]
-      ],
-      "slotsSeen": 24
-     },
-     {
-      "format": 8,
-      "surface": "3g",
-      "amount": 145,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu"
-      ],
-      "windows": [
-       [
-        "19:30",
-        "21:30"
-       ]
-      ],
-      "slotsSeen": 8
-     }
-    ],
+    "bands": [],
     "priceSummary": "Peak £61.00/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-26T10:37:52.115Z"
+    "fetchedAt": "2026-11-30T15:52:16.812Z"
    },
    {
     "slug": "david-lloyd-bushey",
@@ -7327,7 +7213,7 @@
     "bands": [],
     "priceSummary": "Please enquire for availability and price.",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-11-16T13:14:30.305Z"
+    "fetchedAt": "2026-11-30T15:53:13.327Z"
    },
    {
     "slug": "epsom-and-ewell-high-school",
@@ -7370,7 +7256,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-11-16T13:14:23.736Z"
+    "fetchedAt": "2026-11-30T15:54:20.397Z"
    },
    {
     "slug": "fairfield-recreation-ground",
@@ -7603,7 +7489,7 @@
     "bands": [],
     "priceSummary": "Please see calendar for availability and prices.",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-11-16T13:13:04.977Z"
+    "fetchedAt": "2026-11-30T15:52:48.315Z"
    },
    {
     "slug": "ferndale-community-sports-centre",
@@ -8498,7 +8384,7 @@
     "bands": [],
     "priceSummary": "Please check calendar above",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-11-16T13:14:53.917Z"
+    "fetchedAt": "2026-11-30T15:54:30.630Z"
    },
    {
     "slug": "haberdasher-s-crayford-primary-school",
@@ -10010,7 +9896,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:45:29.002Z"
+    "fetchedAt": "2026-11-30T15:54:37.893Z"
    },
    {
     "slug": "highbury-fields",
@@ -12552,7 +12438,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": null,
-    "fetchedAt": "2026-11-16T13:13:11.554Z"
+    "fetchedAt": "2026-11-30T15:53:19.954Z"
    },
    {
     "slug": "lyttelton-playing-fields",
@@ -12930,7 +12816,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-26T10:41:02.690Z"
+    "fetchedAt": "2026-11-30T15:54:50.309Z"
    },
    {
     "slug": "manor-park",
@@ -14545,7 +14431,7 @@
     "bands": [],
     "priceSummary": "Please enquire for availability and price",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-11-16T13:12:37.783Z"
+    "fetchedAt": "2026-11-30T15:52:04.653Z"
    },
    {
     "slug": "north-greenwich-astroturf",
@@ -15504,7 +15390,7 @@
     "bands": [],
     "priceSummary": "Please see calendar for availability and prices.",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-11-16T13:14:05.351Z"
+    "fetchedAt": "2026-11-30T15:53:57.366Z"
    },
    {
     "slug": "pinkneys-green-cricket-club",
@@ -22883,7 +22769,7 @@
     "bands": [],
     "priceSummary": "Please enquire for price",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-11-16T13:12:44.632Z"
+    "fetchedAt": "2026-11-30T15:52:11.741Z"
    },
    {
     "slug": "southgate-hockey-centre",
@@ -28194,7 +28080,7 @@
   ]
  },
  "run": {
-  "pagesRead": 243,
+  "pagesRead": 239,
   "stoppedBy": null
  }
 }
