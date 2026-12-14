@@ -1,97 +1,29 @@
 {
  "url": "https://www.playfinder.com/london/venue/dagenham-goals",
  "finalUrl": "https://www.playfinder.com/london/venue/dagenham-goals",
- "status": 200,
- "fetchedAt": "2026-11-30T15:52:16.812Z",
- "title": "Goals Dagenham, Barking and Dagenham | Sports Facility Hire | Playfinder",
- "text": " SEARCH\n MANAGE MY BOOKINGS\nLIST YOUR VENUE\n HOME\n LOGIN\n SIGN UP\n BECOME A VENUE PARTNER\n\nChoose a sport and search by location or venue\n\nFootball\nFIND VENUE\n\nList your venue 🏫 Connect your sport facilities with your local communities! Learn more »\n\n Explore nearby venues\nGoals Dagenham\nFootball\n Book Online at Goals Dagenham\nWed 2 December - Tue 8 December\nMorning Afternoon\nThis venue is fully booked for this week; please try a later date or check back again in the future.\nLocation, Opening Hours and Prices\n Click to interact with the map\n\n Dagenham Leisure Park, Ripple Road, Dagenham, RM9 6XW\n\nPrices\n\nPeak £61.00/hour\n\nOff Peak £55.00/hour\n\nPublic Transport\n\n Becontree\n\nOpening Hours\nMonday\t12:00 - 20:00\nTuesday\t12:00 - 20:00\nWednesday\t12:00 - 20:00\nThursday\t12:00 - 20:00\nFriday\tClosed\nSaturday\tClosed\nSunday\t12:00 - 20:00\nDescription\n\n5-a-side football can be played at Goals Dagenham. It is one of the finest sports facilities in east London and it is the place to be if you’re looking for a 5-a-side football pitch. One of the best activities that sports fans are able to enjoy here is 5-a-side football on the immaculate 3G surface. Five-a-side football remains one of the most prevalent sporting activities in London and the staff keep the playing surface in excellent condition all year around, whatever the weather and temperature. It is possible to play throughout the winter months, whether you are part of a team, league or simply playing with friends.\n\nThis facility is also brilliantly floodlit. Late night sessions are not a problem at this venue, which means the facility is perfect for those who love to play sport after work.\n\nThose driving are able to park free of charge at the facility. There are limited spaces available with weekends being particularly popular. The best parking availability is during the day and before 5pm.\n\nThe venue is open to the public to come and play on a one off basis. Their pay as you play system means that you can book now and play without being a member. This gives you the freedom to play a one off game without having to pay a monthly membership fee.\n\nIf a one-off game isn't enough, then why not take advantage of the block booking option at Goals Dagenham? Block bookings are a great way to guarantee a weekly game and socialise with your friends. It also takes the hassle out of paying before each game and collecting money from teammates as there is a one-time payment.\n\nThe changing rooms on offer here are excellent. They are well-equipped and help to provide an additional excellence to this already outstanding sports facility.\n\nThe venue is situated near Becontree station. From there it is a short walk to the facility which works out well for a gentle warm down after your booking.\n\n Football Pitches\n5 a side | 3G Astroturf7 a side | 3G Astroturf8 a side | 3G Astroturf\nFacilities\n floodlights changing rooms\n Address\n\nGoals Dagenham\nDagenham Leisure Park\nRipple Road\nRM9 6XW\n\n\nVIEW ON MAP\nREVEAL PHONE NUMBER\n Nearby Football Pitches\nHaberdasher's Crayford Academy\nKent\n\n 5.8 miles away\n\nHaberdasher's Crayford Academy\nKent\n\n 5.8 miles away\n\nHaberdasher's Crayford Academy\nKent\n\n 5.8 miles away\n\nHenry Fawcett Primary School\nLondon\n\n 11 miles away\n\nMallinson Sports Centre\nHighgate\n\n 12.7 miles away\n\n",
- "name": "Goals Dagenham",
- "area": "Barking and Dagenham",
- "address": "Dagenham Leisure Park, Ripple Road, Dagenham, RM9 6XW",
- "postcode": "RM9 6XW",
- "hours": {
-  "mon": [
-   [
-    "12:00",
-    "20:00"
-   ]
-  ],
-  "tue": [
-   [
-    "12:00",
-    "20:00"
-   ]
-  ],
-  "wed": [
-   [
-    "12:00",
-    "20:00"
-   ]
-  ],
-  "thu": [
-   [
-    "12:00",
-    "20:00"
-   ]
-  ],
-  "fri": [],
-  "sat": [],
-  "sun": [
-   [
-    "12:00",
-    "20:00"
-   ]
-  ]
- },
- "hoursQuotes": [
-  "Monday 12:00 - 20:00",
-  "Tuesday 12:00 - 20:00",
-  "Wednesday 12:00 - 20:00",
-  "Thursday 12:00 - 20:00",
-  "Sunday 12:00 - 20:00"
- ],
+ "status": 503,
+ "fetchedAt": "2026-12-14T20:54:44.902Z",
+ "title": "503 Backend fetch failed",
+ "text": "Error 503 Backend fetch failed\n\nBackend fetch failed\n\nGuru Meditation:\n\nXID: 324633092\n\nVarnish cache server",
+ "name": "Error 503 Backend fetch failed",
+ "area": null,
+ "address": null,
+ "postcode": null,
+ "hours": null,
+ "hoursQuotes": [],
  "facilities": {
-  "parking": true,
-  "changingRooms": true,
+  "parking": null,
+  "changingRooms": null,
   "showers": null,
   "bar": null,
   "cafe": null,
   "covered": null,
-  "lit": true,
-  "surface": "3g",
-  "formats": [
-   5
-  ],
+  "lit": null,
+  "surface": null,
+  "formats": [],
   "pitchCount": null
  },
- "pitches": [
-  {
-   "url": "https://www.playfinder.com/london/venue/dagenham-goals/football-5-a-side-37525",
-   "label": "5 a side | 3G Astroturf",
-   "format": 5,
-   "surface": "3g",
-   "weekStart": "2026-12-02",
-   "slots": [],
-   "dayAssignment": "sequence"
-  },
-  {
-   "url": "https://www.playfinder.com/london/venue/dagenham-goals/football-7-a-side-37526",
-   "label": "7 a side | 3G Astroturf",
-   "format": 7,
-   "surface": "3g",
-   "weekStart": "2026-12-02",
-   "slots": [],
-   "dayAssignment": "sequence"
-  },
-  {
-   "url": "https://www.playfinder.com/london/venue/dagenham-goals/football-8-a-side-39941",
-   "label": "8 a side | 3G Astroturf",
-   "format": 8,
-   "surface": "3g",
-   "weekStart": "2026-12-02",
-   "slots": [],
-   "dayAssignment": "sequence"
-  }
- ],
- "priceSummary": "Peak £61.00/hour"
+ "pitches": [],
+ "priceSummary": null,
+ "skipped": "page answered 503"
 }

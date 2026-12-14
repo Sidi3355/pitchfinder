@@ -2953,6 +2953,13 @@
   "distanceM": 129,
   "at": "2026-11-09"
  },
+ "51.4207,-0.3443": {
+  "postcode": "TW11 0EP",
+  "district": "Richmond upon Thames",
+  "ward": "Teddington",
+  "distanceM": 127,
+  "at": "2026-12-14"
+ },
  "51.4207,-0.3444": {
   "postcode": "TW11 0EP",
   "district": "Richmond upon Thames",
@@ -4864,6 +4871,13 @@
   "distanceM": 66,
   "at": "2026-09-11"
  },
+ "51.4605,-0.2760": {
+  "postcode": "SW14 7RT",
+  "district": "Richmond upon Thames",
+  "ward": "East Sheen",
+  "distanceM": 75,
+  "at": "2026-12-14"
+ },
  "51.4606,-0.0853": {
   "postcode": "SE22 8DU",
   "district": "Southwark",
@@ -5304,6 +5318,13 @@
   "ward": "Hounslow Central",
   "distanceM": 50,
   "at": "2026-09-11"
+ },
+ "51.4713,-0.3592": {
+  "postcode": "TW3 1AX",
+  "district": "Hounslow",
+  "ward": "Hounslow Central",
+  "distanceM": 52,
+  "at": "2026-12-14"
  },
  "51.4714,-0.0495": {
   "postcode": "SE14 5NB",
@@ -7881,6 +7902,13 @@
   "distanceM": 36,
   "at": "2026-09-11"
  },
+ "51.5304,-0.1929": {
+  "postcode": "NW6 5LB",
+  "district": "Westminster",
+  "ward": "Maida Vale",
+  "distanceM": 74,
+  "at": "2026-12-14"
+ },
  "51.5305,-0.0461": {
   "postcode": "E2 0RD",
   "district": "Tower Hamlets",
@@ -8062,6 +8090,13 @@
   "ward": "Goresbrook",
   "distanceM": 40,
   "at": "2026-09-11"
+ },
+ "51.5331,0.1323": {
+  "postcode": "RM9 6FG",
+  "district": "Barking and Dagenham",
+  "ward": "Goresbrook",
+  "distanceM": 94,
+  "at": "2026-12-14"
  },
  "51.5332,0.1251": {
   "postcode": "RM9 4UN",
@@ -10443,6 +10478,13 @@
   "distanceM": 145,
   "at": "2026-09-11"
  },
+ "51.5881,-0.3180": {
+  "postcode": "HA3 8LF",
+  "district": "Harrow",
+  "ward": "Kenton West",
+  "distanceM": 204,
+  "at": "2026-12-14"
+ },
  "51.5882,-0.3182": {
   "postcode": "HA3 8LF",
   "district": "Harrow",
@@ -10743,6 +10785,13 @@
   "ward": "Harefield Village",
   "distanceM": 112,
   "at": "2026-09-11"
+ },
+ "51.6014,0.0326": {
+  "postcode": "IG8 7DQ",
+  "district": "Redbridge",
+  "ward": "Churchfields",
+  "distanceM": 66,
+  "at": "2026-12-14"
  },
  "51.6015,-0.0256": {
   "postcode": "E17 5FS",
@@ -11051,6 +11100,13 @@
   "ward": "Canons",
   "distanceM": 65,
   "at": "2026-09-11"
+ },
+ "51.6094,0.0461": {
+  "postcode": "IG8 7PG",
+  "district": "Redbridge",
+  "ward": "Bridge",
+  "distanceM": 236,
+  "at": "2026-12-14"
  },
  "51.6095,0.0503": {
   "postcode": "IG8 8DW",

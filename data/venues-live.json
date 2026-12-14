@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-30T15:28:29.878Z",
+ "fetchedAt": "2026-12-14T20:52:56.379Z",
  "offline": false,
  "operators": [
   {
@@ -98,7 +98,7 @@
      "covered": true,
      "lit": true,
      "phone": "01224 894 893",
-     "fetchedAt": "2026-11-30T15:24:55.575Z"
+     "fetchedAt": "2026-12-14T20:49:35.246Z"
     },
     {
      "id": "go-beckenham",
@@ -191,7 +191,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 663 1600",
-     "fetchedAt": "2026-11-30T15:25:00.581Z"
+     "fetchedAt": "2026-12-14T20:49:39.972Z"
     },
     {
      "id": "go-bexleyheath",
@@ -211,43 +211,43 @@
      "openingHours": {
       "mon": [
        [
-        "17:30",
+        "10:00",
         "23:00"
        ]
       ],
       "tue": [
        [
-        "17:30",
+        "10:00",
         "23:00"
        ]
       ],
       "wed": [
        [
-        "17:30",
+        "10:00",
         "23:00"
        ]
       ],
       "thu": [
        [
-        "17:30",
+        "10:00",
         "23:00"
        ]
       ],
       "fri": [
        [
-        "17:30",
-        "22:00"
+        "10:00",
+        "23:00"
        ]
       ],
       "sat": [
        [
-        "09:30",
-        "21:30"
+        "09:00",
+        "23:00"
        ]
       ],
       "sun": [
        [
-        "09:30",
+        "09:00",
         "22:00"
        ]
       ]
@@ -284,7 +284,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 301 2000",
-     "fetchedAt": "2026-11-30T15:25:06.064Z"
+     "fetchedAt": "2026-12-14T20:49:44.153Z"
     },
     {
      "id": "go-birminghamperrybarr",
@@ -335,7 +335,7 @@
       "sat": [
        [
         "09:00",
-        "17:00"
+        "22:30"
        ]
       ],
       "sun": [
@@ -377,7 +377,7 @@
      "covered": true,
      "lit": true,
      "phone": "0121 356 3333",
-     "fetchedAt": "2026-11-30T15:25:10.664Z"
+     "fetchedAt": "2026-12-14T20:49:48.081Z"
     },
     {
      "id": "go-birminghamstarcity",
@@ -427,8 +427,8 @@
       ],
       "sat": [
        [
-        "09:30",
-        "17:30"
+        "09:00",
+        "17:00"
        ]
       ],
       "sun": [
@@ -470,7 +470,7 @@
      "covered": true,
      "lit": true,
      "phone": "0121 326 6644",
-     "fetchedAt": "2026-11-30T15:25:16.778Z"
+     "fetchedAt": "2026-12-14T20:49:52.130Z"
     },
     {
      "id": "go-blackcountrybilston",
@@ -557,7 +557,7 @@
      "covered": true,
      "lit": true,
      "phone": "01902 637 700",
-     "fetchedAt": "2026-11-30T15:25:22.653Z"
+     "fetchedAt": "2026-12-14T20:49:56.771Z"
     },
     {
      "id": "go-bradford",
@@ -577,38 +577,38 @@
      "openingHours": {
       "mon": [
        [
-        "08:30",
+        "09:00",
         "23:00"
        ]
       ],
       "tue": [
        [
-        "08:30",
+        "09:00",
         "23:00"
        ]
       ],
       "wed": [
        [
-        "08:30",
+        "09:00",
         "23:00"
        ]
       ],
       "thu": [
        [
-        "08:30",
+        "09:00",
         "23:00"
        ]
       ],
       "fri": [
        [
-        "08:30",
+        "09:00",
         "23:00"
        ]
       ],
       "sat": [
        [
         "09:00",
-        "21:00"
+        "17:00"
        ]
       ],
       "sun": [
@@ -651,7 +651,7 @@
      "covered": true,
      "lit": true,
      "phone": "01274 610 061",
-     "fetchedAt": "2026-11-30T15:25:27.018Z"
+     "fetchedAt": "2026-12-14T20:50:00.964Z"
     },
     {
      "id": "go-bristolnorth",
@@ -696,7 +696,7 @@
       "fri": [
        [
         "10:00",
-        "23:00"
+        "21:00"
        ]
       ],
       "sat": [
@@ -744,7 +744,7 @@
      "covered": true,
      "lit": true,
      "phone": "0117 908 8811",
-     "fetchedAt": "2026-11-30T15:25:32.388Z"
+     "fetchedAt": "2026-12-14T20:50:05.404Z"
     },
     {
      "id": "go-bristolsouth",
@@ -794,13 +794,13 @@
       ],
       "sat": [
        [
-        "10:00",
+        "09:00",
         "18:00"
        ]
       ],
       "sun": [
        [
-        "10:00",
+        "09:00",
         "21:00"
        ]
       ]
@@ -843,7 +843,7 @@
      "covered": true,
      "lit": true,
      "phone": "0117 977 4455",
-     "fetchedAt": "2026-11-30T15:25:37.573Z"
+     "fetchedAt": "2026-12-14T20:50:10.732Z"
     },
     {
      "id": "go-chester",
@@ -941,7 +941,7 @@
      "covered": true,
      "lit": true,
      "phone": "01244 260 350",
-     "fetchedAt": "2026-11-30T15:25:41.785Z"
+     "fetchedAt": "2026-12-14T20:50:14.876Z"
     },
     {
      "id": "go-chingford",
@@ -1034,7 +1034,42 @@
      "covered": true,
      "lit": true,
      "phone": "0208 503 2220",
-     "fetchedAt": "2026-11-30T15:25:46.295Z"
+     "fetchedAt": "2026-12-14T20:50:19.076Z"
+    },
+    {
+     "id": "go-christmasopenings",
+     "slug": "christmasopenings",
+     "name": "GOALS",
+     "operator": "Goals",
+     "url": "https://www.goalsfootball.co.uk/our-clubs/christmasopenings",
+     "bookingUrl": "https://www.goalsfootball.co.uk/play/football/one/",
+     "address": null,
+     "postcode": null,
+     "district": null,
+     "region": null,
+     "lat": null,
+     "lng": null,
+     "geoSource": null,
+     "inLondon": false,
+     "openingHours": null,
+     "hoursSource": null,
+     "hoursQuotes": [],
+     "prices": [],
+     "priceFrom": null,
+     "surface": null,
+     "formats": [
+      5
+     ],
+     "pitchCount": null,
+     "parking": null,
+     "changingRooms": null,
+     "showers": null,
+     "bar": null,
+     "cafe": null,
+     "covered": null,
+     "lit": null,
+     "phone": null,
+     "fetchedAt": "2026-12-14T20:50:22.513Z"
     },
     {
      "id": "go-coventry",
@@ -1054,38 +1089,38 @@
      "openingHours": {
       "mon": [
        [
-        "09:00",
+        "10:00",
         "23:00"
        ]
       ],
       "tue": [
        [
-        "09:00",
+        "10:00",
         "23:00"
        ]
       ],
       "wed": [
        [
-        "09:00",
+        "10:00",
         "23:00"
        ]
       ],
       "thu": [
        [
-        "09:00",
+        "10:00",
         "23:00"
        ]
       ],
       "fri": [
        [
-        "09:00",
+        "10:00",
         "23:00"
        ]
       ],
       "sat": [
        [
         "09:00",
-        "22:00"
+        "17:00"
        ]
       ],
       "sun": [
@@ -1120,7 +1155,7 @@
      "covered": true,
      "lit": true,
      "phone": "02476 666 405",
-     "fetchedAt": "2026-11-30T15:25:51.308Z"
+     "fetchedAt": "2026-12-14T20:50:27.242Z"
     },
     {
      "id": "go-dagenham",
@@ -1213,7 +1248,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 595 7000",
-     "fetchedAt": "2026-11-30T15:25:56.123Z"
+     "fetchedAt": "2026-12-14T20:50:31.394Z"
     },
     {
      "id": "go-dartford",
@@ -1263,13 +1298,13 @@
       ],
       "sat": [
        [
-        "09:00",
+        "08:30",
         "23:00"
        ]
       ],
       "sun": [
        [
-        "09:00",
+        "08:30",
         "22:00"
        ]
       ]
@@ -1306,7 +1341,7 @@
      "covered": true,
      "lit": true,
      "phone": "01322 311 411",
-     "fetchedAt": "2026-11-30T15:26:00.677Z"
+     "fetchedAt": "2026-12-14T20:50:35.301Z"
     },
     {
      "id": "go-doncaster",
@@ -1399,7 +1434,7 @@
      "covered": true,
      "lit": true,
      "phone": "01302 965 220",
-     "fetchedAt": "2026-11-30T15:26:06.249Z"
+     "fetchedAt": "2026-12-14T20:50:39.458Z"
     },
     {
      "id": "go-dudleyrowleyregis",
@@ -1419,7 +1454,7 @@
      "openingHours": {
       "mon": [
        [
-        "09:30",
+        "09:00",
         "22:30"
        ]
       ],
@@ -1444,7 +1479,7 @@
       "fri": [
        [
         "09:30",
-        "22:30"
+        "22:00"
        ]
       ],
       "sat": [
@@ -1485,7 +1520,7 @@
      "covered": true,
      "lit": true,
      "phone": "0121 561 3000",
-     "fetchedAt": "2026-11-30T15:26:11.820Z"
+     "fetchedAt": "2026-12-14T20:50:44.707Z"
     },
     {
      "id": "go-eltham",
@@ -1530,18 +1565,18 @@
       "fri": [
        [
         "10:00",
-        "21:00"
+        "23:00"
        ]
       ],
       "sat": [
        [
-        "10:00",
-        "21:00"
+        "09:00",
+        "24:00"
        ]
       ],
       "sun": [
        [
-        "10:00",
+        "09:00",
         "21:00"
        ]
       ]
@@ -1570,7 +1605,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 912 0600",
-     "fetchedAt": "2026-11-30T15:26:16.481Z"
+     "fetchedAt": "2026-12-14T20:50:49.622Z"
     },
     {
      "id": "go-gillettecorner",
@@ -1663,7 +1698,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 912 0890",
-     "fetchedAt": "2026-11-30T15:26:21.126Z"
+     "fetchedAt": "2026-12-14T20:50:53.662Z"
     },
     {
      "id": "go-glasgowsouth",
@@ -1714,7 +1749,7 @@
       "sat": [
        [
         "09:00",
-        "22:00"
+        "17:00"
        ]
       ],
       "sun": [
@@ -1741,7 +1776,7 @@
      "covered": true,
      "lit": true,
      "phone": "0141 636 5334",
-     "fetchedAt": "2026-11-30T15:26:26.406Z"
+     "fetchedAt": "2026-12-14T20:50:58.656Z"
     },
     {
      "id": "go-glasgowwest",
@@ -1791,13 +1826,13 @@
       ],
       "sat": [
        [
-        "10:00",
+        "09:00",
         "17:00"
        ]
       ],
       "sun": [
        [
-        "10:00",
+        "09:00",
         "22:00"
        ]
       ]
@@ -1833,7 +1868,7 @@
      "covered": true,
      "lit": true,
      "phone": "0141 944 2020",
-     "fetchedAt": "2026-11-30T15:26:31.041Z"
+     "fetchedAt": "2026-12-14T20:51:03.200Z"
     },
     {
      "id": "go-hayes",
@@ -1938,7 +1973,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 606 0999",
-     "fetchedAt": "2026-11-30T15:26:35.622Z"
+     "fetchedAt": "2026-12-14T20:51:07.121Z"
     },
     {
      "id": "go-heathrow",
@@ -2030,7 +2065,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 569 1199",
-     "fetchedAt": "2026-11-30T15:26:40.409Z"
+     "fetchedAt": "2026-12-14T20:51:11.295Z"
     },
     {
      "id": "go-ipswich",
@@ -2123,7 +2158,7 @@
      "covered": true,
      "lit": true,
      "phone": "01473 300 060",
-     "fetchedAt": "2026-11-30T15:26:44.662Z"
+     "fetchedAt": "2026-12-14T20:51:16.117Z"
     },
     {
      "id": "go-leeds",
@@ -2168,7 +2203,7 @@
       "fri": [
        [
         "08:30",
-        "22:00"
+        "23:00"
        ]
       ],
       "sat": [
@@ -2217,7 +2252,7 @@
      "covered": true,
      "lit": true,
      "phone": "0113 263 3030",
-     "fetchedAt": "2026-11-30T15:26:51.193Z"
+     "fetchedAt": "2026-12-14T20:51:19.992Z"
     },
     {
      "id": "go-leicester",
@@ -2316,7 +2351,7 @@
      "covered": true,
      "lit": true,
      "phone": "0116 249 0555",
-     "fetchedAt": "2026-11-30T15:26:56.198Z"
+     "fetchedAt": "2026-12-14T20:51:23.905Z"
     },
     {
      "id": "go-liverpoolnorth",
@@ -2409,7 +2444,7 @@
      "covered": true,
      "lit": true,
      "phone": "0151 214 0711",
-     "fetchedAt": "2026-11-30T15:27:00.569Z"
+     "fetchedAt": "2026-12-14T20:51:29.406Z"
     },
     {
      "id": "go-liverpoolsouth",
@@ -2454,7 +2489,7 @@
       "fri": [
        [
         "10:00",
-        "21:30"
+        "22:30"
        ]
       ],
       "sat": [
@@ -2501,7 +2536,7 @@
      "covered": true,
      "lit": true,
      "phone": "0151 214 1090",
-     "fetchedAt": "2026-11-30T15:27:04.847Z"
+     "fetchedAt": "2026-12-14T20:51:33.930Z"
     },
     {
      "id": "go-manchester",
@@ -2593,7 +2628,7 @@
      "covered": true,
      "lit": true,
      "phone": "0161 441 4560",
-     "fetchedAt": "2026-11-30T15:27:09.812Z"
+     "fetchedAt": "2026-12-14T20:51:38.447Z"
     },
     {
      "id": "go-newcastle",
@@ -2638,7 +2673,7 @@
       "fri": [
        [
         "10:00",
-        "22:00"
+        "23:00"
        ]
       ],
       "sat": [
@@ -2681,7 +2716,7 @@
      "covered": true,
      "lit": true,
      "phone": "0191 217 3040",
-     "fetchedAt": "2026-11-30T15:27:14.036Z"
+     "fetchedAt": "2026-12-14T20:51:42.328Z"
     },
     {
      "id": "go-northampton",
@@ -2773,7 +2808,7 @@
      "covered": true,
      "lit": true,
      "phone": "01604 876 777",
-     "fetchedAt": "2026-11-30T15:27:19.652Z"
+     "fetchedAt": "2026-12-14T20:51:47.220Z"
     },
     {
      "id": "go-norwich",
@@ -2860,7 +2895,7 @@
      "covered": true,
      "lit": true,
      "phone": "01603 790 060",
-     "fetchedAt": "2026-11-30T15:27:24.049Z"
+     "fetchedAt": "2026-12-14T20:51:51.196Z"
     },
     {
      "id": "go-portsmouth",
@@ -2952,7 +2987,7 @@
      "covered": true,
      "lit": true,
      "phone": "02392 191 101",
-     "fetchedAt": "2026-11-30T15:27:28.319Z"
+     "fetchedAt": "2026-12-14T20:51:55.605Z"
     },
     {
      "id": "go-reading",
@@ -3044,7 +3079,7 @@
      "covered": true,
      "lit": true,
      "phone": "01183 721 077",
-     "fetchedAt": "2026-11-30T15:27:32.991Z"
+     "fetchedAt": "2026-12-14T20:52:00.622Z"
     },
     {
      "id": "go-ruislip",
@@ -3064,31 +3099,31 @@
      "openingHours": {
       "mon": [
        [
-        "09:00",
+        "10:00",
         "23:00"
        ]
       ],
       "tue": [
        [
-        "09:00",
+        "10:00",
         "23:00"
        ]
       ],
       "wed": [
        [
-        "09:00",
+        "10:00",
         "23:00"
        ]
       ],
       "thu": [
        [
-        "09:00",
+        "10:00",
         "23:00"
        ]
       ],
       "fri": [
        [
-        "09:00",
+        "10:00",
         "23:00"
        ]
       ],
@@ -3124,7 +3159,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 842 1010",
-     "fetchedAt": "2026-11-30T15:27:37.247Z"
+     "fetchedAt": "2026-12-14T20:52:05.758Z"
     },
     {
      "id": "go-sheffield",
@@ -3217,7 +3252,7 @@
      "covered": true,
      "lit": true,
      "phone": "0114 272 6700",
-     "fetchedAt": "2026-11-30T15:27:41.443Z"
+     "fetchedAt": "2026-12-14T20:52:09.652Z"
     },
     {
      "id": "go-southampton",
@@ -3237,38 +3272,38 @@
      "openingHours": {
       "mon": [
        [
-        "12:00",
+        "10:00",
         "23:00"
        ]
       ],
       "tue": [
        [
-        "12:00",
+        "10:00",
         "23:00"
        ]
       ],
       "wed": [
        [
-        "12:00",
+        "10:00",
         "23:00"
        ]
       ],
       "thu": [
        [
-        "12:00",
+        "10:00",
         "23:00"
        ]
       ],
       "fri": [
        [
-        "12:00",
+        "10:00",
         "23:00"
        ]
       ],
       "sat": [
        [
         "09:00",
-        "18:00"
+        "23:00"
        ]
       ],
       "sun": [
@@ -3298,7 +3333,7 @@
      "covered": true,
      "lit": true,
      "phone": "02380 510 666",
-     "fetchedAt": "2026-11-30T15:27:45.697Z"
+     "fetchedAt": "2026-12-14T20:52:13.824Z"
     },
     {
      "id": "go-southend",
@@ -3343,7 +3378,7 @@
       "fri": [
        [
         "10:00",
-        "21:00"
+        "22:00"
        ]
       ],
       "sat": [
@@ -3393,7 +3428,7 @@
      "covered": null,
      "lit": true,
      "phone": "01702 414 077",
-     "fetchedAt": "2026-11-30T15:27:52.428Z"
+     "fetchedAt": "2026-12-14T20:52:20.353Z"
     },
     {
      "id": "go-sunderland",
@@ -3473,7 +3508,7 @@
      "covered": true,
      "lit": true,
      "phone": "0191 337 0360",
-     "fetchedAt": "2026-11-30T15:27:57.528Z"
+     "fetchedAt": "2026-12-14T20:52:25.483Z"
     },
     {
      "id": "go-sutton",
@@ -3561,12 +3596,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "0208 644 1333",
-     "fetchedAt": "2026-11-30T15:28:02.194Z"
+     "fetchedAt": "2026-12-14T20:52:30.284Z"
     },
     {
      "id": "go-teesside",
@@ -3659,7 +3694,7 @@
      "covered": true,
      "lit": true,
      "phone": "01642 228 200",
-     "fetchedAt": "2026-11-30T15:28:06.425Z"
+     "fetchedAt": "2026-12-14T20:52:34.442Z"
     },
     {
      "id": "go-tolworth",
@@ -3753,7 +3788,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 337 2425",
-     "fetchedAt": "2026-11-30T15:28:11.471Z"
+     "fetchedAt": "2026-12-14T20:52:39.376Z"
     },
     {
      "id": "go-wembley",
@@ -3803,13 +3838,13 @@
       ],
       "sat": [
        [
-        "09:00",
+        "08:30",
         "23:00"
        ]
       ],
       "sun": [
        [
-        "09:00",
+        "08:30",
         "23:00"
        ]
       ]
@@ -3833,7 +3868,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 997 4040",
-     "fetchedAt": "2026-11-30T15:28:15.966Z"
+     "fetchedAt": "2026-12-14T20:52:43.283Z"
     },
     {
      "id": "go-wimbledon",
@@ -3925,7 +3960,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 949 1122",
-     "fetchedAt": "2026-11-30T15:28:21.608Z"
+     "fetchedAt": "2026-12-14T20:52:48.086Z"
     }
    ]
   },

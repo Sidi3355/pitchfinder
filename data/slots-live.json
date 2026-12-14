@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-30T15:54:52.405Z",
+ "fetchedAt": "2026-12-14T20:55:59.220Z",
  "offline": false,
  "pitchbooking": {
   "site": "https://pitchbooking.com",
@@ -2179,7 +2179,7 @@
     "bands": [],
     "priceSummary": "Please see calendar for availability and prices.",
     "skipped": null,
-    "fetchedAt": "2026-11-30T15:54:05.913Z"
+    "fetchedAt": "2026-12-14T20:55:34.874Z"
    },
    {
     "slug": "berkeley-fields",
@@ -4257,108 +4257,34 @@
    {
     "slug": "castlehaven-sports-pitch",
     "url": "https://www.playfinder.com/london/venue/castlehaven-sports-pitch",
-    "name": "Castlehaven Sports Pitch",
-    "area": "Camden",
-    "address": "23 Castlehaven Road, Camden Town, Camden Town, NW1 8RU",
-    "postcode": "NW1 8RU",
-    "lat": 51.542811,
-    "lng": -0.144604,
-    "region": "London",
-    "district": "Camden",
-    "inLondon": true,
-    "hours": {
-     "mon": [
-      [
-       "09:00",
-       "15:00"
-      ]
-     ],
-     "tue": [
-      [
-       "09:00",
-       "15:00"
-      ]
-     ],
-     "wed": [
-      [
-       "09:00",
-       "15:00"
-      ]
-     ],
-     "thu": [
-      [
-       "09:00",
-       "15:00"
-      ]
-     ],
-     "fri": [
-      [
-       "09:00",
-       "15:00"
-      ]
-     ],
-     "sat": [
-      [
-       "09:00",
-       "22:00"
-      ]
-     ],
-     "sun": [
-      [
-       "09:00",
-       "22:00"
-      ]
-     ]
-    },
-    "hoursQuotes": [
-     "Monday 09:00 – 15:00",
-     "Tuesday 09:00 – 15:00",
-     "Wednesday 09:00 – 15:00",
-     "Thursday 09:00 – 15:00",
-     "Friday 09:00 – 15:00",
-     "Saturday 09:00 - 22:00",
-     "Sunday 09:00 - 22:00"
-    ],
+    "name": "Error 503 Backend fetch failed",
+    "area": null,
+    "address": null,
+    "postcode": null,
+    "lat": null,
+    "lng": null,
+    "region": null,
+    "district": null,
+    "inLondon": false,
+    "hours": null,
+    "hoursQuotes": [],
     "facilities": {
      "parking": null,
-     "changingRooms": true,
+     "changingRooms": null,
      "showers": null,
      "bar": null,
      "cafe": null,
      "covered": null,
-     "lit": true,
-     "surface": "3g",
-     "formats": [
-      9
-     ],
+     "lit": null,
+     "surface": null,
+     "formats": [],
      "pitchCount": null
     },
-    "pitches": [
-     {
-      "url": "https://www.playfinder.com/london/venue/castlehaven-sports-pitch/football-9-a-side-41636",
-      "label": "9 a side | Astroturf",
-      "format": 9,
-      "surface": "astro",
-      "weekStart": null,
-      "dayAssignment": "sequence",
-      "slotsSeen": 0,
-      "pricedSlots": 0
-     },
-     {
-      "url": "https://www.playfinder.com/london/venue/castlehaven-sports-pitch/football-5-a-side-42250",
-      "label": "5 a side | Astroturf",
-      "format": 5,
-      "surface": "astro",
-      "weekStart": null,
-      "dayAssignment": "sequence",
-      "slotsSeen": 0,
-      "pricedSlots": 0
-     }
-    ],
+    "pitches": [],
     "bands": [],
-    "priceSummary": "Please check calendar for availability and prices",
-    "skipped": null,
-    "fetchedAt": "2026-11-30T15:52:55.343Z"
+    "priceSummary": null,
+    "skipped": "page answered 503",
+    "fetchedAt": "2026-12-14T20:55:06.587Z"
    },
    {
     "slug": "caterham-school-sports-centre",
@@ -4457,57 +4383,34 @@
    {
     "slug": "cavendish-sports-ground",
     "url": "https://www.playfinder.com/london/venue/cavendish-sports-ground",
-    "name": "Cavendish Sports Ground",
-    "area": "Waltham Forest",
-    "address": "Access via Parmiters Sports Ground, 102a Nelson Road, South Chingford, E4 9AR",
-    "postcode": "E4 9AR",
-    "lat": 51.606357,
-    "lng": -0.013671,
-    "region": "London",
-    "district": "Waltham Forest",
-    "inLondon": true,
+    "name": "Error 503 Backend fetch failed",
+    "area": null,
+    "address": null,
+    "postcode": null,
+    "lat": null,
+    "lng": null,
+    "region": null,
+    "district": null,
+    "inLondon": false,
     "hours": null,
     "hoursQuotes": [],
     "facilities": {
-     "parking": true,
-     "changingRooms": true,
+     "parking": null,
+     "changingRooms": null,
      "showers": null,
      "bar": null,
      "cafe": null,
      "covered": null,
      "lit": null,
      "surface": null,
-     "formats": [
-      11
-     ],
+     "formats": [],
      "pitchCount": null
     },
-    "pitches": [
-     {
-      "url": "https://www.playfinder.com/london/venue/cavendish-sports-ground/football-11-a-side-38910",
-      "label": "11 a side | Grass",
-      "format": 11,
-      "surface": "grass",
-      "weekStart": null,
-      "dayAssignment": null,
-      "slotsSeen": 0,
-      "pricedSlots": 0
-     },
-     {
-      "url": "https://www.playfinder.com/london/venue/cavendish-sports-ground/football-5-a-side-41165",
-      "label": "5 a side | Grass",
-      "format": 5,
-      "surface": "grass",
-      "weekStart": null,
-      "dayAssignment": null,
-      "slotsSeen": 0,
-      "pricedSlots": 0
-     }
-    ],
+    "pitches": [],
     "bands": [],
-    "priceSummary": "Please see calendar for availability and prices",
-    "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-11-30T15:52:41.056Z"
+    "priceSummary": null,
+    "skipped": "page answered 503",
+    "fetchedAt": "2026-12-14T20:54:51.811Z"
    },
    {
     "slug": "centenary-park-",
@@ -6105,106 +6008,34 @@
    {
     "slug": "dagenham-goals",
     "url": "https://www.playfinder.com/london/venue/dagenham-goals",
-    "name": "Goals Dagenham",
-    "area": "Barking and Dagenham",
-    "address": "Dagenham Leisure Park, Ripple Road, Dagenham, RM9 6XW",
-    "postcode": "RM9 6XW",
-    "lat": 51.532856,
-    "lng": 0.132563,
-    "region": "London",
-    "district": "Barking and Dagenham",
-    "inLondon": true,
-    "hours": {
-     "mon": [
-      [
-       "12:00",
-       "20:00"
-      ]
-     ],
-     "tue": [
-      [
-       "12:00",
-       "20:00"
-      ]
-     ],
-     "wed": [
-      [
-       "12:00",
-       "20:00"
-      ]
-     ],
-     "thu": [
-      [
-       "12:00",
-       "20:00"
-      ]
-     ],
-     "fri": [],
-     "sat": [],
-     "sun": [
-      [
-       "12:00",
-       "20:00"
-      ]
-     ]
-    },
-    "hoursQuotes": [
-     "Monday 12:00 - 20:00",
-     "Tuesday 12:00 - 20:00",
-     "Wednesday 12:00 - 20:00",
-     "Thursday 12:00 - 20:00",
-     "Sunday 12:00 - 20:00"
-    ],
+    "name": "Error 503 Backend fetch failed",
+    "area": null,
+    "address": null,
+    "postcode": null,
+    "lat": null,
+    "lng": null,
+    "region": null,
+    "district": null,
+    "inLondon": false,
+    "hours": null,
+    "hoursQuotes": [],
     "facilities": {
-     "parking": true,
-     "changingRooms": true,
+     "parking": null,
+     "changingRooms": null,
      "showers": null,
      "bar": null,
      "cafe": null,
      "covered": null,
-     "lit": true,
-     "surface": "3g",
-     "formats": [
-      5
-     ],
+     "lit": null,
+     "surface": null,
+     "formats": [],
      "pitchCount": null
     },
-    "pitches": [
-     {
-      "url": "https://www.playfinder.com/london/venue/dagenham-goals/football-5-a-side-37525",
-      "label": "5 a side | 3G Astroturf",
-      "format": 5,
-      "surface": "3g",
-      "weekStart": "2026-12-02",
-      "dayAssignment": "sequence",
-      "slotsSeen": 0,
-      "pricedSlots": 0
-     },
-     {
-      "url": "https://www.playfinder.com/london/venue/dagenham-goals/football-7-a-side-37526",
-      "label": "7 a side | 3G Astroturf",
-      "format": 7,
-      "surface": "3g",
-      "weekStart": "2026-12-02",
-      "dayAssignment": "sequence",
-      "slotsSeen": 0,
-      "pricedSlots": 0
-     },
-     {
-      "url": "https://www.playfinder.com/london/venue/dagenham-goals/football-8-a-side-39941",
-      "label": "8 a side | 3G Astroturf",
-      "format": 8,
-      "surface": "3g",
-      "weekStart": "2026-12-02",
-      "dayAssignment": "sequence",
-      "slotsSeen": 0,
-      "pricedSlots": 0
-     }
-    ],
+    "pitches": [],
     "bands": [],
-    "priceSummary": "Peak £61.00/hour",
-    "skipped": null,
-    "fetchedAt": "2026-11-30T15:52:16.812Z"
+    "priceSummary": null,
+    "skipped": "page answered 503",
+    "fetchedAt": "2026-12-14T20:54:44.902Z"
    },
    {
     "slug": "david-lloyd-bushey",
@@ -7152,68 +6983,34 @@
    {
     "slug": "elthorne-waterside-pitches",
     "url": "https://www.playfinder.com/london/venue/elthorne-waterside-pitches",
-    "name": "Elthorne Waterside Pitches",
-    "area": "Ealing",
-    "address": "Off Westlea Rd, Boston Rd, London, W7 2AD",
-    "postcode": "W7 2AD",
-    "lat": 51.50048,
-    "lng": -0.329307,
-    "region": "London",
-    "district": "Ealing",
-    "inLondon": true,
-    "hours": {
-     "mon": [],
-     "tue": [],
-     "wed": [],
-     "thu": [],
-     "fri": [],
-     "sat": [
-      [
-       "10:30",
-       "16:30"
-      ]
-     ],
-     "sun": [
-      [
-       "10:30",
-       "16:30"
-      ]
-     ]
-    },
-    "hoursQuotes": [
-     "Saturday 10:30 - 16:30",
-     "Sunday 10:30 - 16:30"
-    ],
+    "name": "Error 503 Backend fetch failed",
+    "area": null,
+    "address": null,
+    "postcode": null,
+    "lat": null,
+    "lng": null,
+    "region": null,
+    "district": null,
+    "inLondon": false,
+    "hours": null,
+    "hoursQuotes": [],
     "facilities": {
      "parking": null,
-     "changingRooms": true,
+     "changingRooms": null,
      "showers": null,
      "bar": null,
      "cafe": null,
      "covered": null,
      "lit": null,
      "surface": null,
-     "formats": [
-      11
-     ],
+     "formats": [],
      "pitchCount": null
     },
-    "pitches": [
-     {
-      "url": "https://www.playfinder.com/london/venue/elthorne-waterside-pitches/football-11-a-side-41842",
-      "label": "11 a side | Grass",
-      "format": 11,
-      "surface": "grass",
-      "weekStart": null,
-      "dayAssignment": null,
-      "slotsSeen": 0,
-      "pricedSlots": 0
-     }
-    ],
+    "pitches": [],
     "bands": [],
-    "priceSummary": "Please enquire for availability and price.",
-    "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-11-30T15:53:13.327Z"
+    "priceSummary": null,
+    "skipped": "page answered 503",
+    "fetchedAt": "2026-12-14T20:55:13.491Z"
    },
    {
     "slug": "epsom-and-ewell-high-school",
@@ -7256,7 +7053,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-11-30T15:54:20.397Z"
+    "fetchedAt": "2026-12-14T20:55:47.855Z"
    },
    {
     "slug": "fairfield-recreation-ground",
@@ -7489,7 +7286,7 @@
     "bands": [],
     "priceSummary": "Please see calendar for availability and prices.",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-11-30T15:52:48.315Z"
+    "fetchedAt": "2026-12-14T20:54:59.640Z"
    },
    {
     "slug": "ferndale-community-sports-centre",
@@ -8384,7 +8181,7 @@
     "bands": [],
     "priceSummary": "Please check calendar above",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-11-30T15:54:30.630Z"
+    "fetchedAt": "2026-12-14T20:55:57.138Z"
    },
    {
     "slug": "haberdasher-s-crayford-primary-school",
@@ -12327,118 +12124,34 @@
    {
     "slug": "low-hall-sports-ground",
     "url": "https://www.playfinder.com/london/venue/low-hall-sports-ground",
-    "name": "Low Hall Sports Ground",
-    "area": "Waltham Forest",
-    "address": "South Access Road, Walthamstow, Waltham Forest, E17 8AX",
-    "postcode": "E17 8AX",
-    "lat": 51.576755,
-    "lng": -0.035037,
-    "region": "London",
-    "district": "Waltham Forest",
-    "inLondon": true,
-    "hours": {
-     "mon": [
-      [
-       "14:30",
-       "22:30"
-      ]
-     ],
-     "tue": [
-      [
-       "14:30",
-       "22:30"
-      ]
-     ],
-     "wed": [
-      [
-       "14:30",
-       "22:30"
-      ]
-     ],
-     "thu": [
-      [
-       "14:30",
-       "22:30"
-      ]
-     ],
-     "fri": [
-      [
-       "14:30",
-       "22:30"
-      ]
-     ],
-     "sat": [
-      [
-       "09:30",
-       "22:30"
-      ]
-     ],
-     "sun": [
-      [
-       "09:30",
-       "22:30"
-      ]
-     ]
-    },
-    "hoursQuotes": [
-     "Monday 14:30 - 22:30",
-     "Tuesday 14:30 - 22:30",
-     "Wednesday 14:30 - 22:30",
-     "Thursday 14:30 - 22:30",
-     "Friday 14:30 - 22:30",
-     "Saturday 09:30 - 22:30",
-     "Sunday 09:30 - 22:30"
-    ],
+    "name": "Error 503 Backend fetch failed",
+    "area": null,
+    "address": null,
+    "postcode": null,
+    "lat": null,
+    "lng": null,
+    "region": null,
+    "district": null,
+    "inLondon": false,
+    "hours": null,
+    "hoursQuotes": [],
     "facilities": {
-     "parking": true,
-     "changingRooms": true,
-     "showers": true,
+     "parking": null,
+     "changingRooms": null,
+     "showers": null,
      "bar": null,
      "cafe": null,
      "covered": null,
      "lit": null,
-     "surface": "3g",
-     "formats": [
-      9
-     ],
+     "surface": null,
+     "formats": [],
      "pitchCount": null
     },
-    "pitches": [
-     {
-      "url": "https://www.playfinder.com/london/venue/low-hall-sports-ground/football-9-a-side-92580",
-      "label": "9 a side | Grass",
-      "format": 9,
-      "surface": "grass",
-      "weekStart": null,
-      "dayAssignment": null,
-      "slotsSeen": 0,
-      "pricedSlots": 0
-     },
-     {
-      "url": "https://www.playfinder.com/london/venue/low-hall-sports-ground/football-9-a-side-32261",
-      "label": "9 a side | Astroturf",
-      "format": 9,
-      "surface": "astro",
-      "weekStart": null,
-      "dayAssignment": "sequence",
-      "slotsSeen": 0,
-      "pricedSlots": 0
-     },
-     {
-      "url": "https://www.playfinder.com/london/venue/low-hall-sports-ground/football-7-a-side-37580",
-      "label": "7 a side | 3G Astroturf",
-      "format": 7,
-      "surface": "3g",
-      "weekStart": null,
-      "dayAssignment": "sequence",
-      "slotsSeen": 0,
-      "pricedSlots": 0
-     }
-    ],
+    "pitches": [],
     "bands": [],
-    "priceSummary": "Please see calendar above for availability and prices",
-    "skipped": null,
-    "fetchedAt": "2026-11-30T15:53:19.954Z"
+    "priceSummary": null,
+    "skipped": "page answered 503",
+    "fetchedAt": "2026-12-14T20:55:20.396Z"
    },
    {
     "slug": "lyttelton-playing-fields",
@@ -14431,7 +14144,7 @@
     "bands": [],
     "priceSummary": "Please enquire for availability and price",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-11-30T15:52:04.653Z"
+    "fetchedAt": "2026-12-14T20:54:30.653Z"
    },
    {
     "slug": "north-greenwich-astroturf",
@@ -15320,77 +15033,34 @@
    {
     "slug": "perivale-park",
     "url": "https://www.playfinder.com/london/venue/perivale-park",
-    "name": "Perivale Park",
-    "area": "Ealing",
-    "address": "Leaver Gardens, Greenford, Ealing, UB6 8HA",
-    "postcode": "UB6 8HA",
-    "lat": 51.532875,
-    "lng": -0.342308,
-    "region": "London",
-    "district": "Ealing",
-    "inLondon": true,
+    "name": "Error 503 Backend fetch failed",
+    "area": null,
+    "address": null,
+    "postcode": null,
+    "lat": null,
+    "lng": null,
+    "region": null,
+    "district": null,
+    "inLondon": false,
     "hours": null,
     "hoursQuotes": [],
     "facilities": {
-     "parking": true,
-     "changingRooms": true,
+     "parking": null,
+     "changingRooms": null,
      "showers": null,
      "bar": null,
      "cafe": null,
      "covered": null,
      "lit": null,
      "surface": null,
-     "formats": [
-      11
-     ],
+     "formats": [],
      "pitchCount": null
     },
-    "pitches": [
-     {
-      "url": "https://www.playfinder.com/london/venue/perivale-park/football-11-a-side-32096",
-      "label": "11 a side | Grass",
-      "format": 11,
-      "surface": "grass",
-      "weekStart": null,
-      "dayAssignment": null,
-      "slotsSeen": 0,
-      "pricedSlots": 0
-     },
-     {
-      "url": "https://www.playfinder.com/london/venue/perivale-park/football-5-a-side-41838",
-      "label": "5 a side | Grass",
-      "format": 5,
-      "surface": "grass",
-      "weekStart": null,
-      "dayAssignment": null,
-      "slotsSeen": 0,
-      "pricedSlots": 0
-     },
-     {
-      "url": "https://www.playfinder.com/london/venue/perivale-park/football-7-a-side-41839",
-      "label": "7 a side | Grass",
-      "format": 7,
-      "surface": "grass",
-      "weekStart": null,
-      "dayAssignment": null,
-      "slotsSeen": 0,
-      "pricedSlots": 0
-     },
-     {
-      "url": "https://www.playfinder.com/london/venue/perivale-park/football-9-a-side-41840",
-      "label": "9 a side | Grass",
-      "format": 9,
-      "surface": "grass",
-      "weekStart": null,
-      "dayAssignment": null,
-      "slotsSeen": 0,
-      "pricedSlots": 0
-     }
-    ],
+    "pitches": [],
     "bands": [],
-    "priceSummary": "Please see calendar for availability and prices.",
-    "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-11-30T15:53:57.366Z"
+    "priceSummary": null,
+    "skipped": "page answered 503",
+    "fetchedAt": "2026-12-14T20:55:27.299Z"
    },
    {
     "slug": "pinkneys-green-cricket-club",
@@ -22769,7 +22439,7 @@
     "bands": [],
     "priceSummary": "Please enquire for price",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-11-30T15:52:11.741Z"
+    "fetchedAt": "2026-12-14T20:54:37.986Z"
    },
    {
     "slug": "southgate-hockey-centre",
@@ -28080,7 +27750,7 @@
   ]
  },
  "run": {
-  "pagesRead": 239,
+  "pagesRead": 26,
   "stoppedBy": null
  }
 }

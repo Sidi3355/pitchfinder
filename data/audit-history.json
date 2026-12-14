@@ -206,5 +206,21 @@
     "deadBookingUrls": 13,
     "coordinateMismatches": 0,
     "offline": false
+  },
+  {
+    "date": "2026-12-14",
+    "datasetGeneratedAt": "2026-12-14T20:59:10.903Z",
+    "pitches": 270,
+    "unnamed": 0,
+    "noSurface": 1,
+    "noLit": 64,
+    "noPostcode": 17,
+    "duplicates": 0,
+    "curated": 26,
+    "unverifiedCuratedFacts": 142,
+    "stalePrices": 26,
+    "deadBookingUrls": 12,
+    "coordinateMismatches": 0,
+    "offline": false
   }
 ]
