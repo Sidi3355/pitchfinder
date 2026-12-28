@@ -7,27 +7,27 @@
  "https://enablelc.org/battersea-park-millennium-arena": {
   "status": 200,
   "finalUrl": "https://enablelc.org/battersea-park-millennium-arena-athletics-camp/",
-  "checkedAt": "2026-12-14T21:00:40.782Z"
+  "checkedAt": "2026-12-28T13:49:32.438Z"
  },
  "https://enablelc.org/millennium-arena": {
   "status": 404,
   "finalUrl": "https://enablelc.org/millennium-arena",
-  "checkedAt": "2026-12-14T20:59:52.363Z"
+  "checkedAt": "2026-12-28T13:48:44.811Z"
  },
  "https://enablelc.org/millennium-arena/": {
   "status": 404,
   "finalUrl": "https://enablelc.org/millennium-arena/",
-  "checkedAt": "2026-12-14T21:00:31.465Z"
+  "checkedAt": "2026-12-28T13:49:23.017Z"
  },
  "https://enablelc.org/sport/millennium-arena": {
   "status": 404,
   "finalUrl": "https://enablelc.org/sport/millennium-arena",
-  "checkedAt": "2026-12-14T21:00:37.456Z"
+  "checkedAt": "2026-12-28T13:49:29.079Z"
  },
  "https://hackney.gov.uk/hackney-marshes": {
   "status": 200,
   "finalUrl": "https://www.hackney.gov.uk/libraries-parks-and-leisure/parks-and-green-spaces/parks-list/hackney-marshes",
-  "checkedAt": "2026-12-14T21:00:19.318Z"
+  "checkedAt": "2026-12-28T13:49:10.890Z"
  },
  "https://www.better.org.uk/": {
   "status": 200,
@@ -37,57 +37,57 @@
  "https://www.better.org.uk/leisure-centre/london/bromley/crystal-palace-national-sports-centre": {
   "status": 200,
   "finalUrl": "https://www.better.org.uk/leisure-centre/london/crystal-palace/crystal-palace-national-sports-centre",
-  "checkedAt": "2026-12-14T20:59:59.519Z"
+  "checkedAt": "2026-12-28T13:48:52.734Z"
  },
  "https://www.better.org.uk/leisure-centre/london/camden/talacre-community-sports-centre": {
   "status": 200,
   "finalUrl": "https://www.better.org.uk/leisure-centre/london/camden/talacre-community-sports-centre",
-  "checkedAt": "2026-12-14T20:59:56.927Z"
+  "checkedAt": "2026-12-28T13:48:50.047Z"
  },
  "https://www.better.org.uk/leisure-centre/london/tower-hamlets/mile-end-park-leisure-centre": {
   "status": 200,
   "finalUrl": "https://be-well.org.uk/centres/mile-end-leisure-centre-and-stadium/",
-  "checkedAt": "2026-12-14T20:59:49.487Z"
+  "checkedAt": "2026-12-28T13:48:41.363Z"
  },
  "https://www.blackprincetrust.org.uk/": {
   "status": 200,
-  "finalUrl": "https://blackprincetrust.org.uk/",
-  "checkedAt": "2026-12-14T21:00:04.406Z"
+  "finalUrl": "https://www.blackprincetrust.org.uk/cgi-sys/suspendedpage.cgi",
+  "checkedAt": "2026-12-28T13:48:55.575Z"
  },
  "https://www.coramsfields.org.uk/": {
   "status": 0,
   "error": "fetch failed",
-  "checkedAt": "2026-12-14T21:00:53.278Z"
+  "checkedAt": "2026-12-28T13:49:44.934Z"
  },
  "https://www.coramsfields.org.uk/sports-programme/": {
   "status": 0,
   "error": "fetch failed",
-  "checkedAt": "2026-12-14T21:00:16.899Z"
+  "checkedAt": "2026-12-28T13:49:08.066Z"
  },
  "https://www.coramsfields.org/": {
   "status": 200,
   "finalUrl": "https://coramsfields.org/",
-  "checkedAt": "2026-12-14T21:00:58.090Z"
+  "checkedAt": "2026-12-28T13:49:49.232Z"
  },
  "https://www.enablelc.org/millennium-arena": {
   "status": 404,
   "finalUrl": "https://enablelc.org/millennium-arena",
-  "checkedAt": "2026-12-14T21:00:34.882Z"
+  "checkedAt": "2026-12-28T13:49:26.452Z"
  },
  "https://www.everyoneactive.com/": {
   "status": 403,
   "finalUrl": "https://www.everyoneactive.com/",
-  "checkedAt": "2026-12-14T21:00:28.540Z"
+  "checkedAt": "2026-12-28T13:49:20.013Z"
  },
  "https://www.everyoneactive.com/centre/paddington-recreation-ground/": {
   "status": 403,
   "finalUrl": "https://www.everyoneactive.com/centre/paddington-recreation-ground/",
-  "checkedAt": "2026-12-14T20:59:54.398Z"
+  "checkedAt": "2026-12-28T13:48:46.845Z"
  },
  "https://www.everyoneactive.com/centre/westway-sports-fitness-centre/": {
   "status": 403,
   "finalUrl": "https://www.everyoneactive.com/centre/westway-sports-fitness-centre/",
-  "checkedAt": "2026-12-14T20:59:43.785Z"
+  "checkedAt": "2026-12-28T13:48:35.348Z"
  },
  "https://www.goalsfootball.co.uk/": {
   "status": 200,
@@ -157,42 +157,42 @@
  "https://www.goalsfootball.co.uk/football-centres/beckenham": {
   "status": 200,
   "finalUrl": "https://www.goalsfootball.co.uk/our-clubs/south-east/beckenham/",
-  "checkedAt": "2026-12-14T20:59:26.015Z"
+  "checkedAt": "2026-12-28T13:48:17.262Z"
  },
  "https://www.goalsfootball.co.uk/football-centres/bexleyheath": {
   "status": 200,
   "finalUrl": "https://www.goalsfootball.co.uk/our-clubs/south-east/bexleyheath/",
-  "checkedAt": "2026-12-14T20:59:28.265Z"
+  "checkedAt": "2026-12-28T13:48:19.553Z"
  },
  "https://www.goalsfootball.co.uk/football-centres/chingford": {
   "status": 200,
   "finalUrl": "https://www.goalsfootball.co.uk/our-clubs/south-east/chingford/",
-  "checkedAt": "2026-12-14T20:59:39.503Z"
+  "checkedAt": "2026-12-28T13:48:31.008Z"
  },
  "https://www.goalsfootball.co.uk/football-centres/dagenham": {
   "status": 200,
   "finalUrl": "https://www.goalsfootball.co.uk/our-clubs/south-east/dagenham/",
-  "checkedAt": "2026-12-14T20:59:30.513Z"
+  "checkedAt": "2026-12-28T13:48:21.846Z"
  },
  "https://www.goalsfootball.co.uk/football-centres/gillette-corner": {
   "status": 200,
   "finalUrl": "https://www.goalsfootball.co.uk/our-clubs/south-east/gillette-corner/",
-  "checkedAt": "2026-12-14T20:59:37.255Z"
+  "checkedAt": "2026-12-28T13:48:28.717Z"
  },
  "https://www.goalsfootball.co.uk/football-centres/hayes": {
   "status": 200,
   "finalUrl": "https://www.goalsfootball.co.uk/our-clubs/south-east/hayes/",
-  "checkedAt": "2026-12-14T20:59:35.008Z"
+  "checkedAt": "2026-12-28T13:48:26.427Z"
  },
  "https://www.goalsfootball.co.uk/football-centres/ruislip": {
   "status": 200,
   "finalUrl": "https://www.goalsfootball.co.uk/our-clubs/south-east/ruislip/",
-  "checkedAt": "2026-12-14T20:59:32.761Z"
+  "checkedAt": "2026-12-28T13:48:24.136Z"
  },
  "https://www.goalsfootball.co.uk/football-centres/sutton": {
   "status": 200,
   "finalUrl": "https://www.goalsfootball.co.uk/our-clubs/south-east/sutton/",
-  "checkedAt": "2026-12-14T20:59:41.750Z"
+  "checkedAt": "2026-12-28T13:48:33.298Z"
  },
  "https://www.goalsfootball.co.uk/gillette-corner": {
   "status": 404,
@@ -337,32 +337,32 @@
  "https://www.islington.gov.uk/": {
   "status": 200,
   "finalUrl": "https://www.islington.gov.uk/",
-  "checkedAt": "2026-12-14T21:01:09.560Z"
+  "checkedAt": "2026-12-28T13:50:00.748Z"
  },
  "https://www.islington.gov.uk/leisure-and-sport": {
   "status": 404,
   "finalUrl": "https://www.islington.gov.uk/leisure-and-sport",
-  "checkedAt": "2026-12-14T21:01:02.855Z"
+  "checkedAt": "2026-12-28T13:49:53.985Z"
  },
  "https://www.islington.gov.uk/sport-and-leisure": {
   "status": 404,
   "finalUrl": "https://www.islington.gov.uk/sport-and-leisure",
-  "checkedAt": "2026-12-14T21:01:00.631Z"
+  "checkedAt": "2026-12-28T13:49:51.731Z"
  },
  "https://www.islington.gov.uk/sports-parks-and-trees": {
   "status": 404,
   "finalUrl": "https://www.islington.gov.uk/sports-parks-and-trees",
-  "checkedAt": "2026-12-14T21:01:05.069Z"
+  "checkedAt": "2026-12-28T13:49:56.226Z"
  },
  "https://www.islington.gov.uk/sports-parks-and-trees/sports-and-physical-activity": {
   "status": 404,
   "finalUrl": "https://www.islington.gov.uk/sports-parks-and-trees/sports-and-physical-activity",
-  "checkedAt": "2026-12-14T21:00:24.382Z"
+  "checkedAt": "2026-12-28T13:49:15.892Z"
  },
  "https://www.islington.gov.uk/sports-parks-and-trees/sports-and-physical-activity/market-road-pitches": {
   "status": 404,
   "finalUrl": "https://www.islington.gov.uk/sports-parks-and-trees/sports-and-physical-activity/market-road-pitches",
-  "checkedAt": "2026-12-14T21:01:07.298Z"
+  "checkedAt": "2026-12-28T13:49:58.479Z"
  },
  "https://www.powerleague.co.uk/": {
   "status": 403,
@@ -407,47 +407,47 @@
  "https://www.powerleague.com/": {
   "status": 403,
   "finalUrl": "https://www.powerleague.com/",
-  "checkedAt": "2026-12-14T21:00:26.507Z"
+  "checkedAt": "2026-12-28T13:49:17.996Z"
  },
  "https://www.powerleague.com/location/barnet": {
   "status": 403,
   "finalUrl": "https://www.powerleague.com/location/barnet",
-  "checkedAt": "2026-12-14T20:59:19.122Z"
+  "checkedAt": "2026-12-28T13:48:10.314Z"
  },
  "https://www.powerleague.com/location/canary-wharf": {
   "status": 403,
   "finalUrl": "https://www.powerleague.com/location/canary-wharf",
-  "checkedAt": "2026-12-14T20:59:23.142Z"
+  "checkedAt": "2026-12-28T13:48:14.325Z"
  },
  "https://www.powerleague.com/location/croydon": {
   "status": 403,
   "finalUrl": "https://www.powerleague.com/location/croydon",
-  "checkedAt": "2026-12-14T20:59:21.132Z"
+  "checkedAt": "2026-12-28T13:48:12.320Z"
  },
  "https://www.powerleague.com/location/mill-hill": {
   "status": 403,
   "finalUrl": "https://www.powerleague.com/location/mill-hill",
-  "checkedAt": "2026-12-14T20:59:17.112Z"
+  "checkedAt": "2026-12-28T13:48:08.309Z"
  },
  "https://www.powerleague.com/location/shoreditch": {
   "status": 403,
   "finalUrl": "https://www.powerleague.com/location/shoreditch",
-  "checkedAt": "2026-12-14T20:59:11.080Z"
+  "checkedAt": "2026-12-28T13:48:02.288Z"
  },
  "https://www.powerleague.com/location/vauxhall": {
   "status": 403,
   "finalUrl": "https://www.powerleague.com/location/vauxhall",
-  "checkedAt": "2026-12-14T20:59:13.093Z"
+  "checkedAt": "2026-12-28T13:48:04.294Z"
  },
  "https://www.powerleague.com/location/wembley": {
   "status": 403,
   "finalUrl": "https://www.powerleague.com/location/wembley",
-  "checkedAt": "2026-12-14T20:59:15.102Z"
+  "checkedAt": "2026-12-28T13:48:06.299Z"
  },
  "https://www.royalparks.org.uk/": {
   "status": 200,
   "finalUrl": "https://www.royalparks.org.uk/",
-  "checkedAt": "2026-12-14T21:00:21.942Z"
+  "checkedAt": "2026-12-28T13:49:13.236Z"
  },
  "https://www.royalparks.org.uk/parks/the-regents-park/things-to-see-and-do/sports-and-leisure/the-hub": {
   "status": 404,

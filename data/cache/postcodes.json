@@ -440,6 +440,13 @@
   "distanceM": 108,
   "at": "2026-09-11"
  },
+ "51.3130,-0.1553": {
+  "postcode": "CR5 3DR",
+  "district": "Croydon",
+  "ward": "Coulsdon Town",
+  "distanceM": 88,
+  "at": "2026-12-28"
+ },
  "51.3134,0.1225": {
   "postcode": "TN14 7LE",
   "district": "Sevenoaks",
@@ -593,6 +600,13 @@
   "ward": "Carshalton South & Clockhouse",
   "distanceM": 113,
   "at": "2026-09-11"
+ },
+ "51.3249,-0.1616": {
+  "postcode": "CR5 2QU",
+  "district": "Sutton",
+  "ward": "Carshalton South & Clockhouse",
+  "distanceM": 115,
+  "at": "2026-12-28"
  },
  "51.3251,-0.1734": {
   "postcode": "SM7 3HB",
@@ -3932,6 +3946,13 @@
   "ward": "Wandsworth Common",
   "distanceM": 63,
   "at": "2026-09-11"
+ },
+ "51.4403,-0.1418": {
+  "postcode": "SW12 9LP",
+  "district": "Wandsworth",
+  "ward": "South Balham",
+  "distanceM": 145,
+  "at": "2026-12-28"
  },
  "51.4405,-0.4062": {
   "postcode": "TW13 7AY",
@@ -11094,6 +11115,13 @@
   "distanceM": 94,
   "at": "2026-09-11"
  },
+ "51.6088,-0.3523": {
+  "postcode": "HA3 6QJ",
+  "district": "Harrow",
+  "ward": "Harrow Weald",
+  "distanceM": 76,
+  "at": "2026-12-28"
+ },
  "51.6091,-0.2928": {
   "postcode": "HA8 6RH",
   "district": "Harrow",
@@ -11178,6 +11206,13 @@
   "distanceM": 57,
   "at": "2026-09-11"
  },
+ "51.6131,-0.1913": {
+  "postcode": "N12 7LD",
+  "district": "Barnet",
+  "ward": "Totteridge & Woodside",
+  "distanceM": 50,
+  "at": "2026-12-28"
+ },
  "51.6136,-0.1386": {
   "postcode": "N11 1RU",
   "district": "Enfield",
@@ -11254,6 +11289,13 @@
   "ward": "New Southgate",
   "distanceM": 54,
   "at": "2026-09-11"
+ },
+ "51.6170,-0.2968": {
+  "postcode": "HA7 4SH",
+  "district": "Harrow",
+  "ward": "Canons",
+  "distanceM": 61,
+  "at": "2026-12-28"
  },
  "51.6180,-0.3814": {
   "postcode": "WD19 6DL",

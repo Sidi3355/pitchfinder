@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-14T20:55:59.220Z",
+ "fetchedAt": "2026-12-28T13:46:31.710Z",
  "offline": false,
  "pitchbooking": {
   "site": "https://pitchbooking.com",
@@ -552,7 +552,7 @@
       "format": 7,
       "surface": "astro",
       "weekStart": null,
-      "dayAssignment": null,
+      "dayAssignment": "sequence",
       "slotsSeen": 0,
       "pricedSlots": 0
      },
@@ -562,7 +562,7 @@
       "format": 11,
       "surface": "astro",
       "weekStart": null,
-      "dayAssignment": null,
+      "dayAssignment": "sequence",
       "slotsSeen": 0,
       "pricedSlots": 0
      }
@@ -570,7 +570,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": null,
-    "fetchedAt": "2026-10-05T12:29:41.401Z"
+    "fetchedAt": "2026-12-28T13:27:32.615Z"
    },
    {
     "slug": "actonpark",
@@ -653,7 +653,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:53:01.088Z"
+    "fetchedAt": "2026-12-28T13:32:25.766Z"
    },
    {
     "slug": "addiscombe-recreation-ground",
@@ -699,7 +699,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:59:23.416Z"
+    "fetchedAt": "2026-12-28T13:35:56.991Z"
    },
    {
     "slug": "ainslie-wood-sports-ground",
@@ -795,7 +795,7 @@
     "bands": [],
     "priceSummary": "Weekday £75.00",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:26:44.684Z"
+    "fetchedAt": "2026-12-28T13:26:24.356Z"
    },
    {
     "slug": "albert-road-recreation-ground",
@@ -911,7 +911,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-11-16T13:14:59.390Z"
+    "fetchedAt": "2026-12-28T13:44:25.353Z"
    },
    {
     "slug": "aldenham-school-sports-centre",
@@ -1005,7 +1005,7 @@
     "bands": [],
     "priceSummary": "Please see calender above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:27:37.574Z"
+    "fetchedAt": "2026-12-28T13:27:05.039Z"
    },
    {
     "slug": "alexandra-recreation-ground",
@@ -1101,7 +1101,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-11-16T13:15:08.763Z"
+    "fetchedAt": "2026-12-28T13:44:31.761Z"
    },
    {
     "slug": "altwood-church-of-england-school",
@@ -1189,7 +1189,7 @@
     "bands": [],
     "priceSummary": "Mon-Sat £10/hour",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:05:44.550Z"
+    "fetchedAt": "2026-12-28T13:40:16.823Z"
    },
    {
     "slug": "angell-townmuga",
@@ -1285,7 +1285,7 @@
     "bands": [],
     "priceSummary": "See calendar above for availability and prices",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:51:47.598Z"
+    "fetchedAt": "2026-12-28T13:31:27.829Z"
    },
    {
     "slug": "archbishops-park",
@@ -1368,7 +1368,7 @@
     "bands": [],
     "priceSummary": "Around £10.70/hour",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:01:01.978Z"
+    "fetchedAt": "2026-12-28T13:37:01.041Z"
    },
    {
     "slug": "ashburnham-community-primary-school",
@@ -1464,7 +1464,7 @@
     "bands": [],
     "priceSummary": "£45/hr",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:44:28.967Z"
+    "fetchedAt": "2026-12-28T13:16:51.246Z"
    },
    {
     "slug": "ashburton-park",
@@ -1496,7 +1496,7 @@
     "bands": [],
     "priceSummary": "Free",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:01:07.757Z"
+    "fetchedAt": "2026-12-28T13:37:04.837Z"
    },
    {
     "slug": "ashmole-academy",
@@ -1539,7 +1539,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:56:16.861Z"
+    "fetchedAt": "2026-12-28T13:33:52.548Z"
    },
    {
     "slug": "ashmole-primary-school",
@@ -1571,7 +1571,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:50:32.735Z"
+    "fetchedAt": "2026-12-28T13:25:14.466Z"
    },
    {
     "slug": "aske-gardens",
@@ -1654,7 +1654,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:34:21.389Z"
+    "fetchedAt": "2026-12-28T13:10:50.055Z"
    },
    {
     "slug": "atam-academy",
@@ -1748,7 +1748,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:50:59.267Z"
+    "fetchedAt": "2026-12-28T13:30:48.875Z"
    },
    {
     "slug": "barking-and-dagenham-college",
@@ -1835,7 +1835,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:10:05.041Z"
+    "fetchedAt": "2026-12-28T13:43:37.535Z"
    },
    {
     "slug": "barking-sporthouse",
@@ -1942,7 +1942,7 @@
     "bands": [],
     "priceSummary": "Off-Peak £60.00/hour",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:03:53.232Z"
+    "fetchedAt": "2026-12-28T13:39:02.064Z"
    },
    {
     "slug": "barnet-sfl",
@@ -1997,7 +1997,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:39:37.681Z"
+    "fetchedAt": "2026-12-28T13:30:19.517Z"
    },
    {
     "slug": "battersea-sports-centre",
@@ -2114,7 +2114,7 @@
     "bands": [],
     "priceSummary": "From £8.50-£53.00/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:35:51.008Z"
+    "fetchedAt": "2026-12-28T13:12:01.258Z"
    },
    {
     "slug": "beavers-lodge",
@@ -2179,7 +2179,7 @@
     "bands": [],
     "priceSummary": "Please see calendar for availability and prices.",
     "skipped": null,
-    "fetchedAt": "2026-12-14T20:55:34.874Z"
+    "fetchedAt": "2026-12-28T13:46:13.207Z"
    },
    {
     "slug": "berkeley-fields",
@@ -2211,7 +2211,7 @@
     "bands": [],
     "priceSummary": "Free",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:01:12.928Z"
+    "fetchedAt": "2026-12-28T13:37:08.669Z"
    },
    {
     "slug": "bethnal-green-gardens",
@@ -2243,7 +2243,7 @@
     "bands": [],
     "priceSummary": "£6.00 (Adult)",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:59:28.572Z"
+    "fetchedAt": "2026-12-28T13:36:01.651Z"
    },
    {
     "slug": "bethwin-adventure",
@@ -2340,7 +2340,7 @@
     "bands": [],
     "priceSummary": "From £55.00-£60.00/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:39:08.144Z"
+    "fetchedAt": "2026-12-28T13:13:59.831Z"
    },
    {
     "slug": "beverley-park",
@@ -2423,7 +2423,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:53:55.864Z"
+    "fetchedAt": "2026-12-28T13:32:54.412Z"
    },
    {
     "slug": "biggin-wood-park",
@@ -2455,7 +2455,7 @@
     "bands": [],
     "priceSummary": "Free",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:01:18.611Z"
+    "fetchedAt": "2026-12-28T13:37:13.064Z"
    },
    {
     "slug": "billingbear-park-golf-course",
@@ -2487,7 +2487,7 @@
     "bands": [],
     "priceSummary": "Not Specified",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:05:50.064Z"
+    "fetchedAt": "2026-12-28T13:40:21.149Z"
    },
    {
     "slug": "bird-hills-golf-centre",
@@ -2570,7 +2570,7 @@
     "bands": [],
     "priceSummary": "Not Specified",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:05:55.013Z"
+    "fetchedAt": "2026-12-28T13:40:25.489Z"
    },
    {
     "slug": "bisham-abbey-national-sports-centre",
@@ -2664,7 +2664,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:06:00.582Z"
+    "fetchedAt": "2026-12-28T13:40:29.419Z"
    },
    {
     "slug": "bluehut-youth-centre",
@@ -2750,9 +2750,9 @@
      }
     ],
     "bands": [],
-    "priceSummary": "Please check calendar above for availability and prices",
+    "priceSummary": "Please check calendar above for availability and prices.",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:25:32.010Z"
+    "fetchedAt": "2026-12-28T13:25:33.806Z"
    },
    {
     "slug": "bolder-academy",
@@ -2846,7 +2846,7 @@
     "bands": [],
     "priceSummary": "Please see calendar for availability and prices.",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:37:16.774Z"
+    "fetchedAt": "2026-12-28T13:29:19.373Z"
    },
    {
     "slug": "boyn-hill-cricket-club",
@@ -2878,7 +2878,7 @@
     "bands": [],
     "priceSummary": "Not Specified",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:06:07.232Z"
+    "fetchedAt": "2026-12-28T13:40:33.376Z"
    },
    {
     "slug": "braywick-leisure-centre",
@@ -2972,7 +2972,7 @@
     "bands": [],
     "priceSummary": "Around £45.00/hour",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:04:47.646Z"
+    "fetchedAt": "2026-12-28T13:39:39.398Z"
    },
    {
     "slug": "brentside-high-school",
@@ -3088,7 +3088,7 @@
     "bands": [],
     "priceSummary": "From £48.00-£55.20/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:36:19.022Z"
+    "fetchedAt": "2026-12-28T13:12:09.006Z"
    },
    {
     "slug": "brentwood-hard-court-tennis-club",
@@ -3120,7 +3120,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:33:15.923Z"
+    "fetchedAt": "2026-12-28T13:28:20.021Z"
    },
    {
     "slug": "bretons-outdoor-recreation-centre",
@@ -3165,7 +3165,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:03:18.420Z"
+    "fetchedAt": "2026-12-28T13:38:36.797Z"
    },
    {
     "slug": "bridgestone-arena",
@@ -3305,7 +3305,7 @@
     "bands": [],
     "priceSummary": "Around £95.52/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:42:17.109Z"
+    "fetchedAt": "2026-12-28T13:16:06.751Z"
    },
    {
     "slug": "britannia-playing-fields",
@@ -3337,7 +3337,7 @@
     "bands": [],
     "priceSummary": "Please see calendar for availability and prices.",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:48:54.291Z"
+    "fetchedAt": "2026-12-28T13:24:15.216Z"
    },
    {
     "slug": "brittons-playing-field",
@@ -3382,7 +3382,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:38:19.961Z"
+    "fetchedAt": "2026-12-28T13:13:37.193Z"
    },
    {
     "slug": "brixton-netbusters",
@@ -3434,7 +3434,7 @@
     "bands": [],
     "priceSummary": "£42 / 45 mins",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:31:21.031Z"
+    "fetchedAt": "2026-12-28T13:27:44.542Z"
    },
    {
     "slug": "brockwell-park",
@@ -3530,7 +3530,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:58:06.780Z"
+    "fetchedAt": "2026-12-28T13:35:03.368Z"
    },
    {
     "slug": "bromley-high-school",
@@ -3562,7 +3562,7 @@
     "bands": [],
     "priceSummary": "(not specified)",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:48:09.569Z"
+    "fetchedAt": "2026-12-28T13:23:38.807Z"
    },
    {
     "slug": "brunswick-park",
@@ -3608,7 +3608,7 @@
     "bands": [],
     "priceSummary": "£96.50 / 90 mins",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:03:58.250Z"
+    "fetchedAt": "2026-12-28T13:39:06.681Z"
    },
    {
     "slug": "bull-lane-playing-field-",
@@ -3684,7 +3684,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-11-16T13:14:36.584Z"
+    "fetchedAt": "2026-12-28T13:44:14.706Z"
    },
    {
     "slug": "burgess-park",
@@ -3790,7 +3790,7 @@
     "bands": [],
     "priceSummary": "Football 11-a-side £178.20 / hour",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:22:47.128Z"
+    "fetchedAt": "2026-12-28T13:17:34.178Z"
    },
    {
     "slug": "burnt-oak-leisure-centre",
@@ -3896,7 +3896,7 @@
     "bands": [],
     "priceSummary": "From £31.00-£31.95/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:38:30.981Z"
+    "fetchedAt": "2026-12-28T13:13:46.479Z"
    },
    {
     "slug": "byron-recreation-ground-",
@@ -3928,7 +3928,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:52:18.793Z"
+    "fetchedAt": "2026-12-28T13:31:51.616Z"
    },
    {
     "slug": "calthorpe-project-sports-facilities",
@@ -4025,7 +4025,7 @@
     "bands": [],
     "priceSummary": "Between 09:00 - 17:30 - £40/hr whilst between 17.30 - 21.30 - £65/hr",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:59:34.384Z"
+    "fetchedAt": "2026-12-28T13:36:05.555Z"
    },
    {
     "slug": "camden-rhino-turf",
@@ -4131,7 +4131,7 @@
     "bands": [],
     "priceSummary": "From £75.00-£84.00/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:35:19.132Z"
+    "fetchedAt": "2026-12-28T13:11:34.815Z"
    },
    {
     "slug": "canons-leisure-centre",
@@ -4220,7 +4220,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:09:25.434Z"
+    "fetchedAt": "2026-12-28T13:43:07.007Z"
    },
    {
     "slug": "castle-hill-community-centre",
@@ -4252,39 +4252,113 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:35:10.005Z"
+    "fetchedAt": "2026-12-28T13:28:35.791Z"
    },
    {
     "slug": "castlehaven-sports-pitch",
     "url": "https://www.playfinder.com/london/venue/castlehaven-sports-pitch",
-    "name": "Error 503 Backend fetch failed",
-    "area": null,
-    "address": null,
-    "postcode": null,
-    "lat": null,
-    "lng": null,
-    "region": null,
-    "district": null,
-    "inLondon": false,
-    "hours": null,
-    "hoursQuotes": [],
+    "name": "Castlehaven Sports Pitch",
+    "area": "Camden",
+    "address": "23 Castlehaven Road, Camden Town, Camden Town, NW1 8RU",
+    "postcode": "NW1 8RU",
+    "lat": 51.542811,
+    "lng": -0.144604,
+    "region": "London",
+    "district": "Camden",
+    "inLondon": true,
+    "hours": {
+     "mon": [
+      [
+       "09:00",
+       "15:00"
+      ]
+     ],
+     "tue": [
+      [
+       "09:00",
+       "15:00"
+      ]
+     ],
+     "wed": [
+      [
+       "09:00",
+       "15:00"
+      ]
+     ],
+     "thu": [
+      [
+       "09:00",
+       "15:00"
+      ]
+     ],
+     "fri": [
+      [
+       "09:00",
+       "15:00"
+      ]
+     ],
+     "sat": [
+      [
+       "09:00",
+       "22:00"
+      ]
+     ],
+     "sun": [
+      [
+       "09:00",
+       "22:00"
+      ]
+     ]
+    },
+    "hoursQuotes": [
+     "Monday 09:00 – 15:00",
+     "Tuesday 09:00 – 15:00",
+     "Wednesday 09:00 – 15:00",
+     "Thursday 09:00 – 15:00",
+     "Friday 09:00 – 15:00",
+     "Saturday 09:00 - 22:00",
+     "Sunday 09:00 - 22:00"
+    ],
     "facilities": {
      "parking": null,
-     "changingRooms": null,
+     "changingRooms": true,
      "showers": null,
      "bar": null,
      "cafe": null,
      "covered": null,
-     "lit": null,
-     "surface": null,
-     "formats": [],
+     "lit": true,
+     "surface": "3g",
+     "formats": [
+      9
+     ],
      "pitchCount": null
     },
-    "pitches": [],
+    "pitches": [
+     {
+      "url": "https://www.playfinder.com/london/venue/castlehaven-sports-pitch/football-9-a-side-41636",
+      "label": "9 a side | Astroturf",
+      "format": 9,
+      "surface": "astro",
+      "weekStart": null,
+      "dayAssignment": "sequence",
+      "slotsSeen": 0,
+      "pricedSlots": 0
+     },
+     {
+      "url": "https://www.playfinder.com/london/venue/castlehaven-sports-pitch/football-5-a-side-42250",
+      "label": "5 a side | Astroturf",
+      "format": 5,
+      "surface": "astro",
+      "weekStart": null,
+      "dayAssignment": "sequence",
+      "slotsSeen": 0,
+      "pricedSlots": 0
+     }
+    ],
     "bands": [],
-    "priceSummary": null,
-    "skipped": "page answered 503",
-    "fetchedAt": "2026-12-14T20:55:06.587Z"
+    "priceSummary": "Please check calendar for availability and prices",
+    "skipped": null,
+    "fetchedAt": "2026-12-28T13:45:45.953Z"
    },
    {
     "slug": "caterham-school-sports-centre",
@@ -4378,39 +4452,62 @@
     "bands": [],
     "priceSummary": "£30.00 per hour",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:31:34.673Z"
+    "fetchedAt": "2026-12-28T13:27:53.462Z"
    },
    {
     "slug": "cavendish-sports-ground",
     "url": "https://www.playfinder.com/london/venue/cavendish-sports-ground",
-    "name": "Error 503 Backend fetch failed",
-    "area": null,
-    "address": null,
-    "postcode": null,
-    "lat": null,
-    "lng": null,
-    "region": null,
-    "district": null,
-    "inLondon": false,
+    "name": "Cavendish Sports Ground",
+    "area": "Waltham Forest",
+    "address": "Access via Parmiters Sports Ground, 102a Nelson Road, South Chingford, E4 9AR",
+    "postcode": "E4 9AR",
+    "lat": 51.606357,
+    "lng": -0.013671,
+    "region": "London",
+    "district": "Waltham Forest",
+    "inLondon": true,
     "hours": null,
     "hoursQuotes": [],
     "facilities": {
-     "parking": null,
-     "changingRooms": null,
+     "parking": true,
+     "changingRooms": true,
      "showers": null,
      "bar": null,
      "cafe": null,
      "covered": null,
      "lit": null,
      "surface": null,
-     "formats": [],
+     "formats": [
+      11
+     ],
      "pitchCount": null
     },
-    "pitches": [],
+    "pitches": [
+     {
+      "url": "https://www.playfinder.com/london/venue/cavendish-sports-ground/football-11-a-side-38910",
+      "label": "11 a side | Grass",
+      "format": 11,
+      "surface": "grass",
+      "weekStart": null,
+      "dayAssignment": null,
+      "slotsSeen": 0,
+      "pricedSlots": 0
+     },
+     {
+      "url": "https://www.playfinder.com/london/venue/cavendish-sports-ground/football-5-a-side-41165",
+      "label": "5 a side | Grass",
+      "format": 5,
+      "surface": "grass",
+      "weekStart": null,
+      "dayAssignment": null,
+      "slotsSeen": 0,
+      "pricedSlots": 0
+     }
+    ],
     "bands": [],
-    "priceSummary": null,
-    "skipped": "page answered 503",
-    "fetchedAt": "2026-12-14T20:54:51.811Z"
+    "priceSummary": "Please see calendar for availability and prices",
+    "skipped": "no artificial football pitch",
+    "fetchedAt": "2026-12-28T13:45:35.699Z"
    },
    {
     "slug": "centenary-park-",
@@ -4442,7 +4539,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:45:39.839Z"
+    "fetchedAt": "2026-12-28T13:17:25.367Z"
    },
    {
     "slug": "chandos-rec-ground",
@@ -4474,7 +4571,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:52:23.893Z"
+    "fetchedAt": "2026-12-28T13:31:56.098Z"
    },
    {
     "slug": "charnwood-golf-and-leisure-complex",
@@ -4580,7 +4677,7 @@
     "bands": [],
     "priceSummary": "Peak £35",
     "skipped": null,
-    "fetchedAt": "2026-10-12T13:08:23.894Z"
+    "fetchedAt": "2026-12-28T13:42:22.298Z"
    },
    {
     "slug": "childs-hill-park",
@@ -4625,7 +4722,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:58:11.901Z"
+    "fetchedAt": "2026-12-28T13:35:07.873Z"
    },
    {
     "slug": "churchfield-recreationground",
@@ -4708,7 +4805,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:53:18.159Z"
+    "fetchedAt": "2026-12-28T13:32:38.166Z"
    },
    {
     "slug": "churchfields-recreation-ground",
@@ -4773,7 +4870,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-11-16T13:15:39.942Z"
+    "fetchedAt": "2026-12-28T13:44:53.739Z"
    },
    {
     "slug": "churchfields-recreation-ground-ealing",
@@ -4818,7 +4915,7 @@
     "bands": [],
     "priceSummary": "Free",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:59:44.616Z"
+    "fetchedAt": "2026-12-28T13:36:13.843Z"
    },
    {
     "slug": "city-of-london-academy",
@@ -4855,7 +4952,7 @@
       "format": 11,
       "surface": "astro",
       "weekStart": null,
-      "dayAssignment": null,
+      "dayAssignment": "sequence",
       "slotsSeen": 0,
       "pricedSlots": 0
      },
@@ -4865,7 +4962,7 @@
       "format": 7,
       "surface": "astro",
       "weekStart": null,
-      "dayAssignment": null,
+      "dayAssignment": "sequence",
       "slotsSeen": 0,
       "pricedSlots": 0
      }
@@ -4873,7 +4970,7 @@
     "bands": [],
     "priceSummary": "From £150.00-£168.00/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:42:56.239Z"
+    "fetchedAt": "2026-12-28T13:19:39.402Z"
    },
    {
     "slug": "city-of-london-academy-southwark",
@@ -4989,7 +5086,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:46:31.186Z"
+    "fetchedAt": "2026-12-28T13:22:27.880Z"
    },
    {
     "slug": "clapham-common",
@@ -5085,7 +5182,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:58:17.050Z"
+    "fetchedAt": "2026-12-28T13:35:11.729Z"
    },
    {
     "slug": "club-langley",
@@ -5253,7 +5350,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:48:34.073Z"
+    "fetchedAt": "2026-12-28T13:23:58.218Z"
    },
    {
     "slug": "coombe-wood-school",
@@ -5347,7 +5444,7 @@
     "bands": [],
     "priceSummary": null,
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:39:32.794Z"
+    "fetchedAt": "2026-12-28T13:30:14.782Z"
    },
    {
     "slug": "copthall-school",
@@ -5379,7 +5476,7 @@
     "bands": [],
     "priceSummary": "Please see calendar for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:09:59.543Z"
+    "fetchedAt": "2026-12-28T13:43:32.829Z"
    },
    {
     "slug": "coram-s-fields",
@@ -5468,7 +5565,7 @@
       "format": 8,
       "surface": "3g",
       "weekStart": null,
-      "dayAssignment": null,
+      "dayAssignment": "sequence",
       "slotsSeen": 0,
       "pricedSlots": 0
      }
@@ -5476,7 +5573,7 @@
     "bands": [],
     "priceSummary": "£145.00/hour for evening and weekend bookings. £125.00/hour for lunchtime bookings",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:30:08.275Z"
+    "fetchedAt": "2026-12-28T13:19:10.840Z"
    },
    {
     "slug": "coram-s-fields-indoor-spaces",
@@ -5559,7 +5656,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:47:18.146Z"
+    "fetchedAt": "2026-12-28T13:22:56.933Z"
    },
    {
     "slug": "cornwallis-adventure-playground",
@@ -5647,7 +5744,7 @@
       "format": 5,
       "surface": "astro",
       "weekStart": null,
-      "dayAssignment": null,
+      "dayAssignment": "sequence",
       "slotsSeen": 0,
       "pricedSlots": 0
      }
@@ -5655,7 +5752,7 @@
     "bands": [],
     "priceSummary": "Peak £60",
     "skipped": null,
-    "fetchedAt": "2026-10-19T11:01:12.657Z"
+    "fetchedAt": "2026-12-28T13:20:28.891Z"
    },
    {
     "slug": "cox-green",
@@ -5773,7 +5870,7 @@
     "bands": [],
     "priceSummary": "1/3 pitch £46 per hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T13:05:06.683Z"
+    "fetchedAt": "2026-12-28T13:39:47.255Z"
    },
    {
     "slug": "crook-log-leisure-centre",
@@ -5867,7 +5964,7 @@
     "bands": [],
     "priceSummary": "Member £3.35",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:04:25.635Z"
+    "fetchedAt": "2026-12-28T13:39:23.068Z"
    },
    {
     "slug": "crystal-palace-national-sports-centre",
@@ -6003,39 +6100,111 @@
     "bands": [],
     "priceSummary": "Around £38.90/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:23:03.940Z"
+    "fetchedAt": "2026-12-28T13:17:45.909Z"
    },
    {
     "slug": "dagenham-goals",
     "url": "https://www.playfinder.com/london/venue/dagenham-goals",
-    "name": "Error 503 Backend fetch failed",
-    "area": null,
-    "address": null,
-    "postcode": null,
-    "lat": null,
-    "lng": null,
-    "region": null,
-    "district": null,
-    "inLondon": false,
-    "hours": null,
-    "hoursQuotes": [],
+    "name": "Goals Dagenham",
+    "area": "Barking and Dagenham",
+    "address": "Dagenham Leisure Park, Ripple Road, Dagenham, RM9 6XW",
+    "postcode": "RM9 6XW",
+    "lat": 51.532856,
+    "lng": 0.132563,
+    "region": "London",
+    "district": "Barking and Dagenham",
+    "inLondon": true,
+    "hours": {
+     "mon": [
+      [
+       "12:00",
+       "20:00"
+      ]
+     ],
+     "tue": [
+      [
+       "12:00",
+       "20:00"
+      ]
+     ],
+     "wed": [
+      [
+       "12:00",
+       "20:00"
+      ]
+     ],
+     "thu": [
+      [
+       "12:00",
+       "20:00"
+      ]
+     ],
+     "fri": [],
+     "sat": [],
+     "sun": [
+      [
+       "12:00",
+       "20:00"
+      ]
+     ]
+    },
+    "hoursQuotes": [
+     "Monday 12:00 - 20:00",
+     "Tuesday 12:00 - 20:00",
+     "Wednesday 12:00 - 20:00",
+     "Thursday 12:00 - 20:00",
+     "Sunday 12:00 - 20:00"
+    ],
     "facilities": {
-     "parking": null,
-     "changingRooms": null,
+     "parking": true,
+     "changingRooms": true,
      "showers": null,
      "bar": null,
      "cafe": null,
      "covered": null,
-     "lit": null,
-     "surface": null,
-     "formats": [],
+     "lit": true,
+     "surface": "3g",
+     "formats": [
+      5
+     ],
      "pitchCount": null
     },
-    "pitches": [],
+    "pitches": [
+     {
+      "url": "https://www.playfinder.com/london/venue/dagenham-goals/football-5-a-side-37525",
+      "label": "5 a side | 3G Astroturf",
+      "format": 5,
+      "surface": "3g",
+      "weekStart": "2026-12-30",
+      "dayAssignment": "sequence",
+      "slotsSeen": 0,
+      "pricedSlots": 0
+     },
+     {
+      "url": "https://www.playfinder.com/london/venue/dagenham-goals/football-7-a-side-37526",
+      "label": "7 a side | 3G Astroturf",
+      "format": 7,
+      "surface": "3g",
+      "weekStart": "2026-12-30",
+      "dayAssignment": "sequence",
+      "slotsSeen": 0,
+      "pricedSlots": 0
+     },
+     {
+      "url": "https://www.playfinder.com/london/venue/dagenham-goals/football-8-a-side-39941",
+      "label": "8 a side | 3G Astroturf",
+      "format": 8,
+      "surface": "3g",
+      "weekStart": "2026-12-30",
+      "dayAssignment": "sequence",
+      "slotsSeen": 0,
+      "pricedSlots": 0
+     }
+    ],
     "bands": [],
-    "priceSummary": null,
-    "skipped": "page answered 503",
-    "fetchedAt": "2026-12-14T20:54:44.902Z"
+    "priceSummary": "Peak £61.00/hour",
+    "skipped": null,
+    "fetchedAt": "2026-12-28T13:45:17.008Z"
    },
    {
     "slug": "david-lloyd-bushey",
@@ -6067,7 +6236,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:49:11.966Z"
+    "fetchedAt": "2026-12-28T13:24:23.951Z"
    },
    {
     "slug": "david-lloyd-chigwell",
@@ -6099,7 +6268,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:49:06.862Z"
+    "fetchedAt": "2026-12-28T13:24:19.560Z"
    },
    {
     "slug": "david-lloyd-maidenhead",
@@ -6182,7 +6351,7 @@
     "bands": [],
     "priceSummary": "Not Specified",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:48:14.669Z"
+    "fetchedAt": "2026-12-28T13:23:42.750Z"
    },
    {
     "slug": "deptford-lounge",
@@ -6265,7 +6434,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:55:52.893Z"
+    "fetchedAt": "2026-12-28T13:33:38.635Z"
    },
    {
     "slug": "derby-road-playing-fields",
@@ -6348,7 +6517,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:08:57.829Z"
+    "fetchedAt": "2026-12-28T13:42:45.108Z"
    },
    {
     "slug": "desborough-college",
@@ -6391,7 +6560,7 @@
     "bands": [],
     "priceSummary": "Not Specified",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:06:27.981Z"
+    "fetchedAt": "2026-12-28T13:40:49.037Z"
    },
    {
     "slug": "desborough-park",
@@ -6446,7 +6615,7 @@
     "bands": [],
     "priceSummary": "Not Specified",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:06:32.989Z"
+    "fetchedAt": "2026-12-28T13:40:53.012Z"
    },
    {
     "slug": "do-not-useshine-sports-ground",
@@ -6489,7 +6658,7 @@
     "bands": [],
     "priceSummary": null,
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:39:10.719Z"
+    "fetchedAt": "2026-12-28T13:29:56.752Z"
    },
    {
     "slug": "docklands-settlements-astroturf",
@@ -6577,7 +6746,7 @@
       "format": 5,
       "surface": "3g",
       "weekStart": null,
-      "dayAssignment": null,
+      "dayAssignment": "sequence",
       "slotsSeen": 0,
       "pricedSlots": 0
      }
@@ -6585,7 +6754,7 @@
     "bands": [],
     "priceSummary": "From £15.00-£30.00/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:58:41.849Z"
+    "fetchedAt": "2026-12-28T13:20:19.301Z"
    },
    {
     "slug": "dormers-wells-lc-pitches",
@@ -6657,7 +6826,7 @@
     "bands": [],
     "priceSummary": "Please check calendars for availability and prices.",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:32:57.120Z"
+    "fetchedAt": "2026-12-28T13:28:11.930Z"
    },
    {
     "slug": "down-lane-park",
@@ -6723,7 +6892,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for prices and availability",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:46:45.658Z"
+    "fetchedAt": "2026-12-28T13:22:36.986Z"
    },
    {
     "slug": "downhills-park",
@@ -6776,7 +6945,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:59:52.968Z"
+    "fetchedAt": "2026-12-28T13:36:17.691Z"
    },
    {
     "slug": "draper-s-field",
@@ -6882,7 +7051,7 @@
     "bands": [],
     "priceSummary": "Please see calendar for availability and prices.",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:52:36.925Z"
+    "fetchedAt": "2026-12-28T13:20:04.084Z"
    },
    {
     "slug": "elthorne-sports-centre",
@@ -6978,39 +7147,73 @@
     "bands": [],
     "priceSummary": "£27.90 (with floodlights), £27 (without floodlights) - per pitch per hour 4g pitch £46.50 per pitch per hour",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:03:02.334Z"
+    "fetchedAt": "2026-12-28T13:38:27.632Z"
    },
    {
     "slug": "elthorne-waterside-pitches",
     "url": "https://www.playfinder.com/london/venue/elthorne-waterside-pitches",
-    "name": "Error 503 Backend fetch failed",
-    "area": null,
-    "address": null,
-    "postcode": null,
-    "lat": null,
-    "lng": null,
-    "region": null,
-    "district": null,
-    "inLondon": false,
-    "hours": null,
-    "hoursQuotes": [],
+    "name": "Elthorne Waterside Pitches",
+    "area": "Ealing",
+    "address": "Off Westlea Rd, Boston Rd, London, W7 2AD",
+    "postcode": "W7 2AD",
+    "lat": 51.50048,
+    "lng": -0.329307,
+    "region": "London",
+    "district": "Ealing",
+    "inLondon": true,
+    "hours": {
+     "mon": [],
+     "tue": [],
+     "wed": [],
+     "thu": [],
+     "fri": [],
+     "sat": [
+      [
+       "10:30",
+       "16:30"
+      ]
+     ],
+     "sun": [
+      [
+       "10:30",
+       "16:30"
+      ]
+     ]
+    },
+    "hoursQuotes": [
+     "Saturday 10:30 - 16:30",
+     "Sunday 10:30 - 16:30"
+    ],
     "facilities": {
      "parking": null,
-     "changingRooms": null,
+     "changingRooms": true,
      "showers": null,
      "bar": null,
      "cafe": null,
      "covered": null,
      "lit": null,
      "surface": null,
-     "formats": [],
+     "formats": [
+      11
+     ],
      "pitchCount": null
     },
-    "pitches": [],
+    "pitches": [
+     {
+      "url": "https://www.playfinder.com/london/venue/elthorne-waterside-pitches/football-11-a-side-41842",
+      "label": "11 a side | Grass",
+      "format": 11,
+      "surface": "grass",
+      "weekStart": null,
+      "dayAssignment": null,
+      "slotsSeen": 0,
+      "pricedSlots": 0
+     }
+    ],
     "bands": [],
-    "priceSummary": null,
-    "skipped": "page answered 503",
-    "fetchedAt": "2026-12-14T20:55:13.491Z"
+    "priceSummary": "Please enquire for availability and price.",
+    "skipped": "no artificial football pitch",
+    "fetchedAt": "2026-12-28T13:46:01.970Z"
    },
    {
     "slug": "epsom-and-ewell-high-school",
@@ -7053,7 +7256,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-12-14T20:55:47.855Z"
+    "fetchedAt": "2026-12-28T13:46:23.928Z"
    },
    {
     "slug": "fairfield-recreation-ground",
@@ -7098,7 +7301,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-11-16T13:15:25.337Z"
+    "fetchedAt": "2026-12-28T13:44:42.308Z"
    },
    {
     "slug": "featherstone-sports-centre",
@@ -7192,7 +7395,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:40:40.003Z"
+    "fetchedAt": "2026-12-28T13:30:31.252Z"
    },
    {
     "slug": "feel-good-too-sports-centre-ive-farm",
@@ -7286,7 +7489,7 @@
     "bands": [],
     "priceSummary": "Please see calendar for availability and prices.",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-12-14T20:54:59.640Z"
+    "fetchedAt": "2026-12-28T13:45:40.803Z"
    },
    {
     "slug": "ferndale-community-sports-centre",
@@ -7383,7 +7586,7 @@
     "bands": [],
     "priceSummary": "From £28.38-£79.72/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:37:18.152Z"
+    "fetchedAt": "2026-12-28T13:12:49.347Z"
    },
    {
     "slug": "fidelis-college",
@@ -7477,7 +7680,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:55:38.358Z"
+    "fetchedAt": "2026-12-28T13:33:29.084Z"
    },
    {
     "slug": "finsbury-leisure-centre",
@@ -7574,7 +7777,7 @@
     "bands": [],
     "priceSummary": "From £31.00-£74.45/45 mins",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:31:00.515Z"
+    "fetchedAt": "2026-12-28T13:19:20.975Z"
    },
    {
     "slug": "finsbury-park-sports-partnership",
@@ -7651,7 +7854,7 @@
     "bands": [],
     "priceSummary": "Community Groups and Charities please contact us to check if discounts are available.",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:37:45.820Z"
+    "fetchedAt": "2026-12-28T13:29:35.583Z"
    },
    {
     "slug": "fleet-primary-school",
@@ -7743,7 +7946,7 @@
     "bands": [],
     "priceSummary": "Please enquire for price",
     "skipped": null,
-    "fetchedAt": "2026-10-19T11:05:53.624Z"
+    "fetchedAt": "2026-12-28T13:21:05.521Z"
    },
    {
     "slug": "fredricks-hotel-restaurant-spa",
@@ -7775,7 +7978,7 @@
     "bands": [],
     "priceSummary": "Not Specified",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:06:37.969Z"
+    "fetchedAt": "2026-12-28T13:40:57.588Z"
    },
    {
     "slug": "furze-platt-senior-school",
@@ -7807,7 +8010,7 @@
     "bands": [],
     "priceSummary": "Not Specified",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:06:43.528Z"
+    "fetchedAt": "2026-12-28T13:41:02.217Z"
    },
    {
     "slug": "furzeplatt-school",
@@ -7924,7 +8127,7 @@
     "bands": [],
     "priceSummary": "From £35.70-£64.60/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T13:05:29.037Z"
+    "fetchedAt": "2026-12-28T13:40:04.244Z"
    },
    {
     "slug": "gays-lane-field",
@@ -7969,7 +8172,7 @@
     "bands": [],
     "priceSummary": "Free",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:06:49.598Z"
+    "fetchedAt": "2026-12-28T13:41:07.037Z"
    },
    {
     "slug": "gosling-sports-park",
@@ -8012,7 +8215,7 @@
     "bands": [],
     "priceSummary": "(not specified)",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:06:22.970Z"
+    "fetchedAt": "2026-12-28T13:40:45.118Z"
    },
    {
     "slug": "grovelands-park",
@@ -8044,7 +8247,7 @@
     "bands": [],
     "priceSummary": "Free",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:01:23.719Z"
+    "fetchedAt": "2026-12-28T13:37:16.906Z"
    },
    {
     "slug": "gunnersbury-park",
@@ -8087,7 +8290,7 @@
     "bands": [],
     "priceSummary": "One off pitch booking- £95 Season long booking - £78/booking",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:33:43.259Z"
+    "fetchedAt": "2026-12-28T13:10:28.840Z"
    },
    {
     "slug": "haberdasher-s-crayford-academy",
@@ -8181,7 +8384,7 @@
     "bands": [],
     "priceSummary": "Please check calendar above",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-12-14T20:55:57.138Z"
+    "fetchedAt": "2026-12-28T13:46:29.473Z"
    },
    {
     "slug": "haberdasher-s-crayford-primary-school",
@@ -8264,7 +8467,7 @@
     "bands": [],
     "priceSummary": "Please check calendar above",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:37:38.519Z"
+    "fetchedAt": "2026-12-28T13:29:30.328Z"
    },
    {
     "slug": "haberdashers-hatcham-college-jerningham-site",
@@ -8371,7 +8574,7 @@
     "bands": [],
     "priceSummary": "Please check calendars above for prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:39:05.848Z"
+    "fetchedAt": "2026-12-28T13:29:52.312Z"
    },
    {
     "slug": "haberdashers-hatcham-college-pepys-site",
@@ -8465,7 +8668,7 @@
     "bands": [],
     "priceSummary": "Please check calendar above for prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:38:48.573Z"
+    "fetchedAt": "2026-12-28T13:29:40.853Z"
    },
    {
     "slug": "haberdashers-hatcham-college-sports-ground",
@@ -8559,7 +8762,7 @@
     "bands": [],
     "priceSummary": "Please check calendars above for prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:38:56.646Z"
+    "fetchedAt": "2026-12-28T13:29:45.853Z"
    },
    {
     "slug": "hackney-downs-park",
@@ -8591,7 +8794,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:58:22.196Z"
+    "fetchedAt": "2026-12-28T13:35:15.577Z"
    },
    {
     "slug": "haggerston-park",
@@ -8707,7 +8910,7 @@
     "bands": [],
     "priceSummary": "*Please note this venue is currently fully booked*",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:23:31.587Z"
+    "fetchedAt": "2026-12-28T13:18:07.353Z"
    },
    {
     "slug": "hampstead-heath-swimming-ponds",
@@ -8790,7 +8993,7 @@
     "bands": [],
     "priceSummary": "Adult: £4.00 / 30 mins; Child (Under 16) £2.00 / 30 mins",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:36:31.791Z"
+    "fetchedAt": "2026-12-28T13:29:04.739Z"
    },
    {
     "slug": "harris-academy-ockendon",
@@ -8886,7 +9089,7 @@
     "bands": [],
     "priceSummary": "Please check calendar above",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:32:49.472Z"
+    "fetchedAt": "2026-12-28T13:28:05.948Z"
    },
    {
     "slug": "harris-academy-orpington",
@@ -8980,7 +9183,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:53:27.843Z"
+    "fetchedAt": "2026-12-28T13:32:43.652Z"
    },
    {
     "slug": "harris-girls-academy-bromley",
@@ -9074,7 +9277,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:53:38.832Z"
+    "fetchedAt": "2026-12-28T13:32:49.134Z"
    },
    {
     "slug": "harris-institute-of-teaching-and-leadership",
@@ -9157,7 +9360,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:55:47.133Z"
+    "fetchedAt": "2026-12-28T13:33:34.640Z"
    },
    {
     "slug": "harris-primary-academy-crystal-palace",
@@ -9253,7 +9456,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:56:06.824Z"
+    "fetchedAt": "2026-12-28T13:33:42.619Z"
    },
    {
     "slug": "harrow-leisure-centre",
@@ -9296,7 +9499,7 @@
     "bands": [],
     "priceSummary": "From £6.00-£15.91/hour",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:04:14.452Z"
+    "fetchedAt": "2026-12-28T13:39:14.357Z"
    },
    {
     "slug": "harrow-lodge-park-south",
@@ -9328,7 +9531,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:35:19.899Z"
+    "fetchedAt": "2026-12-28T13:28:43.334Z"
    },
    {
     "slug": "harrow-recreation-ground-",
@@ -9360,7 +9563,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:52:07.407Z"
+    "fetchedAt": "2026-12-28T13:31:42.918Z"
    },
    {
     "slug": "harrow-weald-rec-ground",
@@ -9392,7 +9595,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:52:13.014Z"
+    "fetchedAt": "2026-12-28T13:31:47.633Z"
    },
    {
     "slug": "hathern-park",
@@ -9447,7 +9650,7 @@
     "bands": [],
     "priceSummary": "Unspecified",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:08:49.403Z"
+    "fetchedAt": "2026-12-28T13:42:39.774Z"
    },
    {
     "slug": "haverstock-school",
@@ -9533,7 +9736,7 @@
     "bands": [],
     "priceSummary": "From £70.00-£91.80/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:36:47.553Z"
+    "fetchedAt": "2026-12-28T13:12:21.938Z"
    },
    {
     "slug": "haynes-park",
@@ -9565,7 +9768,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:35:14.977Z"
+    "fetchedAt": "2026-12-28T13:28:39.553Z"
    },
    {
     "slug": "headstone-manor-rec-ground",
@@ -9597,7 +9800,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:52:40.030Z"
+    "fetchedAt": "2026-12-28T13:32:09.093Z"
    },
    {
     "slug": "henry-fawcett-primary-school",
@@ -9693,7 +9896,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": null,
-    "fetchedAt": "2026-11-30T15:54:37.893Z"
+    "fetchedAt": "2026-12-28T13:21:15.418Z"
    },
    {
     "slug": "highbury-fields",
@@ -9789,7 +9992,7 @@
     "bands": [],
     "priceSummary": "From £72.90-£75.70/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:46:50.687Z"
+    "fetchedAt": "2026-12-28T13:22:41.804Z"
    },
    {
     "slug": "hillside-gardens",
@@ -9885,7 +10088,7 @@
     "bands": [],
     "priceSummary": "Free",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:59:58.762Z"
+    "fetchedAt": "2026-12-28T13:36:22.306Z"
    },
    {
     "slug": "holyport-cricket-club",
@@ -9917,7 +10120,7 @@
     "bands": [],
     "priceSummary": "Not Specified",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:06:55.101Z"
+    "fetchedAt": "2026-12-28T13:41:11.494Z"
    },
    {
     "slug": "hurley-cricket-club",
@@ -9949,7 +10152,7 @@
     "bands": [],
     "priceSummary": "Not Specified",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:07:00.094Z"
+    "fetchedAt": "2026-12-28T13:41:16.054Z"
    },
    {
     "slug": "hurley-recreation-ground",
@@ -9994,7 +10197,7 @@
     "bands": [],
     "priceSummary": "Not Specified",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:07:05.107Z"
+    "fetchedAt": "2026-12-28T13:41:20.663Z"
    },
    {
     "slug": "hylands-park",
@@ -10026,7 +10229,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:34:54.313Z"
+    "fetchedAt": "2026-12-28T13:11:15.640Z"
    },
    {
     "slug": "indian-gymkhana-club",
@@ -10120,7 +10323,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:26:12.019Z"
+    "fetchedAt": "2026-12-28T13:26:10.036Z"
    },
    {
     "slug": "islip-manor-park",
@@ -10152,7 +10355,7 @@
     "bands": [],
     "priceSummary": "Please check calendar for availability and prices.",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:35:05.074Z"
+    "fetchedAt": "2026-12-28T13:28:31.379Z"
    },
    {
     "slug": "john-orwell-sports-centre",
@@ -10259,7 +10462,7 @@
     "bands": [],
     "priceSummary": "Per Hour: £60.40",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:23:54.000Z"
+    "fetchedAt": "2026-12-28T13:18:24.048Z"
    },
    {
     "slug": "john-scurr-primary-school",
@@ -10337,7 +10540,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": null,
-    "fetchedAt": "2026-10-19T11:05:42.519Z"
+    "fetchedAt": "2026-12-28T13:20:56.095Z"
    },
    {
     "slug": "jubilee-sports-ground",
@@ -10393,7 +10596,7 @@
     "bands": [],
     "priceSummary": "Please see calendar for availability and prices",
     "skipped": null,
-    "fetchedAt": "2026-10-05T12:26:52.371Z"
+    "fetchedAt": "2026-12-28T13:26:29.481Z"
    },
    {
     "slug": "kennington-park",
@@ -10481,7 +10684,7 @@
       "format": 11,
       "surface": "astro",
       "weekStart": null,
-      "dayAssignment": null,
+      "dayAssignment": "sequence",
       "slotsSeen": 0,
       "pricedSlots": 0
      },
@@ -10491,7 +10694,7 @@
       "format": 5,
       "surface": "astro",
       "weekStart": null,
-      "dayAssignment": null,
+      "dayAssignment": "sequence",
       "slotsSeen": 0,
       "pricedSlots": 0
      }
@@ -10499,39 +10702,52 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:24:11.589Z"
+    "fetchedAt": "2026-12-28T13:18:37.383Z"
    },
    {
     "slug": "kilburn-grange",
     "url": "https://www.playfinder.com/london/venue/kilburn-grange",
-    "name": "502 Bad Gateway",
-    "area": null,
-    "address": null,
-    "postcode": null,
-    "lat": null,
-    "lng": null,
-    "region": null,
-    "district": null,
-    "inLondon": false,
+    "name": "Kilburn Grange",
+    "area": "Camden",
+    "address": "Kilburn Grange Road, Kilburn, Camden, NW6 4LB",
+    "postcode": "NW6 4LB",
+    "lat": 51.543471,
+    "lng": -0.196741,
+    "region": "London",
+    "district": "Camden",
+    "inLondon": true,
     "hours": null,
     "hoursQuotes": [],
     "facilities": {
-     "parking": null,
+     "parking": true,
      "changingRooms": null,
      "showers": null,
      "bar": null,
      "cafe": null,
      "covered": null,
-     "lit": null,
+     "lit": true,
      "surface": null,
-     "formats": [],
+     "formats": [
+      5
+     ],
      "pitchCount": null
     },
-    "pitches": [],
+    "pitches": [
+     {
+      "url": "https://www.playfinder.com/london/venue/kilburn-grange/football-5-a-side-32247",
+      "label": "5 a side | Hard (macadam)",
+      "format": 5,
+      "surface": null,
+      "weekStart": null,
+      "dayAssignment": null,
+      "slotsSeen": 0,
+      "pricedSlots": 0
+     }
+    ],
     "bands": [],
-    "priceSummary": null,
-    "skipped": "page answered 502",
-    "fetchedAt": "2026-10-12T13:00:02.228Z"
+    "priceSummary": "From £42.00-£42.60/hour",
+    "skipped": "no artificial football pitch",
+    "fetchedAt": "2026-12-28T13:36:26.129Z"
    },
    {
     "slug": "king-edward-memorial-park",
@@ -10563,7 +10779,7 @@
     "bands": [],
     "priceSummary": null,
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:57:30.355Z"
+    "fetchedAt": "2026-12-28T13:34:41.612Z"
    },
    {
     "slug": "king-edwards-recreation-ground",
@@ -10659,7 +10875,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-11-16T13:15:32.570Z"
+    "fetchedAt": "2026-12-28T13:44:47.486Z"
    },
    {
     "slug": "king-george-s-park",
@@ -10691,7 +10907,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:33:38.241Z"
+    "fetchedAt": "2026-12-28T13:10:24.784Z"
    },
    {
     "slug": "king-georges-playing-field",
@@ -10817,7 +11033,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-11-16T13:15:17.336Z"
+    "fetchedAt": "2026-12-28T13:44:37.059Z"
    },
    {
     "slug": "king-s-house-school-sports-ground",
@@ -10953,7 +11169,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:46:04.596Z"
+    "fetchedAt": "2026-12-28T13:22:05.614Z"
    },
    {
     "slug": "knowl-hill-village-hall",
@@ -10985,7 +11201,7 @@
     "bands": [],
     "priceSummary": "Not Specified",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:07:10.773Z"
+    "fetchedAt": "2026-12-28T13:41:24.719Z"
    },
    {
     "slug": "la-sainte-union-school",
@@ -11028,7 +11244,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:36:59.533Z"
+    "fetchedAt": "2026-12-28T13:29:08.615Z"
    },
    {
     "slug": "lady-neville-recreation-ground",
@@ -11060,7 +11276,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:35:24.813Z"
+    "fetchedAt": "2026-12-28T13:28:47.724Z"
    },
    {
     "slug": "laggan-field",
@@ -11092,7 +11308,7 @@
     "bands": [],
     "priceSummary": "Not Specified",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:07:16.247Z"
+    "fetchedAt": "2026-12-28T13:41:28.693Z"
    },
    {
     "slug": "larkhall-park",
@@ -11175,7 +11391,7 @@
     "bands": [],
     "priceSummary": "Tennis Court £5.25/hour",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:04:09.403Z"
+    "fetchedAt": "2026-12-28T13:17:29.464Z"
    },
    {
     "slug": "latchmere-leisure-centre",
@@ -11269,7 +11485,7 @@
     "bands": [],
     "priceSummary": "Anytime - £5.15",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:00:41.677Z"
+    "fetchedAt": "2026-12-28T13:36:53.348Z"
    },
    {
     "slug": "latchmere-recreation-ground",
@@ -11375,7 +11591,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-11-16T13:15:47.266Z"
+    "fetchedAt": "2026-12-28T13:44:59.636Z"
    },
    {
     "slug": "leader-s-gardens",
@@ -11407,7 +11623,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:01:28.826Z"
+    "fetchedAt": "2026-12-28T13:37:21.412Z"
    },
    {
     "slug": "leathermarket-gardens",
@@ -11495,7 +11711,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:35:02.991Z"
+    "fetchedAt": "2026-12-28T13:11:21.651Z"
    },
    {
     "slug": "lensbury-club",
@@ -11527,7 +11743,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:35:29.723Z"
+    "fetchedAt": "2026-12-28T13:28:52.203Z"
    },
    {
     "slug": "leyton-jubilee-park",
@@ -11582,7 +11798,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:34:49.273Z"
+    "fetchedAt": "2026-12-28T13:11:11.688Z"
    },
    {
     "slug": "leyton-sports-ground",
@@ -11676,7 +11892,7 @@
     "bands": [],
     "priceSummary": "£50/hr",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:27:08.371Z"
+    "fetchedAt": "2026-12-28T13:26:40.943Z"
    },
    {
     "slug": "lifestyle-fitness-kingston",
@@ -11759,7 +11975,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:56:30.904Z"
+    "fetchedAt": "2026-12-28T13:34:04.233Z"
    },
    {
     "slug": "lifestyle-fitness-roehampton",
@@ -11842,7 +12058,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:56:22.674Z"
+    "fetchedAt": "2026-12-28T13:33:57.647Z"
    },
    {
     "slug": "lincoln-s-inn-fields",
@@ -11874,7 +12090,7 @@
     "bands": [],
     "priceSummary": "From £11.70-£11.90/hour",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:01:34.269Z"
+    "fetchedAt": "2026-12-28T13:37:25.365Z"
    },
    {
     "slug": "littlewick-green-cricket-club",
@@ -11906,7 +12122,7 @@
     "bands": [],
     "priceSummary": "Not Specified",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:07:21.910Z"
+    "fetchedAt": "2026-12-28T13:41:33.165Z"
    },
    {
     "slug": "london-fields",
@@ -11938,7 +12154,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:01:40.160Z"
+    "fetchedAt": "2026-12-28T13:37:29.219Z"
    },
    {
     "slug": "london-tigers-sports-centre",
@@ -12074,7 +12290,7 @@
     "bands": [],
     "priceSummary": "Please see calendar for availability and prices.",
     "skipped": null,
-    "fetchedAt": "2026-10-12T13:03:26.216Z"
+    "fetchedAt": "2026-12-28T13:38:41.959Z"
    },
    {
     "slug": "loughborough-rfc",
@@ -12119,39 +12335,123 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:09:09.429Z"
+    "fetchedAt": "2026-12-28T13:42:53.765Z"
    },
    {
     "slug": "low-hall-sports-ground",
     "url": "https://www.playfinder.com/london/venue/low-hall-sports-ground",
-    "name": "Error 503 Backend fetch failed",
-    "area": null,
-    "address": null,
-    "postcode": null,
-    "lat": null,
-    "lng": null,
-    "region": null,
-    "district": null,
-    "inLondon": false,
-    "hours": null,
-    "hoursQuotes": [],
+    "name": "Low Hall Sports Ground",
+    "area": "Waltham Forest",
+    "address": "South Access Road, Walthamstow, Waltham Forest, E17 8AX",
+    "postcode": "E17 8AX",
+    "lat": 51.576755,
+    "lng": -0.035037,
+    "region": "London",
+    "district": "Waltham Forest",
+    "inLondon": true,
+    "hours": {
+     "mon": [
+      [
+       "14:30",
+       "22:30"
+      ]
+     ],
+     "tue": [
+      [
+       "14:30",
+       "22:30"
+      ]
+     ],
+     "wed": [
+      [
+       "14:30",
+       "22:30"
+      ]
+     ],
+     "thu": [
+      [
+       "14:30",
+       "22:30"
+      ]
+     ],
+     "fri": [
+      [
+       "14:30",
+       "22:30"
+      ]
+     ],
+     "sat": [
+      [
+       "09:30",
+       "22:30"
+      ]
+     ],
+     "sun": [
+      [
+       "09:30",
+       "22:30"
+      ]
+     ]
+    },
+    "hoursQuotes": [
+     "Monday 14:30 - 22:30",
+     "Tuesday 14:30 - 22:30",
+     "Wednesday 14:30 - 22:30",
+     "Thursday 14:30 - 22:30",
+     "Friday 14:30 - 22:30",
+     "Saturday 09:30 - 22:30",
+     "Sunday 09:30 - 22:30"
+    ],
     "facilities": {
-     "parking": null,
-     "changingRooms": null,
-     "showers": null,
+     "parking": true,
+     "changingRooms": true,
+     "showers": true,
      "bar": null,
      "cafe": null,
      "covered": null,
      "lit": null,
-     "surface": null,
-     "formats": [],
+     "surface": "3g",
+     "formats": [
+      9
+     ],
      "pitchCount": null
     },
-    "pitches": [],
+    "pitches": [
+     {
+      "url": "https://www.playfinder.com/london/venue/low-hall-sports-ground/football-9-a-side-92580",
+      "label": "9 a side | Grass",
+      "format": 9,
+      "surface": "grass",
+      "weekStart": null,
+      "dayAssignment": null,
+      "slotsSeen": 0,
+      "pricedSlots": 0
+     },
+     {
+      "url": "https://www.playfinder.com/london/venue/low-hall-sports-ground/football-9-a-side-32261",
+      "label": "9 a side | Astroturf",
+      "format": 9,
+      "surface": "astro",
+      "weekStart": null,
+      "dayAssignment": "sequence",
+      "slotsSeen": 0,
+      "pricedSlots": 0
+     },
+     {
+      "url": "https://www.playfinder.com/london/venue/low-hall-sports-ground/football-7-a-side-37580",
+      "label": "7 a side | 3G Astroturf",
+      "format": 7,
+      "surface": "3g",
+      "weekStart": null,
+      "dayAssignment": "sequence",
+      "slotsSeen": 0,
+      "pricedSlots": 0
+     }
+    ],
     "bands": [],
-    "priceSummary": null,
-    "skipped": "page answered 503",
-    "fetchedAt": "2026-12-14T20:55:20.396Z"
+    "priceSummary": "Please see calendar above for availability and prices",
+    "skipped": null,
+    "fetchedAt": "2026-12-28T13:21:36.441Z"
    },
    {
     "slug": "lyttelton-playing-fields",
@@ -12183,7 +12483,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:47:43.849Z"
+    "fetchedAt": "2026-12-28T13:23:17.244Z"
    },
    {
     "slug": "magnet-leisure-centre",
@@ -12277,7 +12577,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:04:42.140Z"
+    "fetchedAt": "2026-12-28T13:39:35.464Z"
    },
    {
     "slug": "maidenhead-bray-cricket-hockey-club",
@@ -12320,7 +12620,7 @@
     "bands": [],
     "priceSummary": "Not Specified",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:07:27.839Z"
+    "fetchedAt": "2026-12-28T13:41:37.103Z"
    },
    {
     "slug": "maidenhead-golf-centre",
@@ -12403,7 +12703,7 @@
     "bands": [],
     "priceSummary": "Not Specified",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:07:33.496Z"
+    "fetchedAt": "2026-12-28T13:41:41.534Z"
    },
    {
     "slug": "maidenhead-golf-club",
@@ -12435,7 +12735,7 @@
     "bands": [],
     "priceSummary": "Not Specified",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:07:39.072Z"
+    "fetchedAt": "2026-12-28T13:41:45.900Z"
    },
    {
     "slug": "mallinson-sports-centre",
@@ -12529,7 +12829,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-11-30T15:54:50.309Z"
+    "fetchedAt": "2026-12-28T13:45:12.173Z"
    },
    {
     "slug": "manor-park",
@@ -12645,7 +12945,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-11-16T13:14:44.276Z"
+    "fetchedAt": "2026-12-28T13:44:21.411Z"
    },
    {
     "slug": "marcus-lipton-youth-enterprise",
@@ -12723,7 +13023,7 @@
     "bands": [],
     "priceSummary": "£35/hr",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:03:12.666Z"
+    "fetchedAt": "2026-12-28T13:38:32.940Z"
    },
    {
     "slug": "market-road-atp-s",
@@ -12829,7 +13129,7 @@
     "bands": [],
     "priceSummary": "From £54.14-£94.75/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:47:54.103Z"
+    "fetchedAt": "2026-12-28T13:23:26.673Z"
    },
    {
     "slug": "markfield-park-",
@@ -12915,7 +13215,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-11-16T13:12:50.929Z"
+    "fetchedAt": "2026-12-28T13:44:05.967Z"
    },
    {
     "slug": "marlborough-sports-garden",
@@ -13007,9 +13307,9 @@
      }
     ],
     "bands": [],
-    "priceSummary": "Please see calendar above for availability and prices",
+    "priceSummary": "Please see calendar above for availability and prices.",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:27:30.123Z"
+    "fetchedAt": "2026-12-28T13:26:58.960Z"
    },
    {
     "slug": "max-roach-adventure-playground",
@@ -13105,7 +13405,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": null,
-    "fetchedAt": "2026-10-19T11:05:21.245Z"
+    "fetchedAt": "2026-12-28T13:20:39.157Z"
    },
    {
     "slug": "merstham-recreation-ground",
@@ -13137,7 +13437,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:50:54.140Z"
+    "fetchedAt": "2026-12-28T13:30:44.041Z"
    },
    {
     "slug": "middlesex-stadium",
@@ -13212,7 +13512,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:42:51.565Z"
+    "fetchedAt": "2026-12-28T13:16:35.661Z"
    },
    {
     "slug": "mile-end-park",
@@ -13301,7 +13601,7 @@
       "format": 5,
       "surface": "3g",
       "weekStart": null,
-      "dayAssignment": null,
+      "dayAssignment": "sequence",
       "slotsSeen": 0,
       "pricedSlots": 0
      },
@@ -13311,7 +13611,7 @@
       "format": 7,
       "surface": "3g",
       "weekStart": null,
-      "dayAssignment": null,
+      "dayAssignment": "sequence",
       "slotsSeen": 0,
       "pricedSlots": 0
      },
@@ -13321,7 +13621,7 @@
       "format": 11,
       "surface": "astro",
       "weekStart": null,
-      "dayAssignment": null,
+      "dayAssignment": "sequence",
       "slotsSeen": 0,
       "pricedSlots": 0
      }
@@ -13329,7 +13629,7 @@
     "bands": [],
     "priceSummary": "From £53.35-£64.53/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:27:33.785Z"
+    "fetchedAt": "2026-12-28T13:18:49.646Z"
    },
    {
     "slug": "millfields-park",
@@ -13361,7 +13661,7 @@
     "bands": [],
     "priceSummary": "Free",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:58:27.327Z"
+    "fetchedAt": "2026-12-28T13:35:19.400Z"
    },
    {
     "slug": "mintstreet-gardens",
@@ -13449,39 +13749,113 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:51:06.995Z"
+    "fetchedAt": "2026-12-28T13:30:54.861Z"
    },
    {
     "slug": "monks-hill-sports-centre",
     "url": "https://www.playfinder.com/london/venue/monks-hill-sports-centre",
-    "name": "502 Bad Gateway",
-    "area": null,
-    "address": null,
-    "postcode": null,
-    "lat": null,
-    "lng": null,
-    "region": null,
-    "district": null,
-    "inLondon": false,
-    "hours": null,
-    "hoursQuotes": [],
+    "name": "Monks Hill Sports Centre",
+    "area": "Croydon",
+    "address": "Farnborough Ave, South Croydon, Croydon, CR2 8HD",
+    "postcode": "CR2 8HD",
+    "lat": 51.350981,
+    "lng": -0.046881,
+    "region": "London",
+    "district": "Croydon",
+    "inLondon": true,
+    "hours": {
+     "mon": [
+      [
+       "18:00",
+       "22:00"
+      ]
+     ],
+     "tue": [
+      [
+       "18:00",
+       "22:00"
+      ]
+     ],
+     "wed": [
+      [
+       "18:00",
+       "22:00"
+      ]
+     ],
+     "thu": [
+      [
+       "18:00",
+       "22:00"
+      ]
+     ],
+     "fri": [
+      [
+       "18:00",
+       "22:00"
+      ]
+     ],
+     "sat": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ],
+     "sun": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ]
+    },
+    "hoursQuotes": [
+     "Monday 18:00 - 22:00",
+     "Tuesday 18:00 - 22:00",
+     "Wednesday 18:00 - 22:00",
+     "Thursday 18:00 - 22:00",
+     "Friday 18:00 - 22:00",
+     "Saturday 09:00 - 17:00",
+     "Sunday 09:00 - 17:00"
+    ],
     "facilities": {
-     "parking": null,
-     "changingRooms": null,
+     "parking": true,
+     "changingRooms": true,
      "showers": null,
      "bar": null,
      "cafe": null,
      "covered": null,
-     "lit": null,
-     "surface": null,
-     "formats": [],
+     "lit": true,
+     "surface": "3g",
+     "formats": [
+      11
+     ],
      "pitchCount": null
     },
-    "pitches": [],
+    "pitches": [
+     {
+      "url": "https://www.playfinder.com/london/venue/monks-hill-sports-centre/football-11-a-side-39960",
+      "label": "11 a side | 3G Astroturf",
+      "format": 11,
+      "surface": "3g",
+      "weekStart": null,
+      "dayAssignment": "sequence",
+      "slotsSeen": 0,
+      "pricedSlots": 0
+     },
+     {
+      "url": "https://www.playfinder.com/london/venue/monks-hill-sports-centre/football-5-a-side-40009",
+      "label": "5 a side | 3G Astroturf",
+      "format": 5,
+      "surface": "3g",
+      "weekStart": null,
+      "dayAssignment": "sequence",
+      "slotsSeen": 0,
+      "pricedSlots": 0
+     }
+    ],
     "bands": [],
-    "priceSummary": null,
-    "skipped": "page answered 502",
-    "fetchedAt": "2026-10-19T11:05:11.202Z"
+    "priceSummary": "Public Transport",
+    "skipped": null,
+    "fetchedAt": "2026-12-28T13:43:41.470Z"
    },
    {
     "slug": "montesole-playing-fields-",
@@ -13513,7 +13887,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:49:26.383Z"
+    "fetchedAt": "2026-12-28T13:24:34.142Z"
    },
    {
     "slug": "montrose-park",
@@ -13558,7 +13932,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:58:32.447Z"
+    "fetchedAt": "2026-12-28T13:35:23.831Z"
    },
    {
     "slug": "muswell-hill-playing-field",
@@ -13664,7 +14038,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices.",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-11-16T13:12:56.300Z"
+    "fetchedAt": "2026-12-28T13:44:10.752Z"
    },
    {
     "slug": "nanpantan-sports-ground",
@@ -13747,7 +14121,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:08:43.321Z"
+    "fetchedAt": "2026-12-28T13:42:35.850Z"
    },
    {
     "slug": "new-river-sport-fitness",
@@ -13865,7 +14239,7 @@
     "bands": [],
     "priceSummary": "From £18.29-£35.00/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:47:23.369Z"
+    "fetchedAt": "2026-12-28T13:23:01.864Z"
    },
    {
     "slug": "new-southgate-recreation-ground",
@@ -13910,7 +14284,7 @@
     "bands": [],
     "priceSummary": "£96.50",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:01:46.823Z"
+    "fetchedAt": "2026-12-28T13:37:33.102Z"
    },
    {
     "slug": "newlands-girl-s-school",
@@ -13953,7 +14327,7 @@
     "bands": [],
     "priceSummary": "Not Specified",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:07:44.193Z"
+    "fetchedAt": "2026-12-28T13:41:50.435Z"
    },
    {
     "slug": "noak-hill-sports-complex",
@@ -14069,7 +14443,7 @@
     "bands": [],
     "priceSummary": "From £45.00-£80.00/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:34:27.371Z"
+    "fetchedAt": "2026-12-28T13:10:53.996Z"
    },
    {
     "slug": "north-acton-playing-fields",
@@ -14144,39 +14518,94 @@
     "bands": [],
     "priceSummary": "Please enquire for availability and price",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-12-14T20:54:30.653Z"
+    "fetchedAt": "2026-12-28T13:21:31.096Z"
    },
    {
     "slug": "north-greenwich-astroturf",
     "url": "https://www.playfinder.com/london/venue/north-greenwich-astroturf",
-    "name": "502 Bad Gateway",
-    "area": null,
-    "address": null,
-    "postcode": null,
-    "lat": null,
-    "lng": null,
-    "region": null,
-    "district": null,
-    "inLondon": false,
-    "hours": null,
-    "hoursQuotes": [],
+    "name": "North Greenwich Astroturf",
+    "area": "Greenwich",
+    "address": "Millennium Primary School, 50 John Harrison Way, London, SE10 0BG",
+    "postcode": "SE10 0BG",
+    "lat": 51.493246,
+    "lng": 0.011243,
+    "region": "London",
+    "district": "Greenwich",
+    "inLondon": true,
+    "hours": {
+     "mon": [
+      [
+       "18:00",
+       "21:00"
+      ]
+     ],
+     "tue": [
+      [
+       "18:00",
+       "21:00"
+      ]
+     ],
+     "wed": [
+      [
+       "18:00",
+       "21:00"
+      ]
+     ],
+     "thu": [
+      [
+       "18:00",
+       "21:00"
+      ]
+     ],
+     "fri": [],
+     "sat": [],
+     "sun": []
+    },
+    "hoursQuotes": [
+     "Monday 18:00-21:00",
+     "Tuesday - Wednesday 18:00-21:00",
+     "Thursday 18:00-21:00"
+    ],
     "facilities": {
-     "parking": null,
-     "changingRooms": null,
+     "parking": true,
+     "changingRooms": true,
      "showers": null,
      "bar": null,
      "cafe": null,
      "covered": null,
-     "lit": null,
-     "surface": null,
-     "formats": [],
+     "lit": true,
+     "surface": "astro",
+     "formats": [
+      5
+     ],
      "pitchCount": null
     },
-    "pitches": [],
+    "pitches": [
+     {
+      "url": "https://www.playfinder.com/london/venue/north-greenwich-astroturf/football-5-a-side-40075",
+      "label": "5 a side | Astroturf",
+      "format": 5,
+      "surface": "astro",
+      "weekStart": null,
+      "dayAssignment": "sequence",
+      "slotsSeen": 0,
+      "pricedSlots": 0
+     },
+     {
+      "url": "https://www.playfinder.com/london/venue/north-greenwich-astroturf/football-7-a-side-40076",
+      "label": "7 a side | Astroturf",
+      "format": 7,
+      "surface": "astro",
+      "weekStart": null,
+      "dayAssignment": "sequence",
+      "slotsSeen": 0,
+      "pricedSlots": 0
+     }
+    ],
     "bands": [],
-    "priceSummary": null,
-    "skipped": "page answered 502",
-    "fetchedAt": "2026-10-19T11:05:14.628Z"
+    "priceSummary": "Public Transport",
+    "skipped": null,
+    "fetchedAt": "2026-12-28T13:43:53.044Z"
    },
    {
     "slug": "north-london-padel-club",
@@ -14208,7 +14637,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:50:42.964Z"
+    "fetchedAt": "2026-12-28T13:30:35.178Z"
    },
    {
     "slug": "oaken-grove",
@@ -14253,7 +14682,7 @@
     "bands": [],
     "priceSummary": "Not Specified",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:07:50.286Z"
+    "fetchedAt": "2026-12-28T13:41:54.993Z"
    },
    {
     "slug": "oakwood-park",
@@ -14285,7 +14714,7 @@
     "bands": [],
     "priceSummary": "Free",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:01:53.079Z"
+    "fetchedAt": "2026-12-28T13:37:37.562Z"
    },
    {
     "slug": "oasis-academy-arena",
@@ -14391,7 +14820,7 @@
     "bands": [],
     "priceSummary": "1 Hour £50.00",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:27:22.897Z"
+    "fetchedAt": "2026-12-28T13:26:52.654Z"
    },
    {
     "slug": "old-loughtonians-hockey-club",
@@ -14474,7 +14903,123 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:08:17.824Z"
+    "fetchedAt": "2026-12-28T13:42:17.669Z"
+   },
+   {
+    "slug": "old-whits-clubhouse",
+    "url": "https://www.playfinder.com/london/venue/old-whits-clubhouse",
+    "name": "Old Whits Clubhouse",
+    "area": "Croydon",
+    "address": "Old Whitgiftians Clubhouse, Greater London, South Croydon, CR2 7BG",
+    "postcode": "CR2 7BG",
+    "lat": 51.359584,
+    "lng": -0.085312,
+    "region": "London",
+    "district": "Croydon",
+    "inLondon": true,
+    "hours": {
+     "mon": [
+      [
+       "08:00",
+       "21:00"
+      ]
+     ],
+     "tue": [
+      [
+       "08:00",
+       "21:00"
+      ]
+     ],
+     "wed": [
+      [
+       "08:00",
+       "21:00"
+      ]
+     ],
+     "thu": [
+      [
+       "08:00",
+       "21:00"
+      ]
+     ],
+     "fri": [
+      [
+       "08:00",
+       "21:00"
+      ]
+     ],
+     "sat": [
+      [
+       "08:00",
+       "21:00"
+      ]
+     ],
+     "sun": [
+      [
+       "08:00",
+       "21:00"
+      ]
+     ]
+    },
+    "hoursQuotes": [
+     "Monday 8:00 - 21:00",
+     "Tuesday 8:00 - 21:00",
+     "Wednesday 8:00 - 21:00",
+     "Thursday 8:00 - 21:00",
+     "Friday 8:00 - 21:00",
+     "Saturday 8:00 - 21:00",
+     "Sunday 8:00 - 21:00"
+    ],
+    "facilities": {
+     "parking": true,
+     "changingRooms": true,
+     "showers": null,
+     "bar": true,
+     "cafe": null,
+     "covered": null,
+     "lit": null,
+     "surface": null,
+     "formats": [
+      11
+     ],
+     "pitchCount": null
+    },
+    "pitches": [
+     {
+      "url": "https://www.playfinder.com/london/venue/old-whits-clubhouse/football-11-a-side-93840",
+      "label": "11 a side | Grass",
+      "format": 11,
+      "surface": "grass",
+      "weekStart": null,
+      "dayAssignment": null,
+      "slotsSeen": 0,
+      "pricedSlots": 0
+     },
+     {
+      "url": "https://www.playfinder.com/london/venue/old-whits-clubhouse/football-9-a-side-93841",
+      "label": "9 a side | Grass",
+      "format": 9,
+      "surface": "grass",
+      "weekStart": null,
+      "dayAssignment": null,
+      "slotsSeen": 0,
+      "pricedSlots": 0
+     },
+     {
+      "url": "https://www.playfinder.com/london/venue/old-whits-clubhouse/football-5-a-side-93843",
+      "label": "5 a side | Grass",
+      "format": 5,
+      "surface": "grass",
+      "weekStart": null,
+      "dayAssignment": null,
+      "slotsSeen": 0,
+      "pricedSlots": 0
+     }
+    ],
+    "bands": [],
+    "priceSummary": "Public Transport",
+    "skipped": "no artificial football pitch",
+    "fetchedAt": "2026-12-28T13:25:28.668Z"
    },
    {
     "slug": "one-ymca-st-albans",
@@ -14568,7 +15113,7 @@
     "bands": [],
     "priceSummary": "£13.00/hour",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:26:21.911Z"
+    "fetchedAt": "2026-12-28T13:26:18.416Z"
    },
    {
     "slug": "osidge-primary-school",
@@ -14600,7 +15145,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:50:37.868Z"
+    "fetchedAt": "2026-12-28T13:25:18.385Z"
    },
    {
     "slug": "palewell-common-pitch-and-putt",
@@ -14683,7 +15228,7 @@
     "bands": [],
     "priceSummary": "£5",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:02:38.158Z"
+    "fetchedAt": "2026-12-28T13:38:10.564Z"
    },
    {
     "slug": "paradise-park",
@@ -14779,7 +15324,7 @@
     "bands": [],
     "priceSummary": "From £41.30-£42.75/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:33:48.270Z"
+    "fetchedAt": "2026-12-28T13:10:33.760Z"
    },
    {
     "slug": "park-hill-recreation-ground",
@@ -14811,14 +15356,14 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:47:48.972Z"
+    "fetchedAt": "2026-12-28T13:23:21.812Z"
    },
    {
     "slug": "park-sports-lammas-park",
     "url": "https://www.playfinder.com/london/venue/park-sports-lammas-park",
-    "name": "404 PAGE NOT FOUND",
+    "name": "Playfinder",
     "area": null,
-    "address": null,
+    "address": "PLAYFINDER FOR SPORTS VENUE OPERATORS",
     "postcode": null,
     "lat": null,
     "lng": null,
@@ -14843,7 +15388,7 @@
     "bands": [],
     "priceSummary": null,
     "skipped": "page answered 404",
-    "fetchedAt": "2026-10-12T12:33:33.196Z"
+    "fetchedAt": "2026-12-28T13:10:20.871Z"
    },
    {
     "slug": "parmiters-sports-ground",
@@ -14908,7 +15453,7 @@
     "bands": [],
     "priceSummary": "Weekday £90.00",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:27:13.231Z"
+    "fetchedAt": "2026-12-28T13:26:44.831Z"
    },
    {
     "slug": "pastures-youth-and-sports-centre",
@@ -14996,7 +15541,7 @@
     "bands": [],
     "priceSummary": "Please see calendar for availability and prices.",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:37:08.162Z"
+    "fetchedAt": "2026-12-28T13:29:13.891Z"
    },
    {
     "slug": "pavilion-club",
@@ -15028,39 +15573,82 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:34:13.028Z"
+    "fetchedAt": "2026-12-28T13:28:27.596Z"
    },
    {
     "slug": "perivale-park",
     "url": "https://www.playfinder.com/london/venue/perivale-park",
-    "name": "Error 503 Backend fetch failed",
-    "area": null,
-    "address": null,
-    "postcode": null,
-    "lat": null,
-    "lng": null,
-    "region": null,
-    "district": null,
-    "inLondon": false,
+    "name": "Perivale Park",
+    "area": "Ealing",
+    "address": "Leaver Gardens, Greenford, Ealing, UB6 8HA",
+    "postcode": "UB6 8HA",
+    "lat": 51.532875,
+    "lng": -0.342308,
+    "region": "London",
+    "district": "Ealing",
+    "inLondon": true,
     "hours": null,
     "hoursQuotes": [],
     "facilities": {
-     "parking": null,
-     "changingRooms": null,
+     "parking": true,
+     "changingRooms": true,
      "showers": null,
      "bar": null,
      "cafe": null,
      "covered": null,
      "lit": null,
      "surface": null,
-     "formats": [],
+     "formats": [
+      11
+     ],
      "pitchCount": null
     },
-    "pitches": [],
+    "pitches": [
+     {
+      "url": "https://www.playfinder.com/london/venue/perivale-park/football-11-a-side-32096",
+      "label": "11 a side | Grass",
+      "format": 11,
+      "surface": "grass",
+      "weekStart": null,
+      "dayAssignment": null,
+      "slotsSeen": 0,
+      "pricedSlots": 0
+     },
+     {
+      "url": "https://www.playfinder.com/london/venue/perivale-park/football-5-a-side-41838",
+      "label": "5 a side | Grass",
+      "format": 5,
+      "surface": "grass",
+      "weekStart": null,
+      "dayAssignment": null,
+      "slotsSeen": 0,
+      "pricedSlots": 0
+     },
+     {
+      "url": "https://www.playfinder.com/london/venue/perivale-park/football-7-a-side-41839",
+      "label": "7 a side | Grass",
+      "format": 7,
+      "surface": "grass",
+      "weekStart": null,
+      "dayAssignment": null,
+      "slotsSeen": 0,
+      "pricedSlots": 0
+     },
+     {
+      "url": "https://www.playfinder.com/london/venue/perivale-park/football-9-a-side-41840",
+      "label": "9 a side | Grass",
+      "format": 9,
+      "surface": "grass",
+      "weekStart": null,
+      "dayAssignment": null,
+      "slotsSeen": 0,
+      "pricedSlots": 0
+     }
+    ],
     "bands": [],
-    "priceSummary": null,
-    "skipped": "page answered 503",
-    "fetchedAt": "2026-12-14T20:55:27.299Z"
+    "priceSummary": "Please see calendar for availability and prices.",
+    "skipped": "no artificial football pitch",
+    "fetchedAt": "2026-12-28T13:46:07.178Z"
    },
    {
     "slug": "pinkneys-green-cricket-club",
@@ -15092,7 +15680,7 @@
     "bands": [],
     "priceSummary": "Not Specified",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:07:55.405Z"
+    "fetchedAt": "2026-12-28T13:41:58.885Z"
    },
    {
     "slug": "pinner-village-gardens-",
@@ -15124,7 +15712,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:52:34.548Z"
+    "fetchedAt": "2026-12-28T13:32:05.175Z"
    },
    {
     "slug": "playfootball-mottingham-coldharbour",
@@ -15250,7 +15838,7 @@
     "bands": [],
     "priceSummary": "Around £154.50/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-05T12:25:36.964Z"
+    "fetchedAt": "2026-12-28T13:25:38.410Z"
    },
    {
     "slug": "poplar-baths-leisure-centre",
@@ -15348,7 +15936,7 @@
     "bands": [],
     "priceSummary": "Peak £65.40/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:48:19.835Z"
+    "fetchedAt": "2026-12-28T13:23:48.543Z"
    },
    {
     "slug": "poplar-recreationground",
@@ -15380,7 +15968,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:57:46.917Z"
+    "fetchedAt": "2026-12-28T13:34:54.633Z"
    },
    {
     "slug": "powerleague-barnet",
@@ -15467,148 +16055,26 @@
       "label": "5 a side | 3G Astroturf",
       "format": 5,
       "surface": "3g",
-      "weekStart": "2026-10-19",
+      "weekStart": "2026-12-28",
       "dayAssignment": "sequence",
-      "slotsSeen": 186,
-      "pricedSlots": 172
+      "slotsSeen": 0,
+      "pricedSlots": 0
      },
      {
       "url": "https://www.playfinder.com/london/venue/powerleague-barnet/football-7-a-side-36072",
       "label": "7 a side | 3G Astroturf",
       "format": 7,
       "surface": "3g",
-      "weekStart": "2026-10-19",
+      "weekStart": "2026-12-27",
       "dayAssignment": "sequence",
-      "slotsSeen": 89,
-      "pricedSlots": 54
+      "slotsSeen": 0,
+      "pricedSlots": 0
      }
     ],
-    "bands": [
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 90,
-      "minutes": 60,
-      "days": [
-       "fri",
-       "sat",
-       "sun"
-      ],
-      "windows": [
-       [
-        "08:00",
-        "22:00"
-       ]
-      ],
-      "slotsSeen": 80
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 90,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu"
-      ],
-      "windows": [
-       [
-        "09:00",
-        "18:30"
-       ],
-       [
-        "22:00",
-        "22:00"
-       ]
-      ],
-      "slotsSeen": 71
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 99,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu"
-      ],
-      "windows": [
-       [
-        "19:00",
-        "21:30"
-       ]
-      ],
-      "slotsSeen": 21
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 120,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri",
-       "sun"
-      ],
-      "windows": [
-       [
-        "09:30",
-        "16:30"
-       ],
-       [
-        "20:30",
-        "21:30"
-       ]
-      ],
-      "slotsSeen": 42
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 120,
-      "minutes": 60,
-      "days": [
-       "sat"
-      ],
-      "windows": [
-       [
-        "09:30",
-        "18:30"
-       ],
-       [
-        "21:30",
-        "21:30"
-       ]
-      ],
-      "slotsSeen": 11
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 95,
-      "minutes": 60,
-      "days": [
-       "fri"
-      ],
-      "windows": [
-       [
-        "18:30",
-        "18:30"
-       ]
-      ],
-      "slotsSeen": 1
-     }
-    ],
+    "bands": [],
     "priceSummary": "From £64.50-£79.50/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:19:48.310Z"
+    "fetchedAt": "2026-12-28T13:07:08.708Z"
    },
    {
     "slug": "powerleague-battersea",
@@ -15689,129 +16155,26 @@
       "label": "5 a side | 3G Astroturf",
       "format": 5,
       "surface": "3g",
-      "weekStart": "2026-10-19",
+      "weekStart": "2026-12-28",
       "dayAssignment": "sequence",
-      "slotsSeen": 166,
-      "pricedSlots": 128
+      "slotsSeen": 0,
+      "pricedSlots": 0
      },
      {
       "url": "https://www.playfinder.com/london/venue/powerleague-battersea/football-7-a-side-38440",
       "label": "7 a side | 3G Astroturf",
       "format": 7,
       "surface": "3g",
-      "weekStart": "2026-10-19",
+      "weekStart": "2026-12-28",
       "dayAssignment": "sequence",
-      "slotsSeen": 81,
-      "pricedSlots": 34
+      "slotsSeen": 0,
+      "pricedSlots": 0
      }
     ],
-    "bands": [
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 79.5,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri",
-       "sat"
-      ],
-      "windows": [
-       [
-        "09:00",
-        "17:30"
-       ],
-       [
-        "21:00",
-        "21:30"
-       ]
-      ],
-      "slotsSeen": 100
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 79.5,
-      "minutes": 60,
-      "days": [
-       "sun"
-      ],
-      "windows": [
-       [
-        "08:00",
-        "08:30"
-       ],
-       [
-        "10:30",
-        "19:00"
-       ]
-      ],
-      "slotsSeen": 20
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 102,
-      "minutes": 60,
-      "days": [
-       "tue",
-       "wed",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "18:00",
-        "20:30"
-       ]
-      ],
-      "slotsSeen": 8
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 107.5,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri",
-       "sat",
-       "sun"
-      ],
-      "windows": [
-       [
-        "08:00",
-        "17:00"
-       ]
-      ],
-      "slotsSeen": 32
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 125,
-      "minutes": 60,
-      "days": [
-       "fri"
-      ],
-      "windows": [
-       [
-        "20:00",
-        "21:00"
-       ]
-      ],
-      "slotsSeen": 2
-     }
-    ],
+    "bands": [],
     "priceSummary": "Public Transport",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:22:13.894Z"
+    "fetchedAt": "2026-12-28T13:09:39.679Z"
    },
    {
     "slug": "powerleague-croydon",
@@ -15898,196 +16261,26 @@
       "label": "5 a side | 3G Astroturf",
       "format": 5,
       "surface": "3g",
-      "weekStart": "2026-10-19",
+      "weekStart": "2026-12-28",
       "dayAssignment": "sequence",
-      "slotsSeen": 180,
-      "pricedSlots": 158
+      "slotsSeen": 0,
+      "pricedSlots": 0
      },
      {
       "url": "https://www.playfinder.com/london/venue/powerleague-croydon/football-7-a-side-36073",
       "label": "7 a side | 3G Astroturf",
       "format": 7,
       "surface": "3g",
-      "weekStart": "2026-10-19",
+      "weekStart": "2026-12-28",
       "dayAssignment": "sequence",
-      "slotsSeen": 93,
-      "pricedSlots": 65
+      "slotsSeen": 0,
+      "pricedSlots": 0
      }
     ],
-    "bands": [
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 95,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "09:00",
-        "18:00"
-       ]
-      ],
-      "slotsSeen": 83
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 60,
-      "minutes": 60,
-      "days": [
-       "sat",
-       "sun"
-      ],
-      "windows": [
-       [
-        "08:00",
-        "21:00"
-       ]
-      ],
-      "slotsSeen": 48
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 105,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu"
-      ],
-      "windows": [
-       [
-        "18:30",
-        "22:00"
-       ]
-      ],
-      "slotsSeen": 15
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 100,
-      "minutes": 60,
-      "days": [
-       "fri"
-      ],
-      "windows": [
-       [
-        "18:30",
-        "22:00"
-       ]
-      ],
-      "slotsSeen": 7
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 105,
-      "minutes": 90,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu"
-      ],
-      "windows": [
-       [
-        "21:30",
-        "21:30"
-       ]
-      ],
-      "slotsSeen": 4
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 100,
-      "minutes": 90,
-      "days": [
-       "fri"
-      ],
-      "windows": [
-       [
-        "21:30",
-        "21:30"
-       ]
-      ],
-      "slotsSeen": 1
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 100,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "09:00",
-        "18:00"
-       ]
-      ],
-      "slotsSeen": 43
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 100,
-      "minutes": 60,
-      "days": [
-       "sat",
-       "sun"
-      ],
-      "windows": [
-       [
-        "08:00",
-        "08:00"
-       ],
-       [
-        "10:00",
-        "21:00"
-       ]
-      ],
-      "slotsSeen": 18
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 125,
-      "minutes": 60,
-      "days": [
-       "wed",
-       "fri"
-      ],
-      "windows": [
-       [
-        "19:00",
-        "19:00"
-       ],
-       [
-        "21:00",
-        "22:00"
-       ]
-      ],
-      "slotsSeen": 4
-     }
-    ],
+    "bands": [],
     "priceSummary": "From £44.50-£69.50/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:19:59.153Z"
+    "fetchedAt": "2026-12-28T13:07:20.813Z"
    },
    {
     "slug": "powerleague-enfield",
@@ -16164,150 +16357,36 @@
      "lit": true,
      "surface": "3g",
      "formats": [
-      7
+      5
      ],
      "pitchCount": null
     },
     "pitches": [
      {
-      "url": "https://www.playfinder.com/london/venue/powerleague-enfield/football-7-a-side-36028",
-      "label": "7 a side | 3G Astroturf",
-      "format": 7,
-      "surface": "3g",
-      "weekStart": "2026-10-19",
-      "dayAssignment": "sequence",
-      "slotsSeen": 48,
-      "pricedSlots": 17
-     },
-     {
       "url": "https://www.playfinder.com/london/venue/powerleague-enfield/football-5-a-side-34552",
       "label": "5 a side | 3G Astroturf",
       "format": 5,
       "surface": "3g",
-      "weekStart": "2026-10-19",
+      "weekStart": "2026-12-27",
       "dayAssignment": "sequence",
-      "slotsSeen": 51,
-      "pricedSlots": 37
-     }
-    ],
-    "bands": [
+      "slotsSeen": 0,
+      "pricedSlots": 0
+     },
      {
+      "url": "https://www.playfinder.com/london/venue/powerleague-enfield/football-7-a-side-36028",
+      "label": "7 a side | 3G Astroturf",
       "format": 7,
       "surface": "3g",
-      "amount": 95,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri",
-       "sat",
-       "sun"
-      ],
-      "windows": [
-       [
-        "14:30",
-        "17:30"
-       ],
-       [
-        "19:30",
-        "19:30"
-       ],
-       [
-        "21:30",
-        "21:30"
-       ]
-      ],
-      "slotsSeen": 13
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 120,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "18:30",
-        "18:30"
-       ],
-       [
-        "20:30",
-        "20:30"
-       ]
-      ],
-      "slotsSeen": 4
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 75,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri",
-       "sat"
-      ],
-      "windows": [
-       [
-        "09:00",
-        "18:00"
-       ],
-       [
-        "21:00",
-        "21:00"
-       ]
-      ],
-      "slotsSeen": 19
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 75,
-      "minutes": 60,
-      "days": [
-       "sun"
-      ],
-      "windows": [
-       [
-        "08:00",
-        "20:00"
-       ]
-      ],
-      "slotsSeen": 13
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 95,
-      "minutes": 60,
-      "days": [
-       "tue",
-       "wed",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "19:00",
-        "20:00"
-       ]
-      ],
-      "slotsSeen": 5
+      "weekStart": "2026-12-27",
+      "dayAssignment": "sequence",
+      "slotsSeen": 0,
+      "pricedSlots": 0
      }
     ],
+    "bands": [],
     "priceSummary": "Around £64.50/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:21:41.554Z"
+    "fetchedAt": "2026-12-28T13:09:03.489Z"
    },
    {
     "slug": "powerleague-fairlop",
@@ -16394,228 +16473,36 @@
       "label": "5 a side | 3G Astroturf",
       "format": 5,
       "surface": "3g",
-      "weekStart": "2026-10-19",
+      "weekStart": "2026-12-28",
       "dayAssignment": "sequence",
-      "slotsSeen": 188,
-      "pricedSlots": 180
+      "slotsSeen": 0,
+      "pricedSlots": 0
      },
      {
       "url": "https://www.playfinder.com/london/venue/powerleague-fairlop/football-7-a-side-36074",
       "label": "7 a side | 3G Astroturf",
       "format": 7,
       "surface": "3g",
-      "weekStart": "2026-10-19",
+      "weekStart": "2026-12-27",
       "dayAssignment": "sequence",
-      "slotsSeen": 97,
-      "pricedSlots": 85
+      "slotsSeen": 0,
+      "pricedSlots": 0
      },
      {
       "url": "https://www.playfinder.com/london/venue/powerleague-fairlop/football-6-a-side-42972",
       "label": "6 a side | 3G Astroturf",
       "format": 6,
       "surface": "3g",
-      "weekStart": "2026-10-21",
+      "weekStart": "2026-12-30",
       "dayAssignment": "sequence",
-      "slotsSeen": 93,
-      "pricedSlots": 78
+      "slotsSeen": 0,
+      "pricedSlots": 0
      }
     ],
-    "bands": [
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 75,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "09:00",
-        "18:00"
-       ]
-      ],
-      "slotsSeen": 87
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 75,
-      "minutes": 60,
-      "days": [
-       "sat",
-       "sun"
-      ],
-      "windows": [
-       [
-        "08:00",
-        "22:00"
-       ]
-      ],
-      "slotsSeen": 54
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 95,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "18:30",
-        "22:00"
-       ]
-      ],
-      "slotsSeen": 37
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 75,
-      "minutes": 50,
-      "days": [
-       "sun"
-      ],
-      "windows": [
-       [
-        "17:50",
-        "18:40"
-       ]
-      ],
-      "slotsSeen": 2
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 100,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "09:00",
-        "18:00"
-       ]
-      ],
-      "slotsSeen": 46
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 100,
-      "minutes": 60,
-      "days": [
-       "sat",
-       "sun"
-      ],
-      "windows": [
-       [
-        "08:00",
-        "22:00"
-       ]
-      ],
-      "slotsSeen": 28
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 120,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "19:00",
-        "22:00"
-       ]
-      ],
-      "slotsSeen": 11
-     },
-     {
-      "format": 6,
-      "surface": "3g",
-      "amount": 75,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "09:00",
-        "18:00"
-       ]
-      ],
-      "slotsSeen": 41
-     },
-     {
-      "format": 6,
-      "surface": "3g",
-      "amount": 75,
-      "minutes": 60,
-      "days": [
-       "sat",
-       "sun"
-      ],
-      "windows": [
-       [
-        "08:00",
-        "22:00"
-       ]
-      ],
-      "slotsSeen": 28
-     },
-     {
-      "format": 6,
-      "surface": "3g",
-      "amount": 95,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "19:00",
-        "19:00"
-       ],
-       [
-        "21:00",
-        "22:00"
-       ]
-      ],
-      "slotsSeen": 9
-     }
-    ],
+    "bands": [],
     "priceSummary": "From £44.55-£59.50/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:20:09.984Z"
+    "fetchedAt": "2026-12-28T13:07:34.065Z"
    },
    {
     "slug": "powerleague-finchley",
@@ -16692,27 +16579,27 @@
      "lit": true,
      "surface": "3g",
      "formats": [
-      7
+      11
      ],
      "pitchCount": null
     },
     "pitches": [
-     {
-      "url": "https://www.playfinder.com/london/venue/powerleague-finchley/football-7-a-side-32285",
-      "label": "7 a side | 3G Astroturf",
-      "format": 7,
-      "surface": "3g",
-      "weekStart": "2026-10-19",
-      "dayAssignment": "sequence",
-      "slotsSeen": 45,
-      "pricedSlots": 22
-     },
      {
       "url": "https://www.playfinder.com/london/venue/powerleague-finchley/football-11-a-side-32099",
       "label": "11 a side | 3G Astroturf",
       "format": 11,
       "surface": "3g",
       "weekStart": null,
+      "dayAssignment": "sequence",
+      "slotsSeen": 0,
+      "pricedSlots": 0
+     },
+     {
+      "url": "https://www.playfinder.com/london/venue/powerleague-finchley/football-7-a-side-32285",
+      "label": "7 a side | 3G Astroturf",
+      "format": 7,
+      "surface": "3g",
+      "weekStart": "2026-12-28",
       "dayAssignment": "sequence",
       "slotsSeen": 0,
       "pricedSlots": 0
@@ -16728,68 +16615,10 @@
       "pricedSlots": 0
      }
     ],
-    "bands": [
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 97,
-      "minutes": 60,
-      "days": [
-       "fri",
-       "sat"
-      ],
-      "windows": [
-       [
-        "13:00",
-        "21:00"
-       ]
-      ],
-      "slotsSeen": 11
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 110,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu"
-      ],
-      "windows": [
-       [
-        "18:00",
-        "21:00"
-       ]
-      ],
-      "slotsSeen": 6
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 97,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "sun"
-      ],
-      "windows": [
-       [
-        "08:00",
-        "08:00"
-       ],
-       [
-        "15:00",
-        "17:00"
-       ]
-      ],
-      "slotsSeen": 5
-     }
-    ],
-    "priceSummary": "From £69.50-£89.50/hour",
+    "bands": [],
+    "priceSummary": "From £87.50-£140.00/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:19:31.763Z"
+    "fetchedAt": "2026-12-28T13:06:51.182Z"
    },
    {
     "slug": "powerleague-harrow",
@@ -16876,69 +16705,16 @@
       "label": "5 a side | 3G Astroturf",
       "format": 5,
       "surface": "3g",
-      "weekStart": "2026-10-19",
+      "weekStart": "2026-12-27",
       "dayAssignment": "sequence",
-      "slotsSeen": 61,
-      "pricedSlots": 37
+      "slotsSeen": 0,
+      "pricedSlots": 0
      }
     ],
-    "bands": [
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 70,
-      "minutes": 60,
-      "days": [
-       "sat",
-       "sun"
-      ],
-      "windows": [
-       [
-        "08:30",
-        "18:30"
-       ]
-      ],
-      "slotsSeen": 24
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 90,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu"
-      ],
-      "windows": [
-       [
-        "17:30",
-        "20:30"
-       ]
-      ],
-      "slotsSeen": 9
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 72,
-      "minutes": 60,
-      "days": [
-       "fri"
-      ],
-      "windows": [
-       [
-        "17:30",
-        "20:30"
-       ]
-      ],
-      "slotsSeen": 4
-     }
-    ],
+    "bands": [],
     "priceSummary": "Please check calendar",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:22:25.094Z"
+    "fetchedAt": "2026-12-28T13:09:51.650Z"
    },
    {
     "slug": "powerleague-mill-hill",
@@ -17025,273 +16801,36 @@
       "label": "5 a side | 3G Astroturf",
       "format": 5,
       "surface": "3g",
-      "weekStart": "2026-10-19",
+      "weekStart": "2026-12-28",
       "dayAssignment": "sequence",
-      "slotsSeen": 101,
-      "pricedSlots": 88
+      "slotsSeen": 0,
+      "pricedSlots": 0
      },
      {
       "url": "https://www.playfinder.com/london/venue/powerleague-mill-hill/football-7-a-side-36075",
       "label": "7 a side | 3G Astroturf",
       "format": 7,
       "surface": "3g",
-      "weekStart": "2026-10-19",
+      "weekStart": "2026-12-28",
       "dayAssignment": "sequence",
-      "slotsSeen": 99,
-      "pricedSlots": 58
+      "slotsSeen": 0,
+      "pricedSlots": 0
      },
      {
       "url": "https://www.playfinder.com/london/venue/powerleague-mill-hill/football-9-a-side-42974",
       "label": "9 a side | 3G Astroturf",
       "format": 9,
       "surface": "3g",
-      "weekStart": "2026-10-21",
+      "weekStart": "2026-12-30",
       "dayAssignment": "sequence",
-      "slotsSeen": 97,
-      "pricedSlots": 52
+      "slotsSeen": 0,
+      "pricedSlots": 0
      }
     ],
-    "bands": [
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 90,
-      "minutes": 60,
-      "days": [
-       "fri",
-       "sat",
-       "sun"
-      ],
-      "windows": [
-       [
-        "07:30",
-        "21:30"
-       ]
-      ],
-      "slotsSeen": 39
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 90,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu"
-      ],
-      "windows": [
-       [
-        "07:30",
-        "17:30"
-       ]
-      ],
-      "slotsSeen": 35
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 99,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu"
-      ],
-      "windows": [
-       [
-        "18:30",
-        "21:30"
-       ]
-      ],
-      "slotsSeen": 14
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 120,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "08:30",
-        "16:30"
-       ]
-      ],
-      "slotsSeen": 39
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 120,
-      "minutes": 60,
-      "days": [
-       "sat"
-      ],
-      "windows": [
-       [
-        "08:30",
-        "08:30"
-       ],
-       [
-        "13:30",
-        "16:30"
-       ],
-       [
-        "20:30",
-        "21:30"
-       ]
-      ],
-      "slotsSeen": 7
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 120,
-      "minutes": 60,
-      "days": [
-       "sun"
-      ],
-      "windows": [
-       [
-        "07:30",
-        "07:30"
-       ],
-       [
-        "13:30",
-        "16:30"
-       ]
-      ],
-      "slotsSeen": 5
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 84.5,
-      "minutes": 60,
-      "days": [
-       "tue",
-       "wed",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "07:30",
-        "07:30"
-       ]
-      ],
-      "slotsSeen": 4
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 111,
-      "minutes": 60,
-      "days": [
-       "fri",
-       "sun"
-      ],
-      "windows": [
-       [
-        "20:30",
-        "21:30"
-       ]
-      ],
-      "slotsSeen": 2
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 140,
-      "minutes": 60,
-      "days": [
-       "thu"
-      ],
-      "windows": [
-       [
-        "18:30",
-        "18:30"
-       ]
-      ],
-      "slotsSeen": 1
-     },
-     {
-      "format": 9,
-      "surface": "3g",
-      "amount": 140,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "sun"
-      ],
-      "windows": [
-       [
-        "07:30",
-        "18:30"
-       ]
-      ],
-      "slotsSeen": 31
-     },
-     {
-      "format": 9,
-      "surface": "3g",
-      "amount": 140,
-      "minutes": 60,
-      "days": [
-       "fri",
-       "sat"
-      ],
-      "windows": [
-       [
-        "07:30",
-        "08:30"
-       ],
-       [
-        "12:30",
-        "19:30"
-       ],
-       [
-        "21:30",
-        "21:30"
-       ]
-      ],
-      "slotsSeen": 15
-     },
-     {
-      "format": 9,
-      "surface": "3g",
-      "amount": 150,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu"
-      ],
-      "windows": [
-       [
-        "19:30",
-        "21:30"
-       ]
-      ],
-      "slotsSeen": 6
-     }
-    ],
+    "bands": [],
     "priceSummary": "From £64.95-£129.00/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:20:26.345Z"
+    "fetchedAt": "2026-12-28T13:07:49.664Z"
    },
    {
     "slug": "powerleague-newham",
@@ -17378,146 +16917,26 @@
       "label": "5 a side | 3G Astroturf",
       "format": 5,
       "surface": "3g",
-      "weekStart": "2026-10-19",
+      "weekStart": "2026-12-27",
       "dayAssignment": "sequence",
-      "slotsSeen": 191,
-      "pricedSlots": 179
+      "slotsSeen": 0,
+      "pricedSlots": 0
      },
      {
       "url": "https://www.playfinder.com/london/venue/powerleague-newham/football-7-a-side-36043",
       "label": "7 a side | 3G Astroturf",
       "format": 7,
       "surface": "3g",
-      "weekStart": "2026-10-19",
+      "weekStart": "2026-12-28",
       "dayAssignment": "sequence",
-      "slotsSeen": 112,
-      "pricedSlots": 70
+      "slotsSeen": 0,
+      "pricedSlots": 0
      }
     ],
-    "bands": [
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 75,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "09:15",
-        "18:15"
-       ]
-      ],
-      "slotsSeen": 88
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 75,
-      "minutes": 60,
-      "days": [
-       "sat",
-       "sun"
-      ],
-      "windows": [
-       [
-        "08:15",
-        "23:15"
-       ]
-      ],
-      "slotsSeen": 54
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 95,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "18:45",
-        "23:15"
-       ]
-      ],
-      "slotsSeen": 37
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 100,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri",
-       "sun"
-      ],
-      "windows": [
-       [
-        "09:15",
-        "18:15"
-       ],
-       [
-        "20:15",
-        "21:15"
-       ]
-      ],
-      "slotsSeen": 57
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 100,
-      "minutes": 60,
-      "days": [
-       "sat"
-      ],
-      "windows": [
-       [
-        "10:15",
-        "19:15"
-       ],
-       [
-        "23:15",
-        "23:15"
-       ]
-      ],
-      "slotsSeen": 11
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 120,
-      "minutes": 60,
-      "days": [
-       "wed",
-       "fri"
-      ],
-      "windows": [
-       [
-        "22:15",
-        "23:15"
-       ]
-      ],
-      "slotsSeen": 2
-     }
-    ],
+    "bands": [],
     "priceSummary": "From £54.50-£64.50/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:20:42.431Z"
+    "fetchedAt": "2026-12-28T13:08:06.223Z"
    },
    {
     "slug": "powerleague-romford",
@@ -17594,155 +17013,36 @@
      "lit": true,
      "surface": "3g",
      "formats": [
-      5
+      7
      ],
      "pitchCount": null
     },
     "pitches": [
      {
-      "url": "https://www.playfinder.com/london/venue/powerleague-romford/football-5-a-side-42970",
-      "label": "5 a side | 3G Astroturf",
-      "format": 5,
-      "surface": "3g",
-      "weekStart": "2026-10-21",
-      "dayAssignment": "sequence",
-      "slotsSeen": 96,
-      "pricedSlots": 87
-     },
-     {
       "url": "https://www.playfinder.com/london/venue/powerleague-romford/football-7-a-side-42969",
       "label": "7 a side | 3G Astroturf",
       "format": 7,
       "surface": "3g",
-      "weekStart": "2026-10-21",
+      "weekStart": "2026-12-30",
       "dayAssignment": "sequence",
-      "slotsSeen": 95,
-      "pricedSlots": 69
+      "slotsSeen": 0,
+      "pricedSlots": 0
+     },
+     {
+      "url": "https://www.playfinder.com/london/venue/powerleague-romford/football-5-a-side-42970",
+      "label": "5 a side | 3G Astroturf",
+      "format": 5,
+      "surface": "3g",
+      "weekStart": "2026-12-30",
+      "dayAssignment": "sequence",
+      "slotsSeen": 0,
+      "pricedSlots": 0
      }
     ],
-    "bands": [
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 75,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "09:00",
-        "17:00"
-       ]
-      ],
-      "slotsSeen": 43
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 75,
-      "minutes": 60,
-      "days": [
-       "sat",
-       "sun"
-      ],
-      "windows": [
-       [
-        "08:00",
-        "21:00"
-       ]
-      ],
-      "slotsSeen": 26
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 95,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "18:00",
-        "22:00"
-       ]
-      ],
-      "slotsSeen": 18
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 100,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "09:00",
-        "17:00"
-       ]
-      ],
-      "slotsSeen": 36
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 100,
-      "minutes": 60,
-      "days": [
-       "sat",
-       "sun"
-      ],
-      "windows": [
-       [
-        "08:00",
-        "21:00"
-       ]
-      ],
-      "slotsSeen": 25
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 120,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "18:00",
-        "18:00"
-       ],
-       [
-        "21:00",
-        "22:00"
-       ]
-      ],
-      "slotsSeen": 8
-     }
-    ],
+    "bands": [],
     "priceSummary": "Please check calendar above",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:22:30.697Z"
+    "fetchedAt": "2026-12-28T13:10:00.394Z"
    },
    {
     "slug": "powerleague-shepherd-s-bush",
@@ -17829,124 +17129,16 @@
       "label": "5 a side | 3G Astroturf",
       "format": 5,
       "surface": "3g",
-      "weekStart": "2026-10-21",
+      "weekStart": "2026-12-30",
       "dayAssignment": "sequence",
-      "slotsSeen": 94,
-      "pricedSlots": 88
+      "slotsSeen": 0,
+      "pricedSlots": 0
      }
     ],
-    "bands": [
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 75,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "sat"
-      ],
-      "windows": [
-       [
-        "09:00",
-        "17:30"
-       ]
-      ],
-      "slotsSeen": 52
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 99.5,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu"
-      ],
-      "windows": [
-       [
-        "18:00",
-        "20:00"
-       ]
-      ],
-      "slotsSeen": 13
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 75,
-      "minutes": 60,
-      "days": [
-       "sun"
-      ],
-      "windows": [
-       [
-        "08:00",
-        "18:00"
-       ]
-      ],
-      "slotsSeen": 11
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 75,
-      "minutes": 60,
-      "days": [
-       "fri"
-      ],
-      "windows": [
-       [
-        "09:00",
-        "16:00"
-       ]
-      ],
-      "slotsSeen": 8
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 80,
-      "minutes": 60,
-      "days": [
-       "fri"
-      ],
-      "windows": [
-       [
-        "17:00",
-        "17:00"
-       ],
-       [
-        "19:00",
-        "20:00"
-       ]
-      ],
-      "slotsSeen": 3
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 99.5,
-      "minutes": 45,
-      "days": [
-       "mon"
-      ],
-      "windows": [
-       [
-        "18:45",
-        "18:45"
-       ]
-      ],
-      "slotsSeen": 1
-     }
-    ],
+    "bands": [],
     "priceSummary": "Please check calendar above",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:22:41.284Z"
+    "fetchedAt": "2026-12-28T13:10:12.930Z"
    },
    {
     "slug": "powerleague-shoreditch",
@@ -18034,147 +17226,26 @@
       "label": "5 a side | 3G Astroturf",
       "format": 5,
       "surface": "3g",
-      "weekStart": "2026-10-19",
+      "weekStart": "2026-12-28",
       "dayAssignment": "sequence",
-      "slotsSeen": 114,
-      "pricedSlots": 100
+      "slotsSeen": 0,
+      "pricedSlots": 0
      },
      {
       "url": "https://www.playfinder.com/london/venue/powerleague-shoreditch/football-7-a-side-36030",
       "label": "7 a side | 3G Astroturf",
       "format": 7,
       "surface": "3g",
-      "weekStart": "2026-10-19",
+      "weekStart": "2026-12-28",
       "dayAssignment": "sequence",
-      "slotsSeen": 120,
-      "pricedSlots": 91
+      "slotsSeen": 0,
+      "pricedSlots": 0
      }
     ],
-    "bands": [
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 95,
-      "minutes": 40,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "09:00",
-        "17:00"
-       ],
-       [
-        "21:00",
-        "21:00"
-       ]
-      ],
-      "slotsSeen": 65
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 75,
-      "minutes": 60,
-      "days": [
-       "sat",
-       "sun"
-      ],
-      "windows": [
-       [
-        "09:00",
-        "20:00"
-       ]
-      ],
-      "slotsSeen": 22
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 110,
-      "minutes": 40,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "17:40",
-        "20:20"
-       ]
-      ],
-      "slotsSeen": 13
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 125,
-      "minutes": 40,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "09:00",
-        "17:00"
-       ],
-       [
-        "21:00",
-        "21:00"
-       ]
-      ],
-      "slotsSeen": 64
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 100,
-      "minutes": 60,
-      "days": [
-       "sat",
-       "sun"
-      ],
-      "windows": [
-       [
-        "09:00",
-        "20:00"
-       ]
-      ],
-      "slotsSeen": 19
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 145,
-      "minutes": 40,
-      "days": [
-       "tue",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "17:40",
-        "20:20"
-       ]
-      ],
-      "slotsSeen": 8
-     }
-    ],
+    "bands": [],
     "priceSummary": "From £35.97-£99.50/40 mins",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:21:52.991Z"
+    "fetchedAt": "2026-12-28T13:09:14.903Z"
    },
    {
     "slug": "powerleague-slough",
@@ -18261,200 +17332,26 @@
       "label": "5 a side | 3G Astroturf",
       "format": 5,
       "surface": "3g",
-      "weekStart": "2026-10-19",
+      "weekStart": "2026-12-28",
       "dayAssignment": "sequence",
-      "slotsSeen": 99,
-      "pricedSlots": 81
+      "slotsSeen": 0,
+      "pricedSlots": 0
      },
      {
       "url": "https://www.playfinder.com/london/venue/powerleague-slough/football-7-a-side-36031",
       "label": "7 a side | 3G Astroturf",
       "format": 7,
       "surface": "3g",
-      "weekStart": "2026-10-19",
+      "weekStart": "2026-12-28",
       "dayAssignment": "sequence",
-      "slotsSeen": 53,
-      "pricedSlots": 33
+      "slotsSeen": 0,
+      "pricedSlots": 0
      }
     ],
-    "bands": [
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 72,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri",
-       "sat"
-      ],
-      "windows": [
-       [
-        "09:00",
-        "17:30"
-       ],
-       [
-        "22:00",
-        "22:00"
-       ]
-      ],
-      "slotsSeen": 31
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 72,
-      "minutes": 60,
-      "days": [
-       "sun"
-      ],
-      "windows": [
-       [
-        "08:00",
-        "21:00"
-       ]
-      ],
-      "slotsSeen": 25
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 86,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu"
-      ],
-      "windows": [
-       [
-        "18:00",
-        "18:30"
-       ],
-       [
-        "21:00",
-        "21:30"
-       ]
-      ],
-      "slotsSeen": 13
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 86,
-      "minutes": 60,
-      "days": [
-       "fri"
-      ],
-      "windows": [
-       [
-        "18:30",
-        "21:30"
-       ]
-      ],
-      "slotsSeen": 6
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 90,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed"
-      ],
-      "windows": [
-       [
-        "19:30",
-        "20:30"
-       ]
-      ],
-      "slotsSeen": 6
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 96,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri",
-       "sat"
-      ],
-      "windows": [
-       [
-        "12:00",
-        "17:00"
-       ],
-       [
-        "22:00",
-        "22:00"
-       ]
-      ],
-      "slotsSeen": 15
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 96,
-      "minutes": 60,
-      "days": [
-       "sun"
-      ],
-      "windows": [
-       [
-        "08:00",
-        "21:00"
-       ]
-      ],
-      "slotsSeen": 14
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 106,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "fri"
-      ],
-      "windows": [
-       [
-        "18:00",
-        "19:00"
-       ]
-      ],
-      "slotsSeen": 2
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 112,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue"
-      ],
-      "windows": [
-       [
-        "20:00",
-        "20:00"
-       ]
-      ],
-      "slotsSeen": 2
-     }
-    ],
+    "bands": [],
     "priceSummary": "Around £64.50/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:22:04.162Z"
+    "fetchedAt": "2026-12-28T13:09:27.069Z"
    },
    {
     "slug": "powerleague-sunbury-on-thames",
@@ -18541,278 +17438,36 @@
       "label": "5 a side | 3G Astroturf",
       "format": 5,
       "surface": "3g",
-      "weekStart": "2026-10-19",
+      "weekStart": "2026-12-27",
       "dayAssignment": "sequence",
-      "slotsSeen": 95,
-      "pricedSlots": 76
+      "slotsSeen": 0,
+      "pricedSlots": 0
      },
      {
       "url": "https://www.playfinder.com/london/venue/powerleague-sunbury-on-thames/football-7-a-side-36032",
       "label": "7 a side | 3G Astroturf",
       "format": 7,
       "surface": "3g",
-      "weekStart": "2026-10-19",
+      "weekStart": "2026-12-28",
       "dayAssignment": "sequence",
-      "slotsSeen": 90,
-      "pricedSlots": 65
+      "slotsSeen": 0,
+      "pricedSlots": 0
      },
      {
       "url": "https://www.playfinder.com/london/venue/powerleague-sunbury-on-thames/football-6-a-side-42978",
       "label": "6 a side | 3G Astroturf",
       "format": 6,
       "surface": "3g",
-      "weekStart": "2026-10-21",
+      "weekStart": "2026-12-29",
       "dayAssignment": "sequence",
-      "slotsSeen": 80,
-      "pricedSlots": 67
+      "slotsSeen": 0,
+      "pricedSlots": 0
      }
     ],
-    "bands": [
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 74,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri",
-       "sat"
-      ],
-      "windows": [
-       [
-        "09:00",
-        "17:00"
-       ]
-      ],
-      "slotsSeen": 48
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 99,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "18:00",
-        "21:00"
-       ]
-      ],
-      "slotsSeen": 14
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 74,
-      "minutes": 60,
-      "days": [
-       "sun"
-      ],
-      "windows": [
-       [
-        "08:00",
-        "20:00"
-       ]
-      ],
-      "slotsSeen": 13
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 99,
-      "minutes": 45,
-      "days": [
-       "mon"
-      ],
-      "windows": [
-       [
-        "21:15",
-        "21:15"
-       ]
-      ],
-      "slotsSeen": 1
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 94,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri",
-       "sat"
-      ],
-      "windows": [
-       [
-        "09:00",
-        "17:00"
-       ]
-      ],
-      "slotsSeen": 49
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 99,
-      "minutes": 60,
-      "days": [
-       "sun"
-      ],
-      "windows": [
-       [
-        "08:00",
-        "19:00"
-       ]
-      ],
-      "slotsSeen": 12
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 114,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "fri"
-      ],
-      "windows": [
-       [
-        "18:00",
-        "18:00"
-       ],
-       [
-        "21:00",
-        "21:00"
-       ]
-      ],
-      "slotsSeen": 3
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 75,
-      "minutes": 60,
-      "days": [
-       "sat"
-      ],
-      "windows": [
-       [
-        "18:00",
-        "18:00"
-       ]
-      ],
-      "slotsSeen": 1
-     },
-     {
-      "format": 6,
-      "surface": "3g",
-      "amount": 85,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri",
-       "sat"
-      ],
-      "windows": [
-       [
-        "09:00",
-        "17:00"
-       ]
-      ],
-      "slotsSeen": 45
-     },
-     {
-      "format": 6,
-      "surface": "3g",
-      "amount": 103,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "19:00",
-        "21:00"
-       ]
-      ],
-      "slotsSeen": 9
-     },
-     {
-      "format": 6,
-      "surface": "3g",
-      "amount": 85,
-      "minutes": 60,
-      "days": [
-       "sun"
-      ],
-      "windows": [
-       [
-        "08:00",
-        "09:00"
-       ],
-       [
-        "11:00",
-        "16:00"
-       ]
-      ],
-      "slotsSeen": 8
-     },
-     {
-      "format": 6,
-      "surface": "3g",
-      "amount": 70,
-      "minutes": 60,
-      "days": [
-       "sun"
-      ],
-      "windows": [
-       [
-        "17:00",
-        "20:00"
-       ]
-      ],
-      "slotsSeen": 4
-     },
-     {
-      "format": 6,
-      "surface": "3g",
-      "amount": 70,
-      "minutes": 60,
-      "days": [
-       "sat"
-      ],
-      "windows": [
-       [
-        "18:00",
-        "18:00"
-       ]
-      ],
-      "slotsSeen": 1
-     }
-    ],
+    "bands": [],
     "priceSummary": "From £49.05-£69.50/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:21:26.380Z"
+    "fetchedAt": "2026-12-28T13:08:47.802Z"
    },
    {
     "slug": "powerleague-tottenham",
@@ -18899,165 +17554,26 @@
       "label": "5 a side | 3G Astroturf",
       "format": 5,
       "surface": "3g",
-      "weekStart": "2026-10-19",
+      "weekStart": "2026-12-28",
       "dayAssignment": "sequence",
-      "slotsSeen": 59,
-      "pricedSlots": 57
+      "slotsSeen": 47,
+      "pricedSlots": 0
      },
      {
       "url": "https://www.playfinder.com/london/venue/powerleague-tottenham/football-7-a-side-36029",
       "label": "7 a side | 3G Astroturf",
       "format": 7,
       "surface": "3g",
-      "weekStart": "2026-10-19",
+      "weekStart": "2026-12-27",
       "dayAssignment": "sequence",
-      "slotsSeen": 59,
-      "pricedSlots": 41
+      "slotsSeen": 42,
+      "pricedSlots": 0
      }
     ],
-    "bands": [
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 70,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu"
-      ],
-      "windows": [
-       [
-        "09:00",
-        "17:00"
-       ],
-       [
-        "22:00",
-        "22:00"
-       ]
-      ],
-      "slotsSeen": 23
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 85,
-      "minutes": 60,
-      "days": [
-       "fri",
-       "sat",
-       "sun"
-      ],
-      "windows": [
-       [
-        "15:00",
-        "22:00"
-       ]
-      ],
-      "slotsSeen": 19
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 90,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu"
-      ],
-      "windows": [
-       [
-        "18:00",
-        "21:00"
-       ]
-      ],
-      "slotsSeen": 15
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 75,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu"
-      ],
-      "windows": [
-       [
-        "09:00",
-        "17:00"
-       ]
-      ],
-      "slotsSeen": 19
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 101,
-      "minutes": 60,
-      "days": [
-       "sat",
-       "sun"
-      ],
-      "windows": [
-       [
-        "15:00",
-        "22:00"
-       ]
-      ],
-      "slotsSeen": 12
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 125,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "wed",
-       "thu"
-      ],
-      "windows": [
-       [
-        "18:00",
-        "19:00"
-       ],
-       [
-        "22:00",
-        "22:00"
-       ]
-      ],
-      "slotsSeen": 6
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 105,
-      "minutes": 60,
-      "days": [
-       "fri"
-      ],
-      "windows": [
-       [
-        "16:00",
-        "18:00"
-       ],
-       [
-        "22:00",
-        "22:00"
-       ]
-      ],
-      "slotsSeen": 4
-     }
-    ],
+    "bands": [],
     "priceSummary": "From £54.50-£69.50/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:20:53.813Z"
+    "fetchedAt": "2026-12-28T13:08:18.482Z"
    },
    {
     "slug": "powerleague-vauxhall",
@@ -19144,125 +17660,26 @@
       "label": "5 a side | 3G Astroturf",
       "format": 5,
       "surface": "3g",
-      "weekStart": "2026-10-19",
+      "weekStart": "2026-12-28",
       "dayAssignment": "sequence",
-      "slotsSeen": 71,
-      "pricedSlots": 60
+      "slotsSeen": 40,
+      "pricedSlots": 0
      },
      {
       "url": "https://www.playfinder.com/london/venue/powerleague-vauxhall/football-7-a-side-36087",
       "label": "7 a side | 3G Astroturf",
       "format": 7,
       "surface": "3g",
-      "weekStart": "2026-10-19",
+      "weekStart": "2026-12-28",
       "dayAssignment": "sequence",
-      "slotsSeen": 70,
-      "pricedSlots": 25
+      "slotsSeen": 39,
+      "pricedSlots": 0
      }
     ],
-    "bands": [
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 77.5,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri",
-       "sat",
-       "sun"
-      ],
-      "windows": [
-       [
-        "09:00",
-        "16:00"
-       ],
-       [
-        "21:00",
-        "21:00"
-       ]
-      ],
-      "slotsSeen": 50
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 82.5,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu"
-      ],
-      "windows": [
-       [
-        "17:00",
-        "17:00"
-       ]
-      ],
-      "slotsSeen": 4
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 82.5,
-      "minutes": 60,
-      "days": [
-       "fri"
-      ],
-      "windows": [
-       [
-        "18:00",
-        "20:00"
-       ]
-      ],
-      "slotsSeen": 3
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 97.5,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "thu"
-      ],
-      "windows": [
-       [
-        "18:00",
-        "20:00"
-       ]
-      ],
-      "slotsSeen": 3
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 107,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu",
-       "fri"
-      ],
-      "windows": [
-       [
-        "10:00",
-        "16:00"
-       ]
-      ],
-      "slotsSeen": 25
-     }
-    ],
+    "bands": [],
     "priceSummary": "From £59.50-£79.50/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:21:14.989Z"
+    "fetchedAt": "2026-12-28T13:08:38.688Z"
    },
    {
     "slug": "powerleague-watford",
@@ -19349,153 +17766,26 @@
       "label": "5 a side | 3G Astroturf",
       "format": 5,
       "surface": "3g",
-      "weekStart": "2026-10-19",
+      "weekStart": "2026-12-28",
       "dayAssignment": "sequence",
-      "slotsSeen": 99,
-      "pricedSlots": 79
+      "slotsSeen": 0,
+      "pricedSlots": 0
      },
      {
       "url": "https://www.playfinder.com/london/venue/powerleague-watford/football-7-a-side-36035",
       "label": "7 a side | 3G Astroturf",
       "format": 7,
       "surface": "3g",
-      "weekStart": "2026-10-19",
+      "weekStart": "2026-12-28",
       "dayAssignment": "sequence",
-      "slotsSeen": 72,
-      "pricedSlots": 39
+      "slotsSeen": 0,
+      "pricedSlots": 0
      }
     ],
-    "bands": [
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 80,
-      "minutes": 60,
-      "days": [
-       "sat",
-       "sun"
-      ],
-      "windows": [
-       [
-        "08:00",
-        "20:00"
-       ]
-      ],
-      "slotsSeen": 45
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 88,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu"
-      ],
-      "windows": [
-       [
-        "19:00",
-        "21:30"
-       ]
-      ],
-      "slotsSeen": 13
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 85,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu"
-      ],
-      "windows": [
-       [
-        "16:30",
-        "18:30"
-       ]
-      ],
-      "slotsSeen": 12
-     },
-     {
-      "format": 5,
-      "surface": "3g",
-      "amount": 85,
-      "minutes": 60,
-      "days": [
-       "fri"
-      ],
-      "windows": [
-       [
-        "16:30",
-        "20:30"
-       ]
-      ],
-      "slotsSeen": 9
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 110,
-      "minutes": 60,
-      "days": [
-       "fri",
-       "sat",
-       "sun"
-      ],
-      "windows": [
-       [
-        "09:30",
-        "19:30"
-       ]
-      ],
-      "slotsSeen": 27
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 115,
-      "minutes": 60,
-      "days": [
-       "mon",
-       "tue",
-       "wed",
-       "thu"
-      ],
-      "windows": [
-       [
-        "16:30",
-        "18:30"
-       ]
-      ],
-      "slotsSeen": 9
-     },
-     {
-      "format": 7,
-      "surface": "3g",
-      "amount": 120,
-      "minutes": 60,
-      "days": [
-       "tue",
-       "wed",
-       "thu"
-      ],
-      "windows": [
-       [
-        "21:30",
-        "21:30"
-       ]
-      ],
-      "slotsSeen": 3
-     }
-    ],
+    "bands": [],
     "priceSummary": "From £49.50-£69.50/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:21:05.765Z"
+    "fetchedAt": "2026-12-28T13:08:26.334Z"
    },
    {
     "slug": "princes-park-youth-football-club",
@@ -19583,7 +17873,7 @@
       "format": 7,
       "surface": "3g",
       "weekStart": null,
-      "dayAssignment": null,
+      "dayAssignment": "sequence",
       "slotsSeen": 0,
       "pricedSlots": 0
      }
@@ -19591,7 +17881,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices.",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:45:24.987Z"
+    "fetchedAt": "2026-12-28T13:19:52.286Z"
    },
    {
     "slug": "priory-park",
@@ -19623,7 +17913,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:36:22.012Z"
+    "fetchedAt": "2026-12-28T13:28:56.581Z"
    },
    {
     "slug": "purley-beeches-park",
@@ -19655,7 +17945,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:01:59.308Z"
+    "fetchedAt": "2026-12-28T13:37:41.952Z"
    },
    {
     "slug": "qh-memorial-sports-ground-river-pitches",
@@ -19724,44 +18014,32 @@
     ],
     "facilities": {
      "parking": true,
-     "changingRooms": null,
+     "changingRooms": true,
      "showers": null,
      "bar": null,
      "cafe": null,
      "covered": null,
      "lit": true,
      "surface": "3g",
-     "formats": [
-      7
-     ],
+     "formats": [],
      "pitchCount": null
     },
     "pitches": [
      {
-      "url": "https://www.playfinder.com/london/venue/qh-memorial-sports-ground-river-pitches/football-7-a-side-43161",
-      "label": "7 a side | 3G Astroturf",
-      "format": 7,
-      "surface": "3g",
-      "weekStart": null,
-      "dayAssignment": "sequence",
-      "slotsSeen": 0,
-      "pricedSlots": 0
-     },
-     {
       "url": "https://www.playfinder.com/london/venue/qh-memorial-sports-ground-river-pitches/football-11-a-side-43163",
-      "label": "11 a side | 3G Astroturf",
+      "label": "football",
       "format": 11,
-      "surface": "3g",
+      "surface": null,
       "weekStart": null,
-      "dayAssignment": "sequence",
+      "dayAssignment": null,
       "slotsSeen": 0,
       "pricedSlots": 0
      }
     ],
     "bands": [],
-    "priceSummary": "Please check calendar above for availability and price.",
-    "skipped": null,
-    "fetchedAt": "2026-10-12T12:44:53.500Z"
+    "priceSummary": "Please check calendar above for availability and prices.",
+    "skipped": "no artificial football pitch",
+    "fetchedAt": "2026-12-28T13:17:09.853Z"
    },
    {
     "slug": "queen-elizabeth-stadium-enfield",
@@ -19806,7 +18084,7 @@
     "bands": [],
     "priceSummary": "This facility is open for free usage on Saturday and Sunday mornings between 9am -12pm. The facility is available to be booked for a fee at other times. Please contact the venue for more information.",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:05:01.332Z"
+    "fetchedAt": "2026-12-28T13:39:43.328Z"
    },
    {
     "slug": "queensbury-rec-ground",
@@ -19838,7 +18116,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:52:45.492Z"
+    "fetchedAt": "2026-12-28T13:32:13.664Z"
    },
    {
     "slug": "ravenor-park",
@@ -19870,7 +18148,7 @@
     "bands": [],
     "priceSummary": "Free",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:02:05.885Z"
+    "fetchedAt": "2026-12-28T13:37:45.959Z"
    },
    {
     "slug": "rayners-mead",
@@ -19902,7 +18180,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:52:28.927Z"
+    "fetchedAt": "2026-12-28T13:31:59.986Z"
    },
    {
     "slug": "reach-academy-feltham",
@@ -19998,7 +18276,7 @@
     "bands": [],
     "priceSummary": "From £30.00-£40.00/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:41:35.271Z"
+    "fetchedAt": "2026-12-28T13:15:45.855Z"
    },
    {
     "slug": "rectory-park",
@@ -20083,7 +18361,7 @@
     "bands": [],
     "priceSummary": "Please enquire for price",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:31:29.732Z"
+    "fetchedAt": "2026-12-28T13:27:49.653Z"
    },
    {
     "slug": "redbourn-leisure-centre",
@@ -20190,7 +18468,7 @@
     "bands": [],
     "priceSummary": "From £40.00-£53.33/hour",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:06:12.936Z"
+    "fetchedAt": "2026-12-28T13:40:37.282Z"
    },
    {
     "slug": "redhill-memorial-park",
@@ -20222,7 +18500,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:36:26.965Z"
+    "fetchedAt": "2026-12-28T13:29:00.944Z"
    },
    {
     "slug": "rickman-hill-park",
@@ -20267,7 +18545,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:58:45.584Z"
+    "fetchedAt": "2026-12-28T13:35:27.672Z"
    },
    {
     "slug": "riddlesdown-collegiate",
@@ -20361,7 +18639,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:49:44.608Z"
+    "fetchedAt": "2026-12-28T13:24:39.504Z"
    },
    {
     "slug": "rocks-lane-chiswick",
@@ -20467,7 +18745,7 @@
     "bands": [],
     "priceSummary": "From £26.67-£118.40/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T13:00:07.519Z"
+    "fetchedAt": "2026-12-28T13:36:29.947Z"
    },
    {
     "slug": "rokeby-school",
@@ -20522,7 +18800,7 @@
     "bands": [],
     "priceSummary": "Around £79.00/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:42:00.439Z"
+    "fetchedAt": "2026-12-28T13:15:54.960Z"
    },
    {
     "slug": "rolls-sports-ground",
@@ -20587,7 +18865,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:27:18.064Z"
+    "fetchedAt": "2026-12-28T13:26:48.672Z"
    },
    {
     "slug": "ropemakers-field",
@@ -20619,7 +18897,7 @@
     "bands": [],
     "priceSummary": null,
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:57:41.164Z"
+    "fetchedAt": "2026-12-28T13:34:50.019Z"
    },
    {
     "slug": "rosemary-gardens",
@@ -20727,7 +19005,7 @@
     "bands": [],
     "priceSummary": "From £41.30-£42.75/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:37:29.090Z"
+    "fetchedAt": "2026-12-28T13:12:58.474Z"
    },
    {
     "slug": "rosslyn-park-rugby-club",
@@ -20823,7 +19101,7 @@
     "bands": [],
     "priceSummary": "From £105.00-£180.45/hour",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:26:16.979Z"
+    "fetchedAt": "2026-12-28T13:26:13.889Z"
    },
    {
     "slug": "roxeth-rec-ground",
@@ -20855,7 +19133,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:52:51.030Z"
+    "fetchedAt": "2026-12-28T13:32:17.547Z"
    },
    {
     "slug": "ruskin-park",
@@ -20951,7 +19229,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:58:50.700Z"
+    "fetchedAt": "2026-12-28T13:35:32.396Z"
    },
    {
     "slug": "sacred-heart",
@@ -21016,7 +19294,7 @@
       "format": 6,
       "surface": "3g",
       "weekStart": null,
-      "dayAssignment": null,
+      "dayAssignment": "sequence",
       "slotsSeen": 0,
       "pricedSlots": 0
      }
@@ -21024,7 +19302,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": null,
-    "fetchedAt": "2026-10-05T12:27:52.378Z"
+    "fetchedAt": "2026-12-28T13:27:10.234Z"
    },
    {
     "slug": "salisbury-hall-playing-fields",
@@ -21126,7 +19404,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:41:14.745Z"
+    "fetchedAt": "2026-12-28T13:15:30.825Z"
    },
    {
     "slug": "samurai-park",
@@ -21223,7 +19501,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:56:11.808Z"
+    "fetchedAt": "2026-12-28T13:33:47.566Z"
    },
    {
     "slug": "selhurst-sports-arena",
@@ -21341,7 +19619,7 @@
     "bands": [],
     "priceSummary": "From £25.25-£30.00/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:56:49.368Z"
+    "fetchedAt": "2026-12-28T13:34:17.798Z"
    },
    {
     "slug": "sheen-way-playing-field",
@@ -21447,7 +19725,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-11-16T13:15:54.351Z"
+    "fetchedAt": "2026-12-28T13:45:06.195Z"
    },
    {
     "slug": "shirley-high-school",
@@ -21543,7 +19821,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:49:20.687Z"
+    "fetchedAt": "2026-12-28T13:24:30.098Z"
    },
    {
     "slug": "sidcup-leisure-centre",
@@ -21637,7 +19915,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:04:30.614Z"
+    "fetchedAt": "2026-12-28T13:39:27.596Z"
    },
    {
     "slug": "sloane-square-sports-pitch-marlborough",
@@ -21715,7 +19993,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": null,
-    "fetchedAt": "2026-10-19T11:05:32.131Z"
+    "fetchedAt": "2026-12-28T13:20:48.366Z"
    },
    {
     "slug": "sobell-leisure-centre",
@@ -21821,7 +20099,7 @@
     "bands": [],
     "priceSummary": "From £72.15-£74.90/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:33:59.744Z"
+    "fetchedAt": "2026-12-28T13:10:42.308Z"
    },
    {
     "slug": "somers-town-community-sports-centre",
@@ -21934,7 +20212,7 @@
     "bands": [],
     "priceSummary": "£15.00/hr",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:29:36.563Z"
+    "fetchedAt": "2026-12-28T13:27:27.920Z"
    },
    {
     "slug": "south-norwood-lake-and-grounds",
@@ -21979,7 +20257,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:58:56.450Z"
+    "fetchedAt": "2026-12-28T13:35:37.004Z"
    },
    {
     "slug": "south-norwood-recreation-ground",
@@ -22024,7 +20302,7 @@
     "bands": [],
     "priceSummary": "Free",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:00:23.695Z"
+    "fetchedAt": "2026-12-28T13:36:41.844Z"
    },
    {
     "slug": "southallpark",
@@ -22107,7 +20385,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:53:12.544Z"
+    "fetchedAt": "2026-12-28T13:32:33.578Z"
    },
    {
     "slug": "southbury-leisure-centre",
@@ -22235,7 +20513,7 @@
     "bands": [],
     "priceSummary": "Around £52.50/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:39:33.890Z"
+    "fetchedAt": "2026-12-28T13:14:22.454Z"
    },
    {
     "slug": "southfield-rec",
@@ -22318,7 +20596,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:53:06.942Z"
+    "fetchedAt": "2026-12-28T13:32:29.704Z"
    },
    {
     "slug": "southfields-park",
@@ -22363,7 +20641,7 @@
     "bands": [],
     "priceSummary": "Unspecified",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:09:03.233Z"
+    "fetchedAt": "2026-12-28T13:42:49.032Z"
    },
    {
     "slug": "southfields-recreation-park",
@@ -22439,7 +20717,7 @@
     "bands": [],
     "priceSummary": "Please enquire for price",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-12-14T20:54:37.986Z"
+    "fetchedAt": "2026-12-28T13:25:23.548Z"
    },
    {
     "slug": "southgate-hockey-centre",
@@ -22545,7 +20823,7 @@
     "bands": [],
     "priceSummary": "Off Peak £69.84",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:38:04.231Z"
+    "fetchedAt": "2026-12-28T13:13:25.032Z"
    },
    {
     "slug": "southwark-park",
@@ -22590,7 +20868,7 @@
     "bands": [],
     "priceSummary": "£70 / match",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:47:01.260Z"
+    "fetchedAt": "2026-12-28T13:22:50.341Z"
    },
    {
     "slug": "spikes-bridge-park-and-sports-ground",
@@ -22622,7 +20900,7 @@
     "bands": [],
     "priceSummary": "Free",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-19T10:30:00.572Z"
+    "fetchedAt": "2026-12-28T13:19:05.569Z"
    },
    {
     "slug": "spirit-health-club-maidenhead",
@@ -22705,7 +20983,7 @@
     "bands": [],
     "priceSummary": "Not Specified",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:08:01.108Z"
+    "fetchedAt": "2026-12-28T13:42:04.269Z"
    },
    {
     "slug": "sports-able",
@@ -22737,7 +21015,7 @@
     "bands": [],
     "priceSummary": "Not Specified",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:08:06.902Z"
+    "fetchedAt": "2026-12-28T13:42:08.194Z"
    },
    {
     "slug": "springfield-park",
@@ -22769,7 +21047,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:02:11.057Z"
+    "fetchedAt": "2026-12-28T13:37:50.285Z"
    },
    {
     "slug": "st-aloysius-college",
@@ -22870,7 +21148,7 @@
     "bands": [],
     "priceSummary": "Please check calendar above",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:32:44.503Z"
+    "fetchedAt": "2026-12-28T13:28:02.103Z"
    },
    {
     "slug": "st-faiths-school-wandsworth",
@@ -22966,7 +21244,7 @@
     "bands": [],
     "priceSummary": "Price on request",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:44:40.253Z"
+    "fetchedAt": "2026-12-28T13:17:00.084Z"
    },
    {
     "slug": "st-helen-s-school",
@@ -23082,7 +21360,7 @@
     "bands": [],
     "priceSummary": "Around £110.00/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:46:13.999Z"
+    "fetchedAt": "2026-12-28T13:22:14.016Z"
    },
    {
     "slug": "st-john-s-primary-school",
@@ -23178,7 +21456,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:45:15.229Z"
+    "fetchedAt": "2026-12-28T13:17:15.748Z"
    },
    {
     "slug": "st-johns-park",
@@ -23210,7 +21488,7 @@
     "bands": [],
     "priceSummary": null,
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:57:25.238Z"
+    "fetchedAt": "2026-12-28T13:34:37.131Z"
    },
    {
     "slug": "st-joseph-s-parish-centre",
@@ -23242,7 +21520,7 @@
     "bands": [],
     "priceSummary": "Not Specified",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:08:12.572Z"
+    "fetchedAt": "2026-12-28T13:42:12.850Z"
    },
    {
     "slug": "st-ursulas-e-act-academy",
@@ -23274,7 +21552,7 @@
     "bands": [],
     "priceSummary": null,
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:39:15.587Z"
+    "fetchedAt": "2026-12-28T13:30:01.218Z"
    },
    {
     "slug": "stanley-primary-school",
@@ -23362,7 +21640,7 @@
     "bands": [],
     "priceSummary": "Please check calendar",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:50:26.807Z"
+    "fetchedAt": "2026-12-28T13:25:09.740Z"
    },
    {
     "slug": "stoke-park",
@@ -23394,7 +21672,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:50:48.502Z"
+    "fetchedAt": "2026-12-28T13:30:39.530Z"
    },
    {
     "slug": "stratford-padel-club",
@@ -23426,7 +21704,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:33:11.007Z"
+    "fetchedAt": "2026-12-28T13:28:16.258Z"
    },
    {
     "slug": "streatham-marlborough-cricket-club",
@@ -23458,7 +21736,7 @@
     "bands": [],
     "priceSummary": "Free for members, other POA",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:02:43.465Z"
+    "fetchedAt": "2026-12-28T13:38:14.398Z"
    },
    {
     "slug": "sutton-life-centre",
@@ -23556,7 +21834,7 @@
     "bands": [],
     "priceSummary": "Whole pitch £40 / hour",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:04:03.708Z"
+    "fetchedAt": "2026-12-28T13:39:10.528Z"
    },
    {
     "slug": "sydenham-dulwich-girls-gdst-sports-ground",
@@ -23672,7 +21950,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:56:44.358Z"
+    "fetchedAt": "2026-12-28T13:34:13.856Z"
    },
    {
     "slug": "sylvestrian-leisure-centre",
@@ -23788,7 +22066,7 @@
     "bands": [],
     "priceSummary": "Around £40.00/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:37:46.699Z"
+    "fetchedAt": "2026-12-28T13:13:11.912Z"
    },
    {
     "slug": "tadworth-leisure-centre",
@@ -23876,7 +22154,7 @@
       "format": 5,
       "surface": "3g",
       "weekStart": null,
-      "dayAssignment": null,
+      "dayAssignment": "sequence",
       "slotsSeen": 0,
       "pricedSlots": 0
      }
@@ -23884,7 +22162,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": null,
-    "fetchedAt": "2026-10-05T12:28:44.697Z"
+    "fetchedAt": "2026-12-28T13:27:20.261Z"
    },
    {
     "slug": "the-black-prince-trust",
@@ -23967,7 +22245,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:35:14.066Z"
+    "fetchedAt": "2026-12-28T13:11:30.806Z"
    },
    {
     "slug": "the-downside-settlement",
@@ -24036,7 +22314,7 @@
     ],
     "facilities": {
      "parking": null,
-     "changingRooms": null,
+     "changingRooms": true,
      "showers": null,
      "bar": null,
      "cafe": null,
@@ -24061,7 +22339,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:39:45.449Z"
+    "fetchedAt": "2026-12-28T13:30:24.810Z"
    },
    {
     "slug": "the-hivelondon",
@@ -24220,7 +22498,7 @@
     "bands": [],
     "priceSummary": "Please contact The Hive London for prices",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:51:18.020Z"
+    "fetchedAt": "2026-12-28T13:31:04.119Z"
    },
    {
     "slug": "the-hub-rise-community",
@@ -24303,7 +22581,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:55:28.976Z"
+    "fetchedAt": "2026-12-28T13:33:23.708Z"
    },
    {
     "slug": "the-matthew-arnold-sports-centre",
@@ -24380,16 +22658,17 @@
      "lit": true,
      "surface": "3g",
      "formats": [
-      6,
-      7
+      5,
+      7,
+      11
      ],
      "pitchCount": null
     },
     "pitches": [
      {
-      "url": "https://www.playfinder.com/london/venue/the-matthew-arnold-sports-centre/football-7-a-side-35831",
-      "label": "7 a side | 3G Astroturf",
-      "format": 7,
+      "url": "https://www.playfinder.com/london/venue/the-matthew-arnold-sports-centre/football-11-a-side-35830",
+      "label": "11 a side | 3G Astroturf",
+      "format": 11,
       "surface": "3g",
       "weekStart": null,
       "dayAssignment": "sequence",
@@ -24397,9 +22676,9 @@
       "pricedSlots": 0
      },
      {
-      "url": "https://www.playfinder.com/london/venue/the-matthew-arnold-sports-centre/football-11-a-side-35830",
-      "label": "11 a side | 3G Astroturf",
-      "format": 11,
+      "url": "https://www.playfinder.com/london/venue/the-matthew-arnold-sports-centre/football-7-a-side-35831",
+      "label": "7 a side | 3G Astroturf",
+      "format": 7,
       "surface": "3g",
       "weekStart": null,
       "dayAssignment": "sequence",
@@ -24428,9 +22707,9 @@
      }
     ],
     "bands": [],
-    "priceSummary": "Please check calendar above",
+    "priceSummary": "From £75.00",
     "skipped": null,
-    "fetchedAt": "2026-10-12T13:09:33.986Z"
+    "fetchedAt": "2026-12-28T13:43:12.544Z"
    },
    {
     "slug": "the-radmoor-centre",
@@ -24506,7 +22785,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": null,
-    "fetchedAt": "2026-10-12T13:09:14.543Z"
+    "fetchedAt": "2026-12-28T13:42:57.712Z"
    },
    {
     "slug": "the-rookery",
@@ -24589,7 +22868,7 @@
     "bands": [],
     "priceSummary": "Tennis Court £5.25/hour",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:26:02.171Z"
+    "fetchedAt": "2026-12-28T13:25:59.749Z"
    },
    {
     "slug": "three-corners-adventure-playground",
@@ -24685,7 +22964,7 @@
     "bands": [],
     "priceSummary": "From £30.00-£60.42/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:40:06.272Z"
+    "fetchedAt": "2026-12-28T13:14:44.954Z"
    },
    {
     "slug": "tooting-and-mitcham-community-sports-club-ltd",
@@ -24750,7 +23029,7 @@
     "bands": [],
     "priceSummary": "Price on request",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:45:44.875Z"
+    "fetchedAt": "2026-12-28T13:21:50.623Z"
    },
    {
     "slug": "tooting-bec-common",
@@ -24782,7 +23061,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:02:16.958Z"
+    "fetchedAt": "2026-12-28T13:37:54.693Z"
    },
    {
     "slug": "tooting-leisure-centre",
@@ -24848,7 +23127,7 @@
     "bands": [],
     "priceSummary": "£49.90 per hour (+ £1.10 for each nonmember)",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:00:30.193Z"
+    "fetchedAt": "2026-12-28T13:36:45.688Z"
    },
    {
     "slug": "trailfinders-sports-club",
@@ -24955,7 +23234,7 @@
     "bands": [],
     "priceSummary": "Around £40.00/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:40:17.748Z"
+    "fetchedAt": "2026-12-28T13:14:55.895Z"
    },
    {
     "slug": "trumble-gardens",
@@ -24987,7 +23266,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:02:22.114Z"
+    "fetchedAt": "2026-12-28T13:37:59.078Z"
    },
    {
     "slug": "tudor-sports-ground",
@@ -25019,7 +23298,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:02:27.828Z"
+    "fetchedAt": "2026-12-28T13:38:02.869Z"
    },
    {
     "slug": "tufnell-park",
@@ -25115,7 +23394,7 @@
     "bands": [],
     "priceSummary": "£82.50 / game",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:59:01.608Z"
+    "fetchedAt": "2026-12-28T13:35:41.662Z"
    },
    {
     "slug": "upminster-park",
@@ -25160,7 +23439,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:59:07.466Z"
+    "fetchedAt": "2026-12-28T13:35:45.491Z"
    },
    {
     "slug": "upper-norwood-recreation-ground",
@@ -25215,7 +23494,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:59:12.580Z"
+    "fetchedAt": "2026-12-28T13:35:49.335Z"
    },
    {
     "slug": "vauxhall-rhino-turf",
@@ -25293,7 +23572,7 @@
     "bands": [],
     "priceSummary": "From £65.00-£70.00/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:35:34.691Z"
+    "fetchedAt": "2026-12-28T13:11:48.458Z"
    },
    {
     "slug": "verulam-school",
@@ -25338,7 +23617,7 @@
     "bands": [],
     "priceSummary": "(not specified)",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:06:17.951Z"
+    "fetchedAt": "2026-12-28T13:40:41.214Z"
    },
    {
     "slug": "victoria-park-bow",
@@ -25370,7 +23649,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:57:52.616Z"
+    "fetchedAt": "2026-12-28T13:34:59.342Z"
    },
    {
     "slug": "victoria-recreation-ground",
@@ -25464,7 +23743,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:54:58.389Z"
+    "fetchedAt": "2026-12-28T13:33:00.587Z"
    },
    {
     "slug": "wallington-county-grammar-school",
@@ -25558,7 +23837,7 @@
     "bands": [],
     "priceSummary": null,
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:39:24.204Z"
+    "fetchedAt": "2026-12-28T13:30:09.269Z"
    },
    {
     "slug": "waltham-st-lawrence-cricket-club",
@@ -25590,7 +23869,7 @@
     "bands": [],
     "priceSummary": "£80 Per Hire, £50 Annual Membership",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:26:07.097Z"
+    "fetchedAt": "2026-12-28T13:26:06.218Z"
    },
    {
     "slug": "walthamstow-leisure-centre",
@@ -25707,7 +23986,7 @@
     "bands": [],
     "priceSummary": "From £46.85-£52.00/hour",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:04:20.641Z"
+    "fetchedAt": "2026-12-28T13:39:19.154Z"
    },
    {
     "slug": "walthamstow-school-for-girls",
@@ -25801,7 +24080,7 @@
     "bands": [],
     "priceSummary": "Please enquire for price",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:31:39.603Z"
+    "fetchedAt": "2026-12-28T13:27:58.250Z"
    },
    {
     "slug": "wandsworth-common",
@@ -25846,7 +24125,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:59:18.284Z"
+    "fetchedAt": "2026-12-28T13:35:53.177Z"
    },
    {
     "slug": "wanstead-flats-playing-fields-aldersbrook-road",
@@ -25901,7 +24180,7 @@
     "bands": [],
     "priceSummary": "Weekday: £50 / match; Sat: £66; Sun: £73",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:02:50.160Z"
+    "fetchedAt": "2026-12-28T13:38:18.246Z"
    },
    {
     "slug": "wanstead-flats-playing-fields-harrow-road",
@@ -25956,7 +24235,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:02:55.846Z"
+    "fetchedAt": "2026-12-28T13:38:22.113Z"
    },
    {
     "slug": "wapping-gardens",
@@ -25988,7 +24267,7 @@
     "bands": [],
     "priceSummary": null,
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:57:35.466Z"
+    "fetchedAt": "2026-12-28T13:34:46.173Z"
    },
    {
     "slug": "warren-sports-pitch",
@@ -26085,7 +24364,7 @@
     "bands": [],
     "priceSummary": "From £45.00-£85.00/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-19T10:35:24.114Z"
+    "fetchedAt": "2026-12-28T13:19:29.405Z"
    },
    {
     "slug": "wasps-fc",
@@ -26179,7 +24458,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:37:21.759Z"
+    "fetchedAt": "2026-12-28T13:29:24.279Z"
    },
    {
     "slug": "waterfront-leisure-centre",
@@ -26242,7 +24521,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:00:56.798Z"
+    "fetchedAt": "2026-12-28T13:36:57.201Z"
    },
    {
     "slug": "waterloo-wolf-turf",
@@ -26338,7 +24617,7 @@
     "bands": [],
     "priceSummary": "From £75.00-£99.00/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:40:49.588Z"
+    "fetchedAt": "2026-12-28T13:15:21.731Z"
    },
    {
     "slug": "waterlow-park",
@@ -26370,7 +24649,7 @@
     "bands": [],
     "priceSummary": "From £8.70-£8.80/hour",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:02:33.166Z"
+    "fetchedAt": "2026-12-28T13:38:06.759Z"
    },
    {
     "slug": "weavers-adventure-playground",
@@ -26460,7 +24739,7 @@
     "bands": [],
     "priceSummary": "Around £82.00/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:50:07.445Z"
+    "fetchedAt": "2026-12-28T13:24:56.882Z"
    },
    {
     "slug": "westbourne-park-astroturf",
@@ -26551,7 +24830,7 @@
     "bands": [],
     "priceSummary": "Around £60.00/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:40:34.279Z"
+    "fetchedAt": "2026-12-28T13:15:08.816Z"
    },
    {
     "slug": "weybridge-padel-club",
@@ -26583,7 +24862,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-05T12:34:08.095Z"
+    "fetchedAt": "2026-12-28T13:28:23.807Z"
    },
    {
     "slug": "white-city-tiger-turf",
@@ -26701,7 +24980,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:39:18.961Z"
+    "fetchedAt": "2026-12-28T13:14:09.241Z"
    },
    {
     "slug": "whitechapel-indoor-pitch",
@@ -26777,7 +25056,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:50:18.955Z"
+    "fetchedAt": "2026-12-28T13:25:04.432Z"
    },
    {
     "slug": "whitechapel-sports-centre",
@@ -26873,7 +25152,7 @@
     "bands": [],
     "priceSummary": "Peak £80.25/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:42:40.739Z"
+    "fetchedAt": "2026-12-28T13:16:27.444Z"
    },
    {
     "slug": "whitefield-school",
@@ -26999,7 +25278,7 @@
     "bands": [],
     "priceSummary": "Please see calendar above for availability and prices",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:55:07.787Z"
+    "fetchedAt": "2026-12-28T13:33:07.246Z"
    },
    {
     "slug": "whittington-park",
@@ -27105,7 +25384,7 @@
     "bands": [],
     "priceSummary": "From £91.30-£94.75/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:37:02.978Z"
+    "fetchedAt": "2026-12-28T13:12:36.353Z"
    },
    {
     "slug": "will-to-win-pitshanger-park",
@@ -27201,7 +25480,7 @@
     "bands": [],
     "priceSummary": "Around £40/hour",
     "skipped": null,
-    "fetchedAt": "2026-10-12T12:49:57.206Z"
+    "fetchedAt": "2026-12-28T13:24:49.358Z"
    },
    {
     "slug": "willesden-sports-centre",
@@ -27297,7 +25576,7 @@
     "bands": [],
     "priceSummary": "£68.45/hour",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:00:35.756Z"
+    "fetchedAt": "2026-12-28T13:36:49.493Z"
    },
    {
     "slug": "wimbledon-park-",
@@ -27380,7 +25659,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:52:01.611Z"
+    "fetchedAt": "2026-12-28T13:31:38.965Z"
    },
    {
     "slug": "windsor-leisure-centre",
@@ -27474,7 +25753,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T13:04:36.316Z"
+    "fetchedAt": "2026-12-28T13:39:31.520Z"
    },
    {
     "slug": "wolf-fields-park",
@@ -27557,7 +25836,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:52:56.096Z"
+    "fetchedAt": "2026-12-28T13:32:21.784Z"
    },
    {
     "slug": "woodcote-high-school",
@@ -27651,7 +25930,7 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:49:52.067Z"
+    "fetchedAt": "2026-12-28T13:24:44.584Z"
    },
    {
     "slug": "wren-academy-enfield",
@@ -27745,12 +26024,12 @@
     "bands": [],
     "priceSummary": "Public Transport",
     "skipped": "no artificial football pitch",
-    "fetchedAt": "2026-10-12T12:56:39.305Z"
+    "fetchedAt": "2026-12-28T13:34:09.967Z"
    }
   ]
  },
  "run": {
-  "pagesRead": 26,
+  "pagesRead": 539,
   "stoppedBy": null
  }
 }

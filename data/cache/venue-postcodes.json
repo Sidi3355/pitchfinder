@@ -2133,5 +2133,11 @@
     "lng": -1.265532,
     "region": "North East",
     "district": "Middlesbrough"
+  },
+  "CR2 7BG": {
+    "lat": 51.359584,
+    "lng": -0.085312,
+    "region": "London",
+    "district": "Croydon"
   }
 }

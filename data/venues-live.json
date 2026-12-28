@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-14T20:52:56.379Z",
+ "fetchedAt": "2026-12-28T13:05:58.564Z",
  "offline": false,
  "operators": [
   {
@@ -98,7 +98,7 @@
      "covered": true,
      "lit": true,
      "phone": "01224 894 893",
-     "fetchedAt": "2026-12-14T20:49:35.246Z"
+     "fetchedAt": "2026-12-28T13:02:35.940Z"
     },
     {
      "id": "go-beckenham",
@@ -186,12 +186,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "0208 663 1600",
-     "fetchedAt": "2026-12-14T20:49:39.972Z"
+     "fetchedAt": "2026-12-28T13:02:40.841Z"
     },
     {
      "id": "go-bexleyheath",
@@ -279,12 +279,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "0208 301 2000",
-     "fetchedAt": "2026-12-14T20:49:44.153Z"
+     "fetchedAt": "2026-12-28T13:02:44.761Z"
     },
     {
      "id": "go-birminghamperrybarr",
@@ -372,12 +372,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "0121 356 3333",
-     "fetchedAt": "2026-12-14T20:49:48.081Z"
+     "fetchedAt": "2026-12-28T13:02:48.719Z"
     },
     {
      "id": "go-birminghamstarcity",
@@ -465,12 +465,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "0121 326 6644",
-     "fetchedAt": "2026-12-14T20:49:52.130Z"
+     "fetchedAt": "2026-12-28T13:02:53.506Z"
     },
     {
      "id": "go-blackcountrybilston",
@@ -552,12 +552,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": true,
      "covered": true,
      "lit": true,
      "phone": "01902 637 700",
-     "fetchedAt": "2026-12-14T20:49:56.771Z"
+     "fetchedAt": "2026-12-28T13:02:58.632Z"
     },
     {
      "id": "go-bradford",
@@ -651,7 +651,7 @@
      "covered": true,
      "lit": true,
      "phone": "01274 610 061",
-     "fetchedAt": "2026-12-14T20:50:00.964Z"
+     "fetchedAt": "2026-12-28T13:03:02.785Z"
     },
     {
      "id": "go-bristolnorth",
@@ -739,12 +739,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "0117 908 8811",
-     "fetchedAt": "2026-12-14T20:50:05.404Z"
+     "fetchedAt": "2026-12-28T13:03:07.490Z"
     },
     {
      "id": "go-bristolsouth",
@@ -838,12 +838,12 @@
      "parking": null,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "0117 977 4455",
-     "fetchedAt": "2026-12-14T20:50:10.732Z"
+     "fetchedAt": "2026-12-28T13:03:12.037Z"
     },
     {
      "id": "go-chester",
@@ -936,12 +936,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "01244 260 350",
-     "fetchedAt": "2026-12-14T20:50:14.876Z"
+     "fetchedAt": "2026-12-28T13:03:16.006Z"
     },
     {
      "id": "go-chingford",
@@ -1029,12 +1029,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "0208 503 2220",
-     "fetchedAt": "2026-12-14T20:50:19.076Z"
+     "fetchedAt": "2026-12-28T13:03:20.563Z"
     },
     {
      "id": "go-christmasopenings",
@@ -1069,7 +1069,7 @@
      "covered": null,
      "lit": null,
      "phone": null,
-     "fetchedAt": "2026-12-14T20:50:22.513Z"
+     "fetchedAt": "2026-12-28T13:03:24.258Z"
     },
     {
      "id": "go-coventry",
@@ -1150,12 +1150,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "02476 666 405",
-     "fetchedAt": "2026-12-14T20:50:27.242Z"
+     "fetchedAt": "2026-12-28T13:03:29.033Z"
     },
     {
      "id": "go-dagenham",
@@ -1243,12 +1243,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "0208 595 7000",
-     "fetchedAt": "2026-12-14T20:50:31.394Z"
+     "fetchedAt": "2026-12-28T13:03:32.976Z"
     },
     {
      "id": "go-dartford",
@@ -1336,12 +1336,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "01322 311 411",
-     "fetchedAt": "2026-12-14T20:50:35.301Z"
+     "fetchedAt": "2026-12-28T13:03:36.910Z"
     },
     {
      "id": "go-doncaster",
@@ -1429,12 +1429,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "01302 965 220",
-     "fetchedAt": "2026-12-14T20:50:39.458Z"
+     "fetchedAt": "2026-12-28T13:03:41.795Z"
     },
     {
      "id": "go-dudleyrowleyregis",
@@ -1515,12 +1515,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "0121 561 3000",
-     "fetchedAt": "2026-12-14T20:50:44.707Z"
+     "fetchedAt": "2026-12-28T13:03:47.220Z"
     },
     {
      "id": "go-eltham",
@@ -1600,12 +1600,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "0208 912 0600",
-     "fetchedAt": "2026-12-14T20:50:49.622Z"
+     "fetchedAt": "2026-12-28T13:03:51.252Z"
     },
     {
      "id": "go-gillettecorner",
@@ -1693,12 +1693,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "0208 912 0890",
-     "fetchedAt": "2026-12-14T20:50:53.662Z"
+     "fetchedAt": "2026-12-28T13:03:55.249Z"
     },
     {
      "id": "go-glasgowsouth",
@@ -1771,12 +1771,12 @@
      "parking": null,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": true,
      "covered": true,
      "lit": true,
      "phone": "0141 636 5334",
-     "fetchedAt": "2026-12-14T20:50:58.656Z"
+     "fetchedAt": "2026-12-28T13:03:59.923Z"
     },
     {
      "id": "go-glasgowwest",
@@ -1868,7 +1868,7 @@
      "covered": true,
      "lit": true,
      "phone": "0141 944 2020",
-     "fetchedAt": "2026-12-14T20:51:03.200Z"
+     "fetchedAt": "2026-12-28T13:04:04.452Z"
     },
     {
      "id": "go-hayes",
@@ -1973,7 +1973,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 606 0999",
-     "fetchedAt": "2026-12-14T20:51:07.121Z"
+     "fetchedAt": "2026-12-28T13:04:08.901Z"
     },
     {
      "id": "go-heathrow",
@@ -2060,12 +2060,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "0208 569 1199",
-     "fetchedAt": "2026-12-14T20:51:11.295Z"
+     "fetchedAt": "2026-12-28T13:04:13.524Z"
     },
     {
      "id": "go-ipswich",
@@ -2153,12 +2153,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "01473 300 060",
-     "fetchedAt": "2026-12-14T20:51:16.117Z"
+     "fetchedAt": "2026-12-28T13:04:17.703Z"
     },
     {
      "id": "go-leeds",
@@ -2247,12 +2247,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "0113 263 3030",
-     "fetchedAt": "2026-12-14T20:51:19.992Z"
+     "fetchedAt": "2026-12-28T13:04:21.584Z"
     },
     {
      "id": "go-leicester",
@@ -2346,12 +2346,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "0116 249 0555",
-     "fetchedAt": "2026-12-14T20:51:23.905Z"
+     "fetchedAt": "2026-12-28T13:04:26.173Z"
     },
     {
      "id": "go-liverpoolnorth",
@@ -2439,12 +2439,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "0151 214 0711",
-     "fetchedAt": "2026-12-14T20:51:29.406Z"
+     "fetchedAt": "2026-12-28T13:04:30.080Z"
     },
     {
      "id": "go-liverpoolsouth",
@@ -2531,12 +2531,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "0151 214 1090",
-     "fetchedAt": "2026-12-14T20:51:33.930Z"
+     "fetchedAt": "2026-12-28T13:04:35.465Z"
     },
     {
      "id": "go-manchester",
@@ -2628,7 +2628,7 @@
      "covered": true,
      "lit": true,
      "phone": "0161 441 4560",
-     "fetchedAt": "2026-12-14T20:51:38.447Z"
+     "fetchedAt": "2026-12-28T13:04:40.350Z"
     },
     {
      "id": "go-newcastle",
@@ -2703,7 +2703,6 @@
      "surface": null,
      "formats": [
       5,
-      6,
       7,
       11
      ],
@@ -2711,12 +2710,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "0191 217 3040",
-     "fetchedAt": "2026-12-14T20:51:42.328Z"
+     "fetchedAt": "2026-12-28T13:04:44.521Z"
     },
     {
      "id": "go-northampton",
@@ -2803,12 +2802,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "01604 876 777",
-     "fetchedAt": "2026-12-14T20:51:47.220Z"
+     "fetchedAt": "2026-12-28T13:04:48.472Z"
     },
     {
      "id": "go-norwich",
@@ -2890,12 +2889,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "01603 790 060",
-     "fetchedAt": "2026-12-14T20:51:51.196Z"
+     "fetchedAt": "2026-12-28T13:04:52.424Z"
     },
     {
      "id": "go-portsmouth",
@@ -2982,12 +2981,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "02392 191 101",
-     "fetchedAt": "2026-12-14T20:51:55.605Z"
+     "fetchedAt": "2026-12-28T13:04:57.490Z"
     },
     {
      "id": "go-reading",
@@ -3074,12 +3073,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": true,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "01183 721 077",
-     "fetchedAt": "2026-12-14T20:52:00.622Z"
+     "fetchedAt": "2026-12-28T13:05:01.386Z"
     },
     {
      "id": "go-ruislip",
@@ -3159,7 +3158,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 842 1010",
-     "fetchedAt": "2026-12-14T20:52:05.758Z"
+     "fetchedAt": "2026-12-28T13:05:05.662Z"
     },
     {
      "id": "go-sheffield",
@@ -3247,12 +3246,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "0114 272 6700",
-     "fetchedAt": "2026-12-14T20:52:09.652Z"
+     "fetchedAt": "2026-12-28T13:05:09.720Z"
     },
     {
      "id": "go-southampton",
@@ -3333,7 +3332,7 @@
      "covered": true,
      "lit": true,
      "phone": "02380 510 666",
-     "fetchedAt": "2026-12-14T20:52:13.824Z"
+     "fetchedAt": "2026-12-28T13:05:13.644Z"
     },
     {
      "id": "go-southend",
@@ -3428,7 +3427,7 @@
      "covered": null,
      "lit": true,
      "phone": "01702 414 077",
-     "fetchedAt": "2026-12-14T20:52:20.353Z"
+     "fetchedAt": "2026-12-28T13:05:21.499Z"
     },
     {
      "id": "go-sunderland",
@@ -3503,12 +3502,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "0191 337 0360",
-     "fetchedAt": "2026-12-14T20:52:25.483Z"
+     "fetchedAt": "2026-12-28T13:05:27.079Z"
     },
     {
      "id": "go-sutton",
@@ -3601,7 +3600,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 644 1333",
-     "fetchedAt": "2026-12-14T20:52:30.284Z"
+     "fetchedAt": "2026-12-28T13:05:30.998Z"
     },
     {
      "id": "go-teesside",
@@ -3689,12 +3688,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "01642 228 200",
-     "fetchedAt": "2026-12-14T20:52:34.442Z"
+     "fetchedAt": "2026-12-28T13:05:37.330Z"
     },
     {
      "id": "go-tolworth",
@@ -3788,7 +3787,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 337 2425",
-     "fetchedAt": "2026-12-14T20:52:39.376Z"
+     "fetchedAt": "2026-12-28T13:05:41.214Z"
     },
     {
      "id": "go-wembley",
@@ -3863,12 +3862,12 @@
      "parking": true,
      "changingRooms": true,
      "showers": null,
-     "bar": null,
+     "bar": true,
      "cafe": null,
      "covered": true,
      "lit": true,
      "phone": "0208 997 4040",
-     "fetchedAt": "2026-12-14T20:52:43.283Z"
+     "fetchedAt": "2026-12-28T13:05:45.937Z"
     },
     {
      "id": "go-wimbledon",
@@ -3960,7 +3959,7 @@
      "covered": true,
      "lit": true,
      "phone": "0208 949 1122",
-     "fetchedAt": "2026-12-14T20:52:48.086Z"
+     "fetchedAt": "2026-12-28T13:05:50.337Z"
     }
    ]
   },

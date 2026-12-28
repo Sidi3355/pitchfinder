@@ -1,26 +1,26 @@
 # Data quality
 
-Generated 2026-12-14T21:01:11.562Z by `scripts/audit-data.mjs`.
-Dataset generated 2026-12-14T20:59:10.903Z.
+Generated 2026-12-28T13:50:02.749Z by `scripts/audit-data.mjs`.
+Dataset generated 2026-12-28T13:48:02.113Z.
 
 ## Pitches
 
 | Metric | Count | Share |
 | --- | --- | --- |
-| Venues | 270 | |
-| astro | 243 | 90.0% |
+| Venues | 271 | |
+| astro | 244 | 90.0% |
 | commercial | 27 | 10.0% |
-| Collapsed venues (more than one pitch) | 87 | 32.2% |
-| Name from curated | 15 | 5.6% |
+| Collapsed venues (more than one pitch) | 88 | 32.5% |
+| Name from curated | 15 | 5.5% |
 | Name from operator | 9 | 3.3% |
-| Name from park | 139 | 51.5% |
+| Name from park | 139 | 51.3% |
 | Name from road | 33 | 12.2% |
 | Name from osm | 14 | 5.2% |
-| Name from playfinder | 59 | 21.9% |
+| Name from playfinder | 60 | 22.1% |
 | Name from area | 1 | 0.4% |
 | No name at all | 0 | 0.0% |
 | Surface not known | 1 | 0.4% |
-| Floodlights not known | 64 | 23.7% |
+| Floodlights not known | 64 | 23.6% |
 | No postcode | 17 | 6.3% |
 | Same name within 200 m | 0 | |
 
@@ -28,9 +28,9 @@ Dataset generated 2026-12-14T20:59:10.903Z.
 
 | Source | Prices | Opening hours |
 | --- | --- | --- |
-| operator-site | 18 | 9 |
-| none | 237 | 179 |
-| playfinder | 15 | 81 |
+| operator-site | 23 | 9 |
+| none | 248 | 178 |
+| playfinder | 0 | 83 |
 | osm | 0 | 1 |
 
 ## Curated venues
@@ -84,3 +84,4 @@ Dataset generated 2026-12-14T20:59:10.903Z.
 | 2026-11-16 | 256 | 0 | 1 | 64 | 15 | 0 | 143 | 26 | 13 | 0 |
 | 2026-11-30 | 263 | 0 | 1 | 66 | 16 | 0 | 143 | 26 | 13 | 0 |
 | 2026-12-14 | 270 | 0 | 1 | 64 | 17 | 0 | 142 | 26 | 12 | 0 |
+| 2026-12-28 | 271 | 0 | 1 | 64 | 17 | 0 | 142 | 26 | 12 | 0 |
